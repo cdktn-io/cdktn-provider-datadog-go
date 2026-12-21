@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,7 +41,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryG
 	ShouldExcludeMissing() interface{}
 	SetShouldExcludeMissing(val interface{})
 	ShouldExcludeMissingInput() interface{}
-	Sort() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference
+	Sort() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	SortInput() *DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySort
 	// Experimental.
 	TerraformAttribute() *string
@@ -204,8 +204,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupByOutputReference) Sort() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupByOutputReference) Sort() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

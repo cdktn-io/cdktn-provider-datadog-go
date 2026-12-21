@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,12 +28,12 @@ type PowerpackWidgetTimeseriesDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackWidgetTimeseriesDefinitionCustomLinkList
+	CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
-	Event() PowerpackWidgetTimeseriesDefinitionEventList
+	Event() PowerpackWidgetHeatmapDefinitionEventList
 	EventInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -58,7 +58,7 @@ type PowerpackWidgetTimeseriesDefinitionOutputReference interface {
 	MarkerInput() interface{}
 	Request() PowerpackWidgetTimeseriesDefinitionRequestList
 	RequestInput() interface{}
-	RightYaxis() PowerpackWidgetTimeseriesDefinitionRightYaxisOutputReference
+	RightYaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	RightYaxisInput() *PowerpackWidgetTimeseriesDefinitionRightYaxis
 	ShowLegend() interface{}
 	SetShowLegend(val interface{})
@@ -80,7 +80,7 @@ type PowerpackWidgetTimeseriesDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Yaxis() PowerpackWidgetTimeseriesDefinitionYaxisOutputReference
+	Yaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackWidgetTimeseriesDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -173,8 +173,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) CreationS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) CustomLink() PowerpackWidgetTimeseriesDefinitionCustomLinkList {
-	var returns PowerpackWidgetTimeseriesDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -213,8 +213,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) Descripti
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) Event() PowerpackWidgetTimeseriesDefinitionEventList {
-	var returns PowerpackWidgetTimeseriesDefinitionEventList
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) Event() PowerpackWidgetHeatmapDefinitionEventList {
+	var returns PowerpackWidgetHeatmapDefinitionEventList
 	_jsii_.Get(
 		j,
 		"event",
@@ -393,8 +393,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) RequestIn
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) RightYaxis() PowerpackWidgetTimeseriesDefinitionRightYaxisOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRightYaxisOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) RightYaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"rightYaxis",
@@ -513,8 +513,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) TitleSize
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) Yaxis() PowerpackWidgetTimeseriesDefinitionYaxisOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionOutputReference) Yaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

@@ -47,11 +47,39 @@ func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) val
 	return nil
 }
 
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutChildParameters(value *DashboardV2WidgetHostmapDefinitionRequestChild) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutConditionalFormatsParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutEnrichmentParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutFillParameters(value *DashboardV2WidgetHostmapDefinitionRequestFill) error {
 	return nil
 }
 
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutGroupByParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutProjectionParameters(value *DashboardV2WidgetHostmapDefinitionRequestProjection) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutQueryParameters(value *DashboardV2WidgetHostmapDefinitionRequestQuery) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutSizeParameters(value *DashboardV2WidgetHostmapDefinitionRequestSize) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validatePutStyleParameters(value *DashboardV2WidgetHostmapDefinitionRequestStyle) error {
 	return nil
 }
 
@@ -67,7 +95,31 @@ func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) val
 	return nil
 }
 
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetFilterParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetInternalValueParameters(val *DashboardV2WidgetHostmapDefinitionRequest) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetLimitParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetNodeTypeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetNoGroupHostsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetNoMetricHostsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionRequestOutputReference) validateSetRequestTypeParameters(val *string) error {
 	return nil
 }
 

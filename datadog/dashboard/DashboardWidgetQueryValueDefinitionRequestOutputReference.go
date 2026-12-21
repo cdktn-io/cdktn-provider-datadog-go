@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,10 +16,12 @@ type DashboardWidgetQueryValueDefinitionRequestOutputReference interface {
 	Aggregator() *string
 	SetAggregator(val *string)
 	AggregatorInput() *string
-	ApmQuery() DashboardWidgetQueryValueDefinitionRequestApmQueryOutputReference
+	ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardWidgetQueryValueDefinitionRequestApmQuery
-	AuditQuery() DashboardWidgetQueryValueDefinitionRequestAuditQueryOutputReference
+	AuditQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *DashboardWidgetQueryValueDefinitionRequestAuditQuery
+	Comparison() DashboardWidgetQueryValueDefinitionRequestComparisonOutputReference
+	ComparisonInput() *DashboardWidgetQueryValueDefinitionRequestComparison
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -30,31 +32,31 @@ type DashboardWidgetQueryValueDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() DashboardWidgetQueryValueDefinitionRequestConditionalFormatsList
+	ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardWidgetQueryValueDefinitionRequestFormulaList
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetQueryValueDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetQueryValueDefinitionRequestLogQuery
-	ProcessQuery() DashboardWidgetQueryValueDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetQueryValueDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardWidgetQueryValueDefinitionRequestQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardWidgetQueryValueDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetQueryValueDefinitionRequestRumQuery
-	SecurityQuery() DashboardWidgetQueryValueDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardWidgetQueryValueDefinitionRequestSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -90,6 +92,7 @@ type DashboardWidgetQueryValueDefinitionRequestOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmQuery(value *DashboardWidgetQueryValueDefinitionRequestApmQuery)
 	PutAuditQuery(value *DashboardWidgetQueryValueDefinitionRequestAuditQuery)
+	PutComparison(value *DashboardWidgetQueryValueDefinitionRequestComparison)
 	PutConditionalFormats(value interface{})
 	PutFormula(value interface{})
 	PutLogQuery(value *DashboardWidgetQueryValueDefinitionRequestLogQuery)
@@ -100,6 +103,7 @@ type DashboardWidgetQueryValueDefinitionRequestOutputReference interface {
 	ResetAggregator()
 	ResetApmQuery()
 	ResetAuditQuery()
+	ResetComparison()
 	ResetConditionalFormats()
 	ResetFormula()
 	ResetLogQuery()
@@ -143,8 +147,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Ag
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ApmQuery() DashboardWidgetQueryValueDefinitionRequestApmQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -163,8 +167,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) AuditQuery() DashboardWidgetQueryValueDefinitionRequestAuditQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) AuditQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -178,6 +182,26 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Au
 	_jsii_.Get(
 		j,
 		"auditQueryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Comparison() DashboardWidgetQueryValueDefinitionRequestComparisonOutputReference {
+	var returns DashboardWidgetQueryValueDefinitionRequestComparisonOutputReference
+	_jsii_.Get(
+		j,
+		"comparison",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ComparisonInput() *DashboardWidgetQueryValueDefinitionRequestComparison {
+	var returns *DashboardWidgetQueryValueDefinitionRequestComparison
+	_jsii_.Get(
+		j,
+		"comparisonInput",
 		&returns,
 	)
 	return returns
@@ -203,8 +227,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Co
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ConditionalFormats() DashboardWidgetQueryValueDefinitionRequestConditionalFormatsList {
-	var returns DashboardWidgetQueryValueDefinitionRequestConditionalFormatsList
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -233,8 +257,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Formula() DashboardWidgetQueryValueDefinitionRequestFormulaList {
-	var returns DashboardWidgetQueryValueDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -273,8 +297,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) LogQuery() DashboardWidgetQueryValueDefinitionRequestLogQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -293,8 +317,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetQueryValueDefinitionRequestProcessQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -333,8 +357,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Query() DashboardWidgetQueryValueDefinitionRequestQueryList {
-	var returns DashboardWidgetQueryValueDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -353,8 +377,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) RumQuery() DashboardWidgetQueryValueDefinitionRequestRumQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -373,8 +397,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetQueryValueDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -726,6 +750,17 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Pu
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) PutComparison(value *DashboardWidgetQueryValueDefinitionRequestComparison) {
+	if err := d.validatePutComparisonParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putComparison",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) PutConditionalFormats(value interface{}) {
 	if err := d.validatePutConditionalFormatsParameters(value); err != nil {
 		panic(err)
@@ -823,6 +858,14 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) Re
 	_jsii_.InvokeVoid(
 		d,
 		"resetAuditQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) ResetComparison() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetComparison",
 		nil, // no parameters
 	)
 }

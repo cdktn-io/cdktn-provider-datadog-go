@@ -322,9 +322,25 @@ func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetFi
 	return nil
 }
 
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetFreezeThresholdParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetInternalValueParameters(val *SyntheticsTestBrowserStepParams) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetKeepPlayingForParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

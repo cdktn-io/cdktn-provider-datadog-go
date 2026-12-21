@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,13 +28,13 @@ type PowerpackWidgetTreemapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackWidgetTreemapDefinitionRequestFormulaList
+	Formula() PowerpackWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() PowerpackWidgetTreemapDefinitionRequestQueryList
+	Query() PowerpackWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -117,8 +117,8 @@ func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Creat
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Formula() PowerpackWidgetTreemapDefinitionRequestFormulaList {
-	var returns PowerpackWidgetTreemapDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Formula() PowerpackWidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -157,8 +157,8 @@ func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Query() PowerpackWidgetTreemapDefinitionRequestQueryList {
-	var returns PowerpackWidgetTreemapDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionRequestOutputReference) Query() PowerpackWidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",

@@ -5,9 +5,9 @@ package datadatadogteamnotificationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogteamnotificationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogteamnotificationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -33,6 +33,7 @@ type DataDatadogTeamNotificationRuleEmailOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	RecipientEmail() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -135,6 +136,16 @@ func (j *jsiiProxy_DataDatadogTeamNotificationRuleEmailOutputReference) Internal
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogTeamNotificationRuleEmailOutputReference) RecipientEmail() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"recipientEmail",
 		&returns,
 	)
 	return returns

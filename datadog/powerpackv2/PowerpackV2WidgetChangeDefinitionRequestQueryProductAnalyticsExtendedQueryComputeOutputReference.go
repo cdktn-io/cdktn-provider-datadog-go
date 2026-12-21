@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryC
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Rollup() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference
+	Rollup() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference
 	RollupInput() *PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollup
 	// Experimental.
 	TerraformAttribute() *string
@@ -228,8 +228,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeOutputReference) Rollup() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeOutputReference) Rollup() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference
 	_jsii_.Get(
 		j,
 		"rollup",

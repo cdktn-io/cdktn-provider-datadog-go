@@ -5,14 +5,16 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetHostmapDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
+	Child() PowerpackV2WidgetHostmapDefinitionRequestChildOutputReference
+	ChildInput() *PowerpackV2WidgetHostmapDefinitionRequestChild
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -23,19 +25,49 @@ type PowerpackV2WidgetHostmapDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
+	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Enrichment() PowerpackV2WidgetHostmapDefinitionRequestEnrichmentList
+	EnrichmentInput() interface{}
 	Fill() PowerpackV2WidgetHostmapDefinitionRequestFillOutputReference
 	FillInput() *PowerpackV2WidgetHostmapDefinitionRequestFill
+	Filter() *string
+	SetFilter(val *string)
+	FilterInput() *string
 	// Experimental.
 	Fqn() *string
+	GroupBy() PowerpackV2WidgetHostmapDefinitionRequestGroupByList
+	GroupByInput() interface{}
 	InternalValue() *PowerpackV2WidgetHostmapDefinitionRequest
 	SetInternalValue(val *PowerpackV2WidgetHostmapDefinitionRequest)
-	Size() PowerpackV2WidgetHostmapDefinitionRequestSizeOutputReference
+	Limit() *float64
+	SetLimit(val *float64)
+	LimitInput() *float64
+	NodeType() *string
+	SetNodeType(val *string)
+	NodeTypeInput() *string
+	NoGroupHosts() interface{}
+	SetNoGroupHosts(val interface{})
+	NoGroupHostsInput() interface{}
+	NoMetricHosts() interface{}
+	SetNoMetricHosts(val interface{})
+	NoMetricHostsInput() interface{}
+	Projection() PowerpackV2WidgetHostmapDefinitionRequestProjectionOutputReference
+	ProjectionInput() *PowerpackV2WidgetHostmapDefinitionRequestProjection
+	Query() PowerpackV2WidgetHostmapDefinitionRequestQueryOutputReference
+	QueryInput() *PowerpackV2WidgetHostmapDefinitionRequestQuery
+	RequestType() *string
+	SetRequestType(val *string)
+	RequestTypeInput() *string
+	Size() PowerpackV2WidgetHostmapDefinitionRequestFillOutputReference
 	SizeInput() *PowerpackV2WidgetHostmapDefinitionRequestSize
+	Style() PowerpackV2WidgetHostmapDefinitionRequestStyleOutputReference
+	StyleInput() *PowerpackV2WidgetHostmapDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -68,10 +100,30 @@ type PowerpackV2WidgetHostmapDefinitionRequestOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutChild(value *PowerpackV2WidgetHostmapDefinitionRequestChild)
+	PutConditionalFormats(value interface{})
+	PutEnrichment(value interface{})
 	PutFill(value *PowerpackV2WidgetHostmapDefinitionRequestFill)
+	PutGroupBy(value interface{})
+	PutProjection(value *PowerpackV2WidgetHostmapDefinitionRequestProjection)
+	PutQuery(value *PowerpackV2WidgetHostmapDefinitionRequestQuery)
 	PutSize(value *PowerpackV2WidgetHostmapDefinitionRequestSize)
+	PutStyle(value *PowerpackV2WidgetHostmapDefinitionRequestStyle)
+	ResetChild()
+	ResetConditionalFormats()
+	ResetEnrichment()
 	ResetFill()
+	ResetFilter()
+	ResetGroupBy()
+	ResetLimit()
+	ResetNodeType()
+	ResetNoGroupHosts()
+	ResetNoMetricHosts()
+	ResetProjection()
+	ResetQuery()
+	ResetRequestType()
 	ResetSize()
+	ResetStyle()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -85,6 +137,26 @@ type PowerpackV2WidgetHostmapDefinitionRequestOutputReference interface {
 // The jsii proxy struct for PowerpackV2WidgetHostmapDefinitionRequestOutputReference
 type jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Child() PowerpackV2WidgetHostmapDefinitionRequestChildOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestChildOutputReference
+	_jsii_.Get(
+		j,
+		"child",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ChildInput() *PowerpackV2WidgetHostmapDefinitionRequestChild {
+	var returns *PowerpackV2WidgetHostmapDefinitionRequestChild
+	_jsii_.Get(
+		j,
+		"childInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ComplexObjectIndex() interface{} {
@@ -107,11 +179,51 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Com
 	return returns
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
+	_jsii_.Get(
+		j,
+		"conditionalFormats",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ConditionalFormatsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"conditionalFormatsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Enrichment() PowerpackV2WidgetHostmapDefinitionRequestEnrichmentList {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestEnrichmentList
+	_jsii_.Get(
+		j,
+		"enrichment",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) EnrichmentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enrichmentInput",
 		&returns,
 	)
 	return returns
@@ -137,11 +249,51 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Fil
 	return returns
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Filter() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"filter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) FilterInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"filterInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) GroupBy() PowerpackV2WidgetHostmapDefinitionRequestGroupByList {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestGroupByList
+	_jsii_.Get(
+		j,
+		"groupBy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) GroupByInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"groupByInput",
 		&returns,
 	)
 	return returns
@@ -157,8 +309,148 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Int
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Size() PowerpackV2WidgetHostmapDefinitionRequestSizeOutputReference {
-	var returns PowerpackV2WidgetHostmapDefinitionRequestSizeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Limit() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"limit",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) LimitInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"limitInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NodeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nodeType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NodeTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nodeTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NoGroupHosts() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noGroupHosts",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NoGroupHostsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noGroupHostsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NoMetricHosts() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noMetricHosts",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) NoMetricHostsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noMetricHostsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Projection() PowerpackV2WidgetHostmapDefinitionRequestProjectionOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestProjectionOutputReference
+	_jsii_.Get(
+		j,
+		"projection",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ProjectionInput() *PowerpackV2WidgetHostmapDefinitionRequestProjection {
+	var returns *PowerpackV2WidgetHostmapDefinitionRequestProjection
+	_jsii_.Get(
+		j,
+		"projectionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Query() PowerpackV2WidgetHostmapDefinitionRequestQueryOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestQueryOutputReference
+	_jsii_.Get(
+		j,
+		"query",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) QueryInput() *PowerpackV2WidgetHostmapDefinitionRequestQuery {
+	var returns *PowerpackV2WidgetHostmapDefinitionRequestQuery
+	_jsii_.Get(
+		j,
+		"queryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) RequestType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) RequestTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Size() PowerpackV2WidgetHostmapDefinitionRequestFillOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestFillOutputReference
 	_jsii_.Get(
 		j,
 		"size",
@@ -172,6 +464,26 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Siz
 	_jsii_.Get(
 		j,
 		"sizeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Style() PowerpackV2WidgetHostmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestStyleOutputReference
+	_jsii_.Get(
+		j,
+		"style",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) StyleInput() *PowerpackV2WidgetHostmapDefinitionRequestStyle {
+	var returns *PowerpackV2WidgetHostmapDefinitionRequestStyle
+	_jsii_.Get(
+		j,
+		"styleInput",
 		&returns,
 	)
 	return returns
@@ -247,6 +559,17 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetC
 	)
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetFilter(val *string) {
+	if err := j.validateSetFilterParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"filter",
+		val,
+	)
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetInternalValue(val *PowerpackV2WidgetHostmapDefinitionRequest) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -254,6 +577,61 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetI
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetLimit(val *float64) {
+	if err := j.validateSetLimitParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"limit",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetNodeType(val *string) {
+	if err := j.validateSetNodeTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"nodeType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetNoGroupHosts(val interface{}) {
+	if err := j.validateSetNoGroupHostsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"noGroupHosts",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetNoMetricHosts(val interface{}) {
+	if err := j.validateSetNoMetricHostsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"noMetricHosts",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference)SetRequestType(val *string) {
+	if err := j.validateSetRequestTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"requestType",
 		val,
 	)
 }
@@ -466,6 +844,39 @@ func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Int
 	return returns
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutChild(value *PowerpackV2WidgetHostmapDefinitionRequestChild) {
+	if err := p.validatePutChildParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putChild",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutConditionalFormats(value interface{}) {
+	if err := p.validatePutConditionalFormatsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putConditionalFormats",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutEnrichment(value interface{}) {
+	if err := p.validatePutEnrichmentParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putEnrichment",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutFill(value *PowerpackV2WidgetHostmapDefinitionRequestFill) {
 	if err := p.validatePutFillParameters(value); err != nil {
 		panic(err)
@@ -473,6 +884,39 @@ func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Put
 	_jsii_.InvokeVoid(
 		p,
 		"putFill",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutGroupBy(value interface{}) {
+	if err := p.validatePutGroupByParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putGroupBy",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutProjection(value *PowerpackV2WidgetHostmapDefinitionRequestProjection) {
+	if err := p.validatePutProjectionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putProjection",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutQuery(value *PowerpackV2WidgetHostmapDefinitionRequestQuery) {
+	if err := p.validatePutQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putQuery",
 		[]interface{}{value},
 	)
 }
@@ -488,6 +932,41 @@ func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Put
 	)
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) PutStyle(value *PowerpackV2WidgetHostmapDefinitionRequestStyle) {
+	if err := p.validatePutStyleParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putStyle",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetChild() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetChild",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetConditionalFormats() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetConditionalFormats",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetEnrichment() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetEnrichment",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetFill() {
 	_jsii_.InvokeVoid(
 		p,
@@ -496,10 +975,90 @@ func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) Res
 	)
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetFilter() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetFilter",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetGroupBy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetGroupBy",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetLimit() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetLimit",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetNodeType() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetNodeType",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetNoGroupHosts() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetNoGroupHosts",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetNoMetricHosts() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetNoMetricHosts",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetProjection() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetProjection",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetQuery() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetQuery",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetRequestType() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetRequestType",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetSize() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetSize",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) ResetStyle() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetStyle",
 		nil, // no parameters
 	)
 }

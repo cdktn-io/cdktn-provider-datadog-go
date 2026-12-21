@@ -47,6 +47,14 @@ func (a *jsiiProxy_ActionConnectionFreshserviceApiKeyOutputReference) validateIn
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionFreshserviceApiKeyOutputReference) validatePutApiKeyAwsSecretsManagerParameters(value *ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionFreshserviceApiKeyOutputReference) validatePutDomainAwsSecretsManagerParameters(value *ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionFreshserviceApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

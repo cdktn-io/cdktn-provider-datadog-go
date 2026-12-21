@@ -93,6 +93,50 @@ func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validateInterpo
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutApiKeyAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutAppKeyAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutDatacenterAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutSubdomainAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeySubdomainAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")

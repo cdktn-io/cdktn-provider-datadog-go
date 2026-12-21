@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,13 +28,13 @@ type PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Flat() PowerpackV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference
+	Flat() PowerpackV2WidgetToplistDefinitionStyleDisplayFlatOutputReference
 	FlatInput() *PowerpackV2WidgetBarChartDefinitionStyleDisplayFlat
 	// Experimental.
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetBarChartDefinitionStyleDisplay
 	SetInternalValue(val *PowerpackV2WidgetBarChartDefinitionStyleDisplay)
-	Stacked() PowerpackV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference
+	Stacked() PowerpackV2WidgetToplistDefinitionStyleDisplayStackedOutputReference
 	StackedInput() *PowerpackV2WidgetBarChartDefinitionStyleDisplayStacked
 	// Experimental.
 	TerraformAttribute() *string
@@ -117,8 +117,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReference) Flat() PowerpackV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReference) Flat() PowerpackV2WidgetToplistDefinitionStyleDisplayFlatOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionStyleDisplayFlatOutputReference
 	_jsii_.Get(
 		j,
 		"flat",
@@ -157,8 +157,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReference) Stacked() PowerpackV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionStyleDisplayOutputReference) Stacked() PowerpackV2WidgetToplistDefinitionStyleDisplayStackedOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionStyleDisplayStackedOutputReference
 	_jsii_.Get(
 		j,
 		"stacked",

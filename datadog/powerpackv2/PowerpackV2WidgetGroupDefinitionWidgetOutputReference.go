@@ -5,25 +5,25 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetGroupDefinitionWidgetOutputReference interface {
 	cdktn.ComplexObject
-	AlertGraphDefinition() PowerpackV2WidgetGroupDefinitionWidgetAlertGraphDefinitionOutputReference
+	AlertGraphDefinition() PowerpackV2WidgetAlertGraphDefinitionOutputReference
 	AlertGraphDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetAlertGraphDefinition
-	AlertValueDefinition() PowerpackV2WidgetGroupDefinitionWidgetAlertValueDefinitionOutputReference
+	AlertValueDefinition() PowerpackV2WidgetAlertValueDefinitionOutputReference
 	AlertValueDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetAlertValueDefinition
-	BarChartDefinition() PowerpackV2WidgetGroupDefinitionWidgetBarChartDefinitionOutputReference
+	BarChartDefinition() PowerpackV2WidgetBarChartDefinitionOutputReference
 	BarChartDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetBarChartDefinition
-	ChangeDefinition() PowerpackV2WidgetGroupDefinitionWidgetChangeDefinitionOutputReference
+	ChangeDefinition() PowerpackV2WidgetChangeDefinitionOutputReference
 	ChangeDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetChangeDefinition
-	CheckStatusDefinition() PowerpackV2WidgetGroupDefinitionWidgetCheckStatusDefinitionOutputReference
+	CheckStatusDefinition() PowerpackV2WidgetCheckStatusDefinitionOutputReference
 	CheckStatusDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetCheckStatusDefinition
-	CohortDefinition() PowerpackV2WidgetGroupDefinitionWidgetCohortDefinitionOutputReference
+	CohortDefinition() PowerpackV2WidgetCohortDefinitionOutputReference
 	CohortDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetCohortDefinition
 	// the index of the complex object in a list.
 	// Experimental.
@@ -40,64 +40,66 @@ type PowerpackV2WidgetGroupDefinitionWidgetOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	DistributionDefinition() PowerpackV2WidgetGroupDefinitionWidgetDistributionDefinitionOutputReference
+	DistributionDefinition() PowerpackV2WidgetDistributionDefinitionOutputReference
 	DistributionDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetDistributionDefinition
-	EventStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetEventStreamDefinitionOutputReference
+	EmbeddedAppDefinition() PowerpackV2WidgetEmbeddedAppDefinitionOutputReference
+	EmbeddedAppDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition
+	EventStreamDefinition() PowerpackV2WidgetEventStreamDefinitionOutputReference
 	EventStreamDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetEventStreamDefinition
-	EventTimelineDefinition() PowerpackV2WidgetGroupDefinitionWidgetEventTimelineDefinitionOutputReference
+	EventTimelineDefinition() PowerpackV2WidgetEventTimelineDefinitionOutputReference
 	EventTimelineDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetEventTimelineDefinition
 	// Experimental.
 	Fqn() *string
-	FreeTextDefinition() PowerpackV2WidgetGroupDefinitionWidgetFreeTextDefinitionOutputReference
+	FreeTextDefinition() PowerpackV2WidgetFreeTextDefinitionOutputReference
 	FreeTextDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetFreeTextDefinition
-	FunnelDefinition() PowerpackV2WidgetGroupDefinitionWidgetFunnelDefinitionOutputReference
+	FunnelDefinition() PowerpackV2WidgetFunnelDefinitionOutputReference
 	FunnelDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetFunnelDefinition
-	GeomapDefinition() PowerpackV2WidgetGroupDefinitionWidgetGeomapDefinitionOutputReference
+	GeomapDefinition() PowerpackV2WidgetGeomapDefinitionOutputReference
 	GeomapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetGeomapDefinition
-	HeatmapDefinition() PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinitionOutputReference
+	HeatmapDefinition() PowerpackV2WidgetHeatmapDefinitionOutputReference
 	HeatmapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinition
-	HostmapDefinition() PowerpackV2WidgetGroupDefinitionWidgetHostmapDefinitionOutputReference
+	HostmapDefinition() PowerpackV2WidgetHostmapDefinitionOutputReference
 	HostmapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetHostmapDefinition
 	Id() *float64
 	SetId(val *float64)
 	IdInput() *float64
-	IframeDefinition() PowerpackV2WidgetGroupDefinitionWidgetIframeDefinitionOutputReference
+	IframeDefinition() PowerpackV2WidgetIframeDefinitionOutputReference
 	IframeDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetIframeDefinition
-	ImageDefinition() PowerpackV2WidgetGroupDefinitionWidgetImageDefinitionOutputReference
+	ImageDefinition() PowerpackV2WidgetImageDefinitionOutputReference
 	ImageDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetImageDefinition
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	ListStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetListStreamDefinitionOutputReference
+	ListStreamDefinition() PowerpackV2WidgetListStreamDefinitionOutputReference
 	ListStreamDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetListStreamDefinition
-	LogStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetLogStreamDefinitionOutputReference
+	LogStreamDefinition() PowerpackV2WidgetLogStreamDefinitionOutputReference
 	LogStreamDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetLogStreamDefinition
-	ManageStatusDefinition() PowerpackV2WidgetGroupDefinitionWidgetManageStatusDefinitionOutputReference
+	ManageStatusDefinition() PowerpackV2WidgetManageStatusDefinitionOutputReference
 	ManageStatusDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetManageStatusDefinition
-	NoteDefinition() PowerpackV2WidgetGroupDefinitionWidgetNoteDefinitionOutputReference
+	NoteDefinition() PowerpackV2WidgetNoteDefinitionOutputReference
 	NoteDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetNoteDefinition
-	PointPlotDefinition() PowerpackV2WidgetGroupDefinitionWidgetPointPlotDefinitionOutputReference
+	PointPlotDefinition() PowerpackV2WidgetPointPlotDefinitionOutputReference
 	PointPlotDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetPointPlotDefinition
-	ProductAnalyticsFunnelDefinition() PowerpackV2WidgetGroupDefinitionWidgetProductAnalyticsFunnelDefinitionOutputReference
+	ProductAnalyticsFunnelDefinition() PowerpackV2WidgetProductAnalyticsFunnelDefinitionOutputReference
 	ProductAnalyticsFunnelDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetProductAnalyticsFunnelDefinition
-	QueryTableDefinition() PowerpackV2WidgetGroupDefinitionWidgetQueryTableDefinitionOutputReference
+	QueryTableDefinition() PowerpackV2WidgetQueryTableDefinitionOutputReference
 	QueryTableDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetQueryTableDefinition
-	QueryValueDefinition() PowerpackV2WidgetGroupDefinitionWidgetQueryValueDefinitionOutputReference
+	QueryValueDefinition() PowerpackV2WidgetQueryValueDefinitionOutputReference
 	QueryValueDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetQueryValueDefinition
-	RetentionCurveDefinition() PowerpackV2WidgetGroupDefinitionWidgetRetentionCurveDefinitionOutputReference
+	RetentionCurveDefinition() PowerpackV2WidgetRetentionCurveDefinitionOutputReference
 	RetentionCurveDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetRetentionCurveDefinition
-	RunWorkflowDefinition() PowerpackV2WidgetGroupDefinitionWidgetRunWorkflowDefinitionOutputReference
+	RunWorkflowDefinition() PowerpackV2WidgetRunWorkflowDefinitionOutputReference
 	RunWorkflowDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetRunWorkflowDefinition
-	SankeyDefinition() PowerpackV2WidgetGroupDefinitionWidgetSankeyDefinitionOutputReference
+	SankeyDefinition() PowerpackV2WidgetSankeyDefinitionOutputReference
 	SankeyDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetSankeyDefinition
-	ScatterplotDefinition() PowerpackV2WidgetGroupDefinitionWidgetScatterplotDefinitionOutputReference
+	ScatterplotDefinition() PowerpackV2WidgetScatterplotDefinitionOutputReference
 	ScatterplotDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetScatterplotDefinition
-	ServiceLevelObjectiveDefinition() PowerpackV2WidgetGroupDefinitionWidgetServiceLevelObjectiveDefinitionOutputReference
+	ServiceLevelObjectiveDefinition() PowerpackV2WidgetServiceLevelObjectiveDefinitionOutputReference
 	ServiceLevelObjectiveDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetServiceLevelObjectiveDefinition
-	ServicemapDefinition() PowerpackV2WidgetGroupDefinitionWidgetServicemapDefinitionOutputReference
+	ServicemapDefinition() PowerpackV2WidgetServicemapDefinitionOutputReference
 	ServicemapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetServicemapDefinition
-	SloListDefinition() PowerpackV2WidgetGroupDefinitionWidgetSloListDefinitionOutputReference
+	SloListDefinition() PowerpackV2WidgetSloListDefinitionOutputReference
 	SloListDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetSloListDefinition
-	SunburstDefinition() PowerpackV2WidgetGroupDefinitionWidgetSunburstDefinitionOutputReference
+	SunburstDefinition() PowerpackV2WidgetSunburstDefinitionOutputReference
 	SunburstDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetSunburstDefinition
 	// Experimental.
 	TerraformAttribute() *string
@@ -107,19 +109,19 @@ type PowerpackV2WidgetGroupDefinitionWidgetOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TimeseriesDefinition() PowerpackV2WidgetGroupDefinitionWidgetTimeseriesDefinitionOutputReference
+	TimeseriesDefinition() PowerpackV2WidgetTimeseriesDefinitionOutputReference
 	TimeseriesDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetTimeseriesDefinition
-	ToplistDefinition() PowerpackV2WidgetGroupDefinitionWidgetToplistDefinitionOutputReference
+	ToplistDefinition() PowerpackV2WidgetToplistDefinitionOutputReference
 	ToplistDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetToplistDefinition
-	TopologyMapDefinition() PowerpackV2WidgetGroupDefinitionWidgetTopologyMapDefinitionOutputReference
+	TopologyMapDefinition() PowerpackV2WidgetTopologyMapDefinitionOutputReference
 	TopologyMapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetTopologyMapDefinition
-	TraceServiceDefinition() PowerpackV2WidgetGroupDefinitionWidgetTraceServiceDefinitionOutputReference
+	TraceServiceDefinition() PowerpackV2WidgetTraceServiceDefinitionOutputReference
 	TraceServiceDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetTraceServiceDefinition
-	TreemapDefinition() PowerpackV2WidgetGroupDefinitionWidgetTreemapDefinitionOutputReference
+	TreemapDefinition() PowerpackV2WidgetTreemapDefinitionOutputReference
 	TreemapDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetTreemapDefinition
-	WidgetLayout() PowerpackV2WidgetGroupDefinitionWidgetWidgetLayoutOutputReference
+	WidgetLayout() PowerpackV2WidgetWidgetLayoutOutputReference
 	WidgetLayoutInput() *PowerpackV2WidgetGroupDefinitionWidgetWidgetLayout
-	WildcardDefinition() PowerpackV2WidgetGroupDefinitionWidgetWildcardDefinitionOutputReference
+	WildcardDefinition() PowerpackV2WidgetWildcardDefinitionOutputReference
 	WildcardDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetWildcardDefinition
 	// Experimental.
 	ComputeFqn() *string
@@ -152,6 +154,7 @@ type PowerpackV2WidgetGroupDefinitionWidgetOutputReference interface {
 	PutCheckStatusDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetCheckStatusDefinition)
 	PutCohortDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetCohortDefinition)
 	PutDistributionDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetDistributionDefinition)
+	PutEmbeddedAppDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition)
 	PutEventStreamDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetEventStreamDefinition)
 	PutEventTimelineDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetEventTimelineDefinition)
 	PutFreeTextDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetFreeTextDefinition)
@@ -191,6 +194,7 @@ type PowerpackV2WidgetGroupDefinitionWidgetOutputReference interface {
 	ResetCheckStatusDefinition()
 	ResetCohortDefinition()
 	ResetDistributionDefinition()
+	ResetEmbeddedAppDefinition()
 	ResetEventStreamDefinition()
 	ResetEventTimelineDefinition()
 	ResetFreeTextDefinition()
@@ -239,8 +243,8 @@ type jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference struct {
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertGraphDefinition() PowerpackV2WidgetGroupDefinitionWidgetAlertGraphDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetAlertGraphDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertGraphDefinition() PowerpackV2WidgetAlertGraphDefinitionOutputReference {
+	var returns PowerpackV2WidgetAlertGraphDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"alertGraphDefinition",
@@ -259,8 +263,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertG
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertValueDefinition() PowerpackV2WidgetGroupDefinitionWidgetAlertValueDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetAlertValueDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertValueDefinition() PowerpackV2WidgetAlertValueDefinitionOutputReference {
+	var returns PowerpackV2WidgetAlertValueDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"alertValueDefinition",
@@ -279,8 +283,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) AlertV
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) BarChartDefinition() PowerpackV2WidgetGroupDefinitionWidgetBarChartDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetBarChartDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) BarChartDefinition() PowerpackV2WidgetBarChartDefinitionOutputReference {
+	var returns PowerpackV2WidgetBarChartDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"barChartDefinition",
@@ -299,8 +303,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) BarCha
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ChangeDefinition() PowerpackV2WidgetGroupDefinitionWidgetChangeDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetChangeDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ChangeDefinition() PowerpackV2WidgetChangeDefinitionOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"changeDefinition",
@@ -319,8 +323,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Change
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) CheckStatusDefinition() PowerpackV2WidgetGroupDefinitionWidgetCheckStatusDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetCheckStatusDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) CheckStatusDefinition() PowerpackV2WidgetCheckStatusDefinitionOutputReference {
+	var returns PowerpackV2WidgetCheckStatusDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"checkStatusDefinition",
@@ -339,8 +343,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) CheckS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) CohortDefinition() PowerpackV2WidgetGroupDefinitionWidgetCohortDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetCohortDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) CohortDefinition() PowerpackV2WidgetCohortDefinitionOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"cohortDefinition",
@@ -389,8 +393,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Creati
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) DistributionDefinition() PowerpackV2WidgetGroupDefinitionWidgetDistributionDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetDistributionDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) DistributionDefinition() PowerpackV2WidgetDistributionDefinitionOutputReference {
+	var returns PowerpackV2WidgetDistributionDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"distributionDefinition",
@@ -409,8 +413,28 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Distri
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EventStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetEventStreamDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetEventStreamDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EmbeddedAppDefinition() PowerpackV2WidgetEmbeddedAppDefinitionOutputReference {
+	var returns PowerpackV2WidgetEmbeddedAppDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EmbeddedAppDefinitionInput() *PowerpackV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition {
+	var returns *PowerpackV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EventStreamDefinition() PowerpackV2WidgetEventStreamDefinitionOutputReference {
+	var returns PowerpackV2WidgetEventStreamDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"eventStreamDefinition",
@@ -429,8 +453,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EventS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EventTimelineDefinition() PowerpackV2WidgetGroupDefinitionWidgetEventTimelineDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetEventTimelineDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) EventTimelineDefinition() PowerpackV2WidgetEventTimelineDefinitionOutputReference {
+	var returns PowerpackV2WidgetEventTimelineDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"eventTimelineDefinition",
@@ -459,8 +483,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Fqn() 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) FreeTextDefinition() PowerpackV2WidgetGroupDefinitionWidgetFreeTextDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetFreeTextDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) FreeTextDefinition() PowerpackV2WidgetFreeTextDefinitionOutputReference {
+	var returns PowerpackV2WidgetFreeTextDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"freeTextDefinition",
@@ -479,8 +503,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) FreeTe
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) FunnelDefinition() PowerpackV2WidgetGroupDefinitionWidgetFunnelDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetFunnelDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) FunnelDefinition() PowerpackV2WidgetFunnelDefinitionOutputReference {
+	var returns PowerpackV2WidgetFunnelDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"funnelDefinition",
@@ -499,8 +523,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Funnel
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) GeomapDefinition() PowerpackV2WidgetGroupDefinitionWidgetGeomapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetGeomapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) GeomapDefinition() PowerpackV2WidgetGeomapDefinitionOutputReference {
+	var returns PowerpackV2WidgetGeomapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"geomapDefinition",
@@ -519,8 +543,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Geomap
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) HeatmapDefinition() PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) HeatmapDefinition() PowerpackV2WidgetHeatmapDefinitionOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"heatmapDefinition",
@@ -539,8 +563,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Heatma
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) HostmapDefinition() PowerpackV2WidgetGroupDefinitionWidgetHostmapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetHostmapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) HostmapDefinition() PowerpackV2WidgetHostmapDefinitionOutputReference {
+	var returns PowerpackV2WidgetHostmapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"hostmapDefinition",
@@ -579,8 +603,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) IdInpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) IframeDefinition() PowerpackV2WidgetGroupDefinitionWidgetIframeDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetIframeDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) IframeDefinition() PowerpackV2WidgetIframeDefinitionOutputReference {
+	var returns PowerpackV2WidgetIframeDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"iframeDefinition",
@@ -599,8 +623,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Iframe
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ImageDefinition() PowerpackV2WidgetGroupDefinitionWidgetImageDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetImageDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ImageDefinition() PowerpackV2WidgetImageDefinitionOutputReference {
+	var returns PowerpackV2WidgetImageDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"imageDefinition",
@@ -629,8 +653,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Intern
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ListStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetListStreamDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetListStreamDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ListStreamDefinition() PowerpackV2WidgetListStreamDefinitionOutputReference {
+	var returns PowerpackV2WidgetListStreamDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"listStreamDefinition",
@@ -649,8 +673,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ListSt
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) LogStreamDefinition() PowerpackV2WidgetGroupDefinitionWidgetLogStreamDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetLogStreamDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) LogStreamDefinition() PowerpackV2WidgetLogStreamDefinitionOutputReference {
+	var returns PowerpackV2WidgetLogStreamDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"logStreamDefinition",
@@ -669,8 +693,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) LogStr
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ManageStatusDefinition() PowerpackV2WidgetGroupDefinitionWidgetManageStatusDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetManageStatusDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ManageStatusDefinition() PowerpackV2WidgetManageStatusDefinitionOutputReference {
+	var returns PowerpackV2WidgetManageStatusDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"manageStatusDefinition",
@@ -689,8 +713,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Manage
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) NoteDefinition() PowerpackV2WidgetGroupDefinitionWidgetNoteDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetNoteDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) NoteDefinition() PowerpackV2WidgetNoteDefinitionOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"noteDefinition",
@@ -709,8 +733,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) NoteDe
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) PointPlotDefinition() PowerpackV2WidgetGroupDefinitionWidgetPointPlotDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetPointPlotDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) PointPlotDefinition() PowerpackV2WidgetPointPlotDefinitionOutputReference {
+	var returns PowerpackV2WidgetPointPlotDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"pointPlotDefinition",
@@ -729,8 +753,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) PointP
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ProductAnalyticsFunnelDefinition() PowerpackV2WidgetGroupDefinitionWidgetProductAnalyticsFunnelDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetProductAnalyticsFunnelDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ProductAnalyticsFunnelDefinition() PowerpackV2WidgetProductAnalyticsFunnelDefinitionOutputReference {
+	var returns PowerpackV2WidgetProductAnalyticsFunnelDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"productAnalyticsFunnelDefinition",
@@ -749,8 +773,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Produc
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryTableDefinition() PowerpackV2WidgetGroupDefinitionWidgetQueryTableDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetQueryTableDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryTableDefinition() PowerpackV2WidgetQueryTableDefinitionOutputReference {
+	var returns PowerpackV2WidgetQueryTableDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"queryTableDefinition",
@@ -769,8 +793,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryT
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryValueDefinition() PowerpackV2WidgetGroupDefinitionWidgetQueryValueDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetQueryValueDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryValueDefinition() PowerpackV2WidgetQueryValueDefinitionOutputReference {
+	var returns PowerpackV2WidgetQueryValueDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"queryValueDefinition",
@@ -789,8 +813,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) QueryV
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) RetentionCurveDefinition() PowerpackV2WidgetGroupDefinitionWidgetRetentionCurveDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetRetentionCurveDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) RetentionCurveDefinition() PowerpackV2WidgetRetentionCurveDefinitionOutputReference {
+	var returns PowerpackV2WidgetRetentionCurveDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"retentionCurveDefinition",
@@ -809,8 +833,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Retent
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) RunWorkflowDefinition() PowerpackV2WidgetGroupDefinitionWidgetRunWorkflowDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetRunWorkflowDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) RunWorkflowDefinition() PowerpackV2WidgetRunWorkflowDefinitionOutputReference {
+	var returns PowerpackV2WidgetRunWorkflowDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"runWorkflowDefinition",
@@ -829,8 +853,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) RunWor
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SankeyDefinition() PowerpackV2WidgetGroupDefinitionWidgetSankeyDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetSankeyDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SankeyDefinition() PowerpackV2WidgetSankeyDefinitionOutputReference {
+	var returns PowerpackV2WidgetSankeyDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"sankeyDefinition",
@@ -849,8 +873,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Sankey
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ScatterplotDefinition() PowerpackV2WidgetGroupDefinitionWidgetScatterplotDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetScatterplotDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ScatterplotDefinition() PowerpackV2WidgetScatterplotDefinitionOutputReference {
+	var returns PowerpackV2WidgetScatterplotDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"scatterplotDefinition",
@@ -869,8 +893,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Scatte
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ServiceLevelObjectiveDefinition() PowerpackV2WidgetGroupDefinitionWidgetServiceLevelObjectiveDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetServiceLevelObjectiveDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ServiceLevelObjectiveDefinition() PowerpackV2WidgetServiceLevelObjectiveDefinitionOutputReference {
+	var returns PowerpackV2WidgetServiceLevelObjectiveDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"serviceLevelObjectiveDefinition",
@@ -889,8 +913,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Servic
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ServicemapDefinition() PowerpackV2WidgetGroupDefinitionWidgetServicemapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetServicemapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ServicemapDefinition() PowerpackV2WidgetServicemapDefinitionOutputReference {
+	var returns PowerpackV2WidgetServicemapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"servicemapDefinition",
@@ -909,8 +933,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Servic
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SloListDefinition() PowerpackV2WidgetGroupDefinitionWidgetSloListDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetSloListDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SloListDefinition() PowerpackV2WidgetSloListDefinitionOutputReference {
+	var returns PowerpackV2WidgetSloListDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"sloListDefinition",
@@ -929,8 +953,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SloLis
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SunburstDefinition() PowerpackV2WidgetGroupDefinitionWidgetSunburstDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetSunburstDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) SunburstDefinition() PowerpackV2WidgetSunburstDefinitionOutputReference {
+	var returns PowerpackV2WidgetSunburstDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"sunburstDefinition",
@@ -969,8 +993,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Terraf
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TimeseriesDefinition() PowerpackV2WidgetGroupDefinitionWidgetTimeseriesDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetTimeseriesDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TimeseriesDefinition() PowerpackV2WidgetTimeseriesDefinitionOutputReference {
+	var returns PowerpackV2WidgetTimeseriesDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"timeseriesDefinition",
@@ -989,8 +1013,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Timese
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ToplistDefinition() PowerpackV2WidgetGroupDefinitionWidgetToplistDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetToplistDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ToplistDefinition() PowerpackV2WidgetToplistDefinitionOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"toplistDefinition",
@@ -1009,8 +1033,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Toplis
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TopologyMapDefinition() PowerpackV2WidgetGroupDefinitionWidgetTopologyMapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetTopologyMapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TopologyMapDefinition() PowerpackV2WidgetTopologyMapDefinitionOutputReference {
+	var returns PowerpackV2WidgetTopologyMapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"topologyMapDefinition",
@@ -1029,8 +1053,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Topolo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TraceServiceDefinition() PowerpackV2WidgetGroupDefinitionWidgetTraceServiceDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetTraceServiceDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TraceServiceDefinition() PowerpackV2WidgetTraceServiceDefinitionOutputReference {
+	var returns PowerpackV2WidgetTraceServiceDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"traceServiceDefinition",
@@ -1049,8 +1073,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TraceS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TreemapDefinition() PowerpackV2WidgetGroupDefinitionWidgetTreemapDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetTreemapDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) TreemapDefinition() PowerpackV2WidgetTreemapDefinitionOutputReference {
+	var returns PowerpackV2WidgetTreemapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"treemapDefinition",
@@ -1069,8 +1093,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Treema
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) WidgetLayout() PowerpackV2WidgetGroupDefinitionWidgetWidgetLayoutOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetWidgetLayoutOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) WidgetLayout() PowerpackV2WidgetWidgetLayoutOutputReference {
+	var returns PowerpackV2WidgetWidgetLayoutOutputReference
 	_jsii_.Get(
 		j,
 		"widgetLayout",
@@ -1089,8 +1113,8 @@ func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) Widget
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) WildcardDefinition() PowerpackV2WidgetGroupDefinitionWidgetWildcardDefinitionOutputReference {
-	var returns PowerpackV2WidgetGroupDefinitionWidgetWildcardDefinitionOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) WildcardDefinition() PowerpackV2WidgetWildcardDefinitionOutputReference {
+	var returns PowerpackV2WidgetWildcardDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"wildcardDefinition",
@@ -1462,6 +1486,17 @@ func (p *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) PutDis
 	_jsii_.InvokeVoid(
 		p,
 		"putDistributionDefinition",
+		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) PutEmbeddedAppDefinition(value *PowerpackV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition) {
+	if err := p.validatePutEmbeddedAppDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putEmbeddedAppDefinition",
 		[]interface{}{value},
 	)
 }
@@ -1870,6 +1905,14 @@ func (p *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ResetD
 	_jsii_.InvokeVoid(
 		p,
 		"resetDistributionDefinition",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetGroupDefinitionWidgetOutputReference) ResetEmbeddedAppDefinition() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetEmbeddedAppDefinition",
 		nil, // no parameters
 	)
 }

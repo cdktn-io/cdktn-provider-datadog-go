@@ -39,6 +39,10 @@ func (j *jsiiProxy_DatadogProvider) validateSetDefaultTagsParameters(val *Datado
 	return nil
 }
 
+func (j *jsiiProxy_DatadogProvider) validateSetUsePupParameters(val interface{}) error {
+	return nil
+}
+
 func validateNewDatadogProviderParameters(scope constructs.Construct, id *string, config *DatadogProviderConfig) error {
 	return nil
 }

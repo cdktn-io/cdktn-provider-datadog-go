@@ -7,6 +7,10 @@ package logsrestrictionquery
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsRestrictionQuery) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsRestrictionQuery) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsRestrictionQuery) validateGetStringMapAttributeParameters
 }
 
 func (l *jsiiProxy_LogsRestrictionQuery) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsRestrictionQuery) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

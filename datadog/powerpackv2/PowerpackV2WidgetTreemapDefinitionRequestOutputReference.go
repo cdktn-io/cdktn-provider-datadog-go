@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,17 +28,17 @@ type PowerpackV2WidgetTreemapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetTreemapDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() PowerpackV2WidgetTreemapDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	Sort() PowerpackV2WidgetTreemapDefinitionRequestSortOutputReference
+	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetTreemapDefinitionRequestSort
-	Style() PowerpackV2WidgetTreemapDefinitionRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetTreemapDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -125,8 +125,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Cre
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Formula() PowerpackV2WidgetTreemapDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetTreemapDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -165,8 +165,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Int
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Query() PowerpackV2WidgetTreemapDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetTreemapDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -185,8 +185,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Que
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Sort() PowerpackV2WidgetTreemapDefinitionRequestSortOutputReference {
-	var returns PowerpackV2WidgetTreemapDefinitionRequestSortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -205,8 +205,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Sor
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Style() PowerpackV2WidgetTreemapDefinitionRequestStyleOutputReference {
-	var returns PowerpackV2WidgetTreemapDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTreemapDefinitionRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

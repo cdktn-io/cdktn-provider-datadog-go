@@ -5,9 +5,9 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,9 +31,11 @@ type DataDatadogActionConnectionServiceNowBasicAuthOutputReference interface {
 	// Experimental.
 	Fqn() *string
 	Instance() *string
+	InstanceAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Password() *string
+	PasswordAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -43,6 +45,7 @@ type DataDatadogActionConnectionServiceNowBasicAuthOutputReference interface {
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
 	Username() *string
+	UsernameAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -132,6 +135,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference) InstanceAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"instanceAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference) InternalValue() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -147,6 +160,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference
 	_jsii_.Get(
 		j,
 		"password",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference) PasswordAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"passwordAwsSecretsManager",
 		&returns,
 	)
 	return returns
@@ -177,6 +200,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference
 	_jsii_.Get(
 		j,
 		"username",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionServiceNowBasicAuthOutputReference) UsernameAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"usernameAwsSecretsManager",
 		&returns,
 	)
 	return returns

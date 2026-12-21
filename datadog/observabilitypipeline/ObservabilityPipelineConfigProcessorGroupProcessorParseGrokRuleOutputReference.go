@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -37,7 +37,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputRefere
 	Source() *string
 	SetSource(val *string)
 	SourceInput() *string
-	SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleSupportRuleList
+	SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	SupportRuleInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -180,8 +180,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference) SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleSupportRuleList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleSupportRuleList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference) SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	_jsii_.Get(
 		j,
 		"supportRule",

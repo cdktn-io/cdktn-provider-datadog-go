@@ -47,6 +47,10 @@ func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) validateInte
 	return nil
 }
 
+func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) validatePutAgentParameters(value *OnCallEscalationPolicyStepTargetAgent) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

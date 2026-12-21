@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -36,8 +36,14 @@ type DashboardWidgetAlertValueDefinitionOutputReference interface {
 	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetAlertValueDefinition
 	SetInternalValue(val *DashboardWidgetAlertValueDefinition)
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	Precision() *float64
 	SetPrecision(val *float64)
 	PrecisionInput() *float64
@@ -52,6 +58,8 @@ type DashboardWidgetAlertValueDefinitionOutputReference interface {
 	TextAlign() *string
 	SetTextAlign(val *string)
 	TextAlignInput() *string
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetAlertValueDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -88,9 +96,13 @@ type DashboardWidgetAlertValueDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetAlertValueDefinitionTime)
 	ResetDescription()
+	ResetHideIncompleteCostData()
+	ResetLiveSpan()
 	ResetPrecision()
 	ResetTextAlign()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -190,11 +202,51 @@ func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) Fqn() *st
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) InternalValue() *DashboardWidgetAlertValueDefinition {
 	var returns *DashboardWidgetAlertValueDefinition
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -255,6 +307,26 @@ func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) TextAlign
 	_jsii_.Get(
 		j,
 		"textAlignInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) TimeInput() *DashboardWidgetAlertValueDefinitionTime {
+	var returns *DashboardWidgetAlertValueDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -412,6 +484,17 @@ func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference)SetDescrip
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference)SetInternalValue(val *DashboardWidgetAlertValueDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -419,6 +502,17 @@ func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference)SetInterna
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -697,10 +791,37 @@ func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) Interpola
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) PutTime(value *DashboardWidgetAlertValueDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) ResetDescription() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
 		nil, // no parameters
 	)
 }
@@ -717,6 +838,14 @@ func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) ResetText
 	_jsii_.InvokeVoid(
 		d,
 		"resetTextAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

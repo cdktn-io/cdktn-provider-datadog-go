@@ -5,15 +5,16 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference interface {
 	cdktn.ComplexObject
 	AuthEmail() *string
+	AuthEmailAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -32,6 +33,7 @@ type DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference interfac
 	// Experimental.
 	Fqn() *string
 	GlobalApiKey() *string
+	GlobalApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	// Experimental.
@@ -91,6 +93,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionCloudflareGlobalApiTokenOutputRefe
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference) AuthEmailAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"authEmailAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -136,6 +148,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionCloudflareGlobalApiTokenOutputRefe
 	_jsii_.Get(
 		j,
 		"globalApiKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference) GlobalApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"globalApiKeyAwsSecretsManager",
 		&returns,
 	)
 	return returns

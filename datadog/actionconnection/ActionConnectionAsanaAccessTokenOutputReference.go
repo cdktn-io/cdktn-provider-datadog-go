@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type ActionConnectionAsanaAccessTokenOutputReference interface {
 	cdktn.ComplexObject
 	AccessToken() *string
 	SetAccessToken(val *string)
+	AccessTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	AccessTokenAwsSecretsManagerInput() interface{}
 	AccessTokenInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -67,7 +69,9 @@ type ActionConnectionAsanaAccessTokenOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAccessTokenAwsSecretsManager(value *ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager)
 	ResetAccessToken()
+	ResetAccessTokenAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -88,6 +92,26 @@ func (j *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) AccessToken(
 	_jsii_.Get(
 		j,
 		"accessToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) AccessTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"accessTokenAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) AccessTokenAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"accessTokenAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -453,10 +477,29 @@ func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) Interpolatio
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) PutAccessTokenAwsSecretsManager(value *ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager) {
+	if err := a.validatePutAccessTokenAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putAccessTokenAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) ResetAccessToken() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetAccessToken",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) ResetAccessTokenAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetAccessTokenAwsSecretsManager",
 		nil, // no parameters
 	)
 }

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,6 +44,8 @@ type DashboardWidgetDistributionDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
+	Marker() DashboardWidgetHeatmapDefinitionMarkerList
+	MarkerInput() interface{}
 	Request() DashboardWidgetDistributionDefinitionRequestList
 	RequestInput() interface{}
 	ShowLegend() interface{}
@@ -57,6 +59,8 @@ type DashboardWidgetDistributionDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetDistributionDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -68,7 +72,7 @@ type DashboardWidgetDistributionDefinitionOutputReference interface {
 	TitleSizeInput() *string
 	Xaxis() DashboardWidgetDistributionDefinitionXaxisOutputReference
 	XaxisInput() *DashboardWidgetDistributionDefinitionXaxis
-	Yaxis() DashboardWidgetDistributionDefinitionYaxisOutputReference
+	Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardWidgetDistributionDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -94,15 +98,19 @@ type DashboardWidgetDistributionDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutMarker(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetDistributionDefinitionTime)
 	PutXaxis(value *DashboardWidgetDistributionDefinitionXaxis)
 	PutYaxis(value *DashboardWidgetDistributionDefinitionYaxis)
 	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetLegendSize()
 	ResetLiveSpan()
+	ResetMarker()
 	ResetRequest()
 	ResetShowLegend()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -253,6 +261,26 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) LiveSpa
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Marker() DashboardWidgetHeatmapDefinitionMarkerList {
+	var returns DashboardWidgetHeatmapDefinitionMarkerList
+	_jsii_.Get(
+		j,
+		"marker",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) MarkerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"markerInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Request() DashboardWidgetDistributionDefinitionRequestList {
 	var returns DashboardWidgetDistributionDefinitionRequestList
 	_jsii_.Get(
@@ -308,6 +336,26 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Terrafo
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) TimeInput() *DashboardWidgetDistributionDefinitionTime {
+	var returns *DashboardWidgetDistributionDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -393,8 +441,8 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) XaxisIn
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Yaxis() DashboardWidgetDistributionDefinitionYaxisOutputReference {
-	var returns DashboardWidgetDistributionDefinitionYaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",
@@ -770,6 +818,17 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) Interpo
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) PutMarker(value interface{}) {
+	if err := d.validatePutMarkerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putMarker",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) PutRequest(value interface{}) {
 	if err := d.validatePutRequestParameters(value); err != nil {
 		panic(err)
@@ -777,6 +836,17 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) PutRequ
 	_jsii_.InvokeVoid(
 		d,
 		"putRequest",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) PutTime(value *DashboardWidgetDistributionDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
 		[]interface{}{value},
 	)
 }
@@ -835,6 +905,14 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) ResetLi
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) ResetMarker() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetMarker",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) ResetRequest() {
 	_jsii_.InvokeVoid(
 		d,
@@ -847,6 +925,14 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) ResetSh
 	_jsii_.InvokeVoid(
 		d,
 		"resetShowLegend",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

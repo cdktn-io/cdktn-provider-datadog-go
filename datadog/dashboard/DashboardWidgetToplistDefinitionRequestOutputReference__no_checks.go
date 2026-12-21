@@ -83,6 +83,10 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionRequestOutputReference) valid
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionRequestOutputReference) validatePutSortParameters(value *DashboardWidgetToplistDefinitionRequestSort) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetToplistDefinitionRequestOutputReference) validatePutStyleParameters(value *DashboardWidgetToplistDefinitionRequestStyle) error {
 	return nil
 }

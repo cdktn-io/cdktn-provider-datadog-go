@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -37,8 +37,8 @@ type DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference interface {
 	LimitInput() *float64
 	Sort() DashboardWidgetSplitGraphDefinitionSplitConfigSortOutputReference
 	SortInput() *DashboardWidgetSplitGraphDefinitionSplitConfigSort
-	SplitDimensions() DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference
-	SplitDimensionsInput() *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
+	SplitDimensions() DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsList
+	SplitDimensionsInput() interface{}
 	StaticSplits() DashboardWidgetSplitGraphDefinitionSplitConfigStaticSplitsList
 	StaticSplitsInput() interface{}
 	// Experimental.
@@ -74,7 +74,7 @@ type DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutSort(value *DashboardWidgetSplitGraphDefinitionSplitConfigSort)
-	PutSplitDimensions(value *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions)
+	PutSplitDimensions(value interface{})
 	PutStaticSplits(value interface{})
 	ResetLimit()
 	ResetStaticSplits()
@@ -183,8 +183,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) SplitDimensions() DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) SplitDimensions() DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsList {
+	var returns DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsList
 	_jsii_.Get(
 		j,
 		"splitDimensions",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) SplitDimensionsInput() *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions {
-	var returns *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) SplitDimensionsInput() interface{} {
+	var returns interface{}
 	_jsii_.Get(
 		j,
 		"splitDimensionsInput",
@@ -534,7 +534,7 @@ func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference
 	)
 }
 
-func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) PutSplitDimensions(value *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions) {
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) PutSplitDimensions(value interface{}) {
 	if err := d.validatePutSplitDimensionsParameters(value); err != nil {
 		panic(err)
 	}

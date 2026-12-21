@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetToplistDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetToplistDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -55,7 +55,7 @@ type DashboardV2WidgetToplistDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetToplistDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetToplistDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -149,8 +149,8 @@ func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) CreationSt
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) CustomLink() DashboardV2WidgetToplistDefinitionCustomLinkList {
-	var returns DashboardV2WidgetToplistDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) TerraformR
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) Time() DashboardV2WidgetToplistDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetToplistDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

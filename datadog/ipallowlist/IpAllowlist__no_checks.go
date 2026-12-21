@@ -7,6 +7,10 @@ package ipallowlist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IpAllowlist) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IpAllowlist) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IpAllowlist) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (i *jsiiProxy_IpAllowlist) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IpAllowlist) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

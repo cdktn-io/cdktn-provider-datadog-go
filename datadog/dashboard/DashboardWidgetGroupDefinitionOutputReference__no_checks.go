@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateInterp
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetGroupDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validatePutWidgetParameters(value interface{}) error {
 	return nil
 }
@@ -71,11 +75,23 @@ func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetCom
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetGroupDefinition) error {
 	return nil
 }
 
 func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetLayoutTypeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -92,6 +108,14 @@ func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetTer
 }
 
 func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

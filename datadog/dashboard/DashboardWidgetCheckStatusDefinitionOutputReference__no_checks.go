@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetCheckStatusDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -60,6 +64,10 @@ func (j *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validate
 }
 
 func (j *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetCheckStatusDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
 

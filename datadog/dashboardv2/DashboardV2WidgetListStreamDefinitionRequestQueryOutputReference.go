@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -49,7 +49,7 @@ type DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference interface 
 	QueryString() *string
 	SetQueryString(val *string)
 	QueryStringInput() *string
-	Sort() DashboardV2WidgetListStreamDefinitionRequestQuerySortOutputReference
+	Sort() DashboardV2WidgetLogStreamDefinitionSortOutputReference
 	SortInput() *DashboardV2WidgetListStreamDefinitionRequestQuerySort
 	Storage() *string
 	SetStorage(val *string)
@@ -280,8 +280,8 @@ func (j *jsiiProxy_DashboardV2WidgetListStreamDefinitionRequestQueryOutputRefere
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference) Sort() DashboardV2WidgetListStreamDefinitionRequestQuerySortOutputReference {
-	var returns DashboardV2WidgetListStreamDefinitionRequestQuerySortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference) Sort() DashboardV2WidgetLogStreamDefinitionSortOutputReference {
+	var returns DashboardV2WidgetLogStreamDefinitionSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

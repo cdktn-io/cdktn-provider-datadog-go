@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetHeatmapDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetHeatmapDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,7 +30,7 @@ type PowerpackV2WidgetHeatmapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetHeatmapDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -38,18 +38,18 @@ type PowerpackV2WidgetHeatmapDefinitionRequestOutputReference interface {
 	HistogramRequestInput() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequest
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackV2WidgetHeatmapDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestLogQuery
-	ProcessQuery() PowerpackV2WidgetHeatmapDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetHeatmapDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetHeatmapDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetHeatmapDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestSecurityQuery
 	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetHeatmapDefinitionRequestStyle
@@ -119,8 +119,8 @@ type jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference struct {
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetHeatmapDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -169,8 +169,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Cre
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Formula() PowerpackV2WidgetHeatmapDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Int
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetHeatmapDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -249,8 +249,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Log
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetHeatmapDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -289,8 +289,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) QIn
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Query() PowerpackV2WidgetHeatmapDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Que
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetHeatmapDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -329,8 +329,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) Rum
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetHeatmapDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

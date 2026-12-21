@@ -93,6 +93,28 @@ func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validateInterpol
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validatePutApiTokenAwsSecretsManagerParameters(value *ActionConnectionOktaApiTokenApiTokenAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validatePutDomainAwsSecretsManagerParameters(value *ActionConnectionOktaApiTokenDomainAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")

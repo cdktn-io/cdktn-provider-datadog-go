@@ -5,14 +5,14 @@ package logsintegrationpipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logsintegrationpipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logsintegrationpipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline}.
 type LogsIntegrationPipeline interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -67,6 +67,9 @@ type LogsIntegrationPipeline interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -94,6 +97,9 @@ type LogsIntegrationPipeline interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -392,7 +398,7 @@ func (j *jsiiProxy_LogsIntegrationPipeline) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline} Resource.
 func NewLogsIntegrationPipeline(scope constructs.Construct, id *string, config *LogsIntegrationPipelineConfig) LogsIntegrationPipeline {
 	_init_.Initialize()
 
@@ -410,7 +416,7 @@ func NewLogsIntegrationPipeline(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_integration_pipeline datadog_logs_integration_pipeline} Resource.
 func NewLogsIntegrationPipeline_Override(l LogsIntegrationPipeline, scope constructs.Construct, id *string, config *LogsIntegrationPipelineConfig) {
 	_init_.Initialize()
 
@@ -614,6 +620,17 @@ func LogsIntegrationPipeline_TfResourceType() *string {
 	return returns
 }
 
+func (l *jsiiProxy_LogsIntegrationPipeline) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := l.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (l *jsiiProxy_LogsIntegrationPipeline) AddMoveTarget(moveTarget *string) {
 	if err := l.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -802,6 +819,22 @@ func (l *jsiiProxy_LogsIntegrationPipeline) ImportFrom(id *string, provider cdkt
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (l *jsiiProxy_LogsIntegrationPipeline) InstanceFqn(key interface{}) *string {
+	if err := l.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		l,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (l *jsiiProxy_LogsIntegrationPipeline) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

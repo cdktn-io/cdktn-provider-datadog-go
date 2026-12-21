@@ -5,9 +5,9 @@ package csmthreatsagentrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/csmthreatsagentrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/csmthreatsagentrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,6 +34,10 @@ type CsmThreatsAgentRuleActionsOutputReference interface {
 	HashInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	Kill() CsmThreatsAgentRuleActionsKillOutputReference
+	KillInput() interface{}
+	NetworkFilter() CsmThreatsAgentRuleActionsNetworkFilterOutputReference
+	NetworkFilterInput() interface{}
 	Set() CsmThreatsAgentRuleActionsSetOutputReference
 	SetInput() interface{}
 	// Experimental.
@@ -69,8 +73,12 @@ type CsmThreatsAgentRuleActionsOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutHash(value *CsmThreatsAgentRuleActionsHash)
+	PutKill(value *CsmThreatsAgentRuleActionsKill)
+	PutNetworkFilter(value *CsmThreatsAgentRuleActionsNetworkFilter)
 	PutSet(value *CsmThreatsAgentRuleActionsSet)
 	ResetHash()
+	ResetKill()
+	ResetNetworkFilter()
 	ResetSet()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -152,6 +160,46 @@ func (j *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) InternalValue() in
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) Kill() CsmThreatsAgentRuleActionsKillOutputReference {
+	var returns CsmThreatsAgentRuleActionsKillOutputReference
+	_jsii_.Get(
+		j,
+		"kill",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) KillInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"killInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) NetworkFilter() CsmThreatsAgentRuleActionsNetworkFilterOutputReference {
+	var returns CsmThreatsAgentRuleActionsNetworkFilterOutputReference
+	_jsii_.Get(
+		j,
+		"networkFilter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) NetworkFilterInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"networkFilterInput",
 		&returns,
 	)
 	return returns
@@ -477,6 +525,28 @@ func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) PutHash(value *Csm
 	)
 }
 
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) PutKill(value *CsmThreatsAgentRuleActionsKill) {
+	if err := c.validatePutKillParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putKill",
+		[]interface{}{value},
+	)
+}
+
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) PutNetworkFilter(value *CsmThreatsAgentRuleActionsNetworkFilter) {
+	if err := c.validatePutNetworkFilterParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putNetworkFilter",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) PutSet(value *CsmThreatsAgentRuleActionsSet) {
 	if err := c.validatePutSetParameters(value); err != nil {
 		panic(err)
@@ -492,6 +562,22 @@ func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) ResetHash() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetHash",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) ResetKill() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetKill",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) ResetNetworkFilter() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetNetworkFilter",
 		nil, // no parameters
 	)
 }

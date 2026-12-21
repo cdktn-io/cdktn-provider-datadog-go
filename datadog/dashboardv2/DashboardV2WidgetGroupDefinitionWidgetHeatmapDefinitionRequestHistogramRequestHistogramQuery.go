@@ -7,7 +7,7 @@ package dashboardv2
 type DashboardV2WidgetGroupDefinitionWidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery struct {
 	// metric_query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard_v2#metric_query DashboardV2#metric_query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#metric_query DashboardV2#metric_query}
 	MetricQuery *DashboardV2WidgetGroupDefinitionWidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQuery `field:"required" json:"metricQuery" yaml:"metricQuery"`
 }
 

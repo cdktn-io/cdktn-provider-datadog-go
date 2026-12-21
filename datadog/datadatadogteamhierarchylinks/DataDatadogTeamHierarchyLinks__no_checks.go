@@ -7,6 +7,10 @@ package datadatadogteamhierarchylinks
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogTeamHierarchyLinks) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogTeamHierarchyLinks) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogTeamHierarchyLinks) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataDatadogTeamHierarchyLinks) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogTeamHierarchyLinks) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

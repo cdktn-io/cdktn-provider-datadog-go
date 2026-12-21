@@ -7,6 +7,10 @@ package spansmetric
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpansMetric) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpansMetric) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpansMetric) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (s *jsiiProxy_SpansMetric) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpansMetric) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package syntheticstest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SyntheticsTest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SyntheticsTest) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SyntheticsTest) validateGetStringMapAttributeParameters(terra
 }
 
 func (s *jsiiProxy_SyntheticsTest) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SyntheticsTest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

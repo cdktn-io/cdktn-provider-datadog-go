@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) valida
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetEventTimelineDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

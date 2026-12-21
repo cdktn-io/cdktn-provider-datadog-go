@@ -7,6 +7,10 @@ package logsindexorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsIndexOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsIndexOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsIndexOrder) validateGetStringMapAttributeParameters(terra
 }
 
 func (l *jsiiProxy_LogsIndexOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsIndexOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

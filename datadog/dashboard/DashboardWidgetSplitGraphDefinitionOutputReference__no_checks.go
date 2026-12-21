@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetSplitGraphDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -64,6 +68,10 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateS
 }
 
 func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
 
@@ -96,6 +104,14 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateS
 }
 
 func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

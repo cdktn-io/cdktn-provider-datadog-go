@@ -51,6 +51,14 @@ func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) validatePutHashPar
 	return nil
 }
 
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) validatePutKillParameters(value *CsmThreatsAgentRuleActionsKill) error {
+	return nil
+}
+
+func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) validatePutNetworkFilterParameters(value *CsmThreatsAgentRuleActionsNetworkFilter) error {
+	return nil
+}
+
 func (c *jsiiProxy_CsmThreatsAgentRuleActionsOutputReference) validatePutSetParameters(value *CsmThreatsAgentRuleActionsSet) error {
 	return nil
 }

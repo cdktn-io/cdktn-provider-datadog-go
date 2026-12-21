@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,6 +31,9 @@ type DashboardWidgetLogStreamDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
 	HideIncompleteCostData() interface{}
@@ -66,6 +69,8 @@ type DashboardWidgetLogStreamDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetLogStreamDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -100,7 +105,9 @@ type DashboardWidgetLogStreamDefinitionOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutSort(value *DashboardWidgetLogStreamDefinitionSort)
+	PutTime(value *DashboardWidgetLogStreamDefinitionTime)
 	ResetColumns()
+	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetIndexes()
 	ResetLiveSpan()
@@ -109,6 +116,7 @@ type DashboardWidgetLogStreamDefinitionOutputReference interface {
 	ResetShowDateColumn()
 	ResetShowMessageColumn()
 	ResetSort()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -172,6 +180,26 @@ func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) CreationSt
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
 		&returns,
 	)
 	return returns
@@ -377,6 +405,26 @@ func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) TerraformR
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) TimeInput() *DashboardWidgetLogStreamDefinitionTime {
+	var returns *DashboardWidgetLogStreamDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -494,6 +542,17 @@ func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference)SetComplexO
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -838,10 +897,29 @@ func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) PutSort(va
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) PutTime(value *DashboardWidgetLogStreamDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) ResetColumns() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetColumns",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
 		nil, // no parameters
 	)
 }
@@ -906,6 +984,14 @@ func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) ResetSort(
 	_jsii_.InvokeVoid(
 		d,
 		"resetSort",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

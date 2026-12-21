@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type PowerpackWidgetScatterplotDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackWidgetScatterplotDefinitionCustomLinkList
+	CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -65,9 +65,9 @@ type PowerpackWidgetScatterplotDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Xaxis() PowerpackWidgetScatterplotDefinitionXaxisOutputReference
+	Xaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	XaxisInput() *PowerpackWidgetScatterplotDefinitionXaxis
-	Yaxis() PowerpackWidgetScatterplotDefinitionYaxisOutputReference
+	Yaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackWidgetScatterplotDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -173,8 +173,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) CustomLink() PowerpackWidgetScatterplotDefinitionCustomLinkList {
-	var returns PowerpackWidgetScatterplotDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) TitleSiz
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) Xaxis() PowerpackWidgetScatterplotDefinitionXaxisOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionXaxisOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) Xaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"xaxis",
@@ -393,8 +393,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) XaxisInp
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) Yaxis() PowerpackWidgetScatterplotDefinitionYaxisOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionOutputReference) Yaxis() PowerpackWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

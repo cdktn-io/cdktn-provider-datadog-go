@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package dashboard
+
+
+type DashboardWidgetGroupDefinitionWidgetRetentionCurveDefinitionRequestQueryGroupBySort struct {
+	// Sort order for retention group by results. Valid values are `asc`, `desc`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#order Dashboard#order}
+	Order *string `field:"optional" json:"order" yaml:"order"`
+}
+

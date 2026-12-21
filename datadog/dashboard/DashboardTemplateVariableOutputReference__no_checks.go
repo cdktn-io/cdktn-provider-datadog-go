@@ -91,6 +91,10 @@ func (j *jsiiProxy_DashboardTemplateVariableOutputReference) validateSetTerrafor
 	return nil
 }
 
+func (j *jsiiProxy_DashboardTemplateVariableOutputReference) validateSetTypeParameters(val *string) error {
+	return nil
+}
+
 func validateNewDashboardTemplateVariableOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
 	return nil
 }

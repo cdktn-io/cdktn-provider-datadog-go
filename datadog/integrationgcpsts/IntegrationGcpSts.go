@@ -5,14 +5,14 @@ package integrationgcpsts
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/integrationgcpsts/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationgcpsts/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts}.
 type IntegrationGcpSts interface {
 	cdktn.TerraformResource
 	AccountTags() *[]*string
@@ -62,6 +62,9 @@ type IntegrationGcpSts interface {
 	IsGlobalLocationEnabled() interface{}
 	SetIsGlobalLocationEnabled(val interface{})
 	IsGlobalLocationEnabledInput() interface{}
+	IsOrgFolderResourceCollectionEnabled() interface{}
+	SetIsOrgFolderResourceCollectionEnabled(val interface{})
+	IsOrgFolderResourceCollectionEnabledInput() interface{}
 	IsPerProjectQuotaEnabled() interface{}
 	SetIsPerProjectQuotaEnabled(val interface{})
 	IsPerProjectQuotaEnabledInput() interface{}
@@ -77,10 +80,12 @@ type IntegrationGcpSts interface {
 	SetLifecycle(val *cdktn.TerraformResourceLifecycle)
 	MetricNamespaceConfigs() IntegrationGcpStsMetricNamespaceConfigsList
 	MetricNamespaceConfigsInput() interface{}
-	MonitoredResourceConfigs() IntegrationGcpStsMonitoredResourceConfigsList
+	MonitoredResourceConfigs() IntegrationGcpStsProjectFilterConfigsList
 	MonitoredResourceConfigsInput() interface{}
 	// The tree node.
 	Node() constructs.Node
+	ProjectFilterConfigs() IntegrationGcpStsProjectFilterConfigsList
+	ProjectFilterConfigsInput() interface{}
 	// Experimental.
 	Provider() cdktn.TerraformProvider
 	// Experimental.
@@ -103,6 +108,9 @@ type IntegrationGcpSts interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -130,6 +138,9 @@ type IntegrationGcpSts interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -184,6 +195,7 @@ type IntegrationGcpSts interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutMetricNamespaceConfigs(value interface{})
 	PutMonitoredResourceConfigs(value interface{})
+	PutProjectFilterConfigs(value interface{})
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -203,6 +215,7 @@ type IntegrationGcpSts interface {
 	ResetHostFilters()
 	ResetIsCspmEnabled()
 	ResetIsGlobalLocationEnabled()
+	ResetIsOrgFolderResourceCollectionEnabled()
 	ResetIsPerProjectQuotaEnabled()
 	ResetIsResourceChangeCollectionEnabled()
 	ResetIsSecurityCommandCenterEnabled()
@@ -211,6 +224,7 @@ type IntegrationGcpSts interface {
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetProjectFilterConfigs()
 	ResetRegionFilterConfigs()
 	ResetResourceCollectionEnabled()
 	SynthesizeAttributes() *map[string]interface{}
@@ -480,6 +494,26 @@ func (j *jsiiProxy_IntegrationGcpSts) IsGlobalLocationEnabledInput() interface{}
 	return returns
 }
 
+func (j *jsiiProxy_IntegrationGcpSts) IsOrgFolderResourceCollectionEnabled() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"isOrgFolderResourceCollectionEnabled",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationGcpSts) IsOrgFolderResourceCollectionEnabledInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"isOrgFolderResourceCollectionEnabledInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationGcpSts) IsPerProjectQuotaEnabled() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -570,8 +604,8 @@ func (j *jsiiProxy_IntegrationGcpSts) MetricNamespaceConfigsInput() interface{} 
 	return returns
 }
 
-func (j *jsiiProxy_IntegrationGcpSts) MonitoredResourceConfigs() IntegrationGcpStsMonitoredResourceConfigsList {
-	var returns IntegrationGcpStsMonitoredResourceConfigsList
+func (j *jsiiProxy_IntegrationGcpSts) MonitoredResourceConfigs() IntegrationGcpStsProjectFilterConfigsList {
+	var returns IntegrationGcpStsProjectFilterConfigsList
 	_jsii_.Get(
 		j,
 		"monitoredResourceConfigs",
@@ -595,6 +629,26 @@ func (j *jsiiProxy_IntegrationGcpSts) Node() constructs.Node {
 	_jsii_.Get(
 		j,
 		"node",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationGcpSts) ProjectFilterConfigs() IntegrationGcpStsProjectFilterConfigsList {
+	var returns IntegrationGcpStsProjectFilterConfigsList
+	_jsii_.Get(
+		j,
+		"projectFilterConfigs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationGcpSts) ProjectFilterConfigsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"projectFilterConfigsInput",
 		&returns,
 	)
 	return returns
@@ -701,7 +755,7 @@ func (j *jsiiProxy_IntegrationGcpSts) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts} Resource.
 func NewIntegrationGcpSts(scope constructs.Construct, id *string, config *IntegrationGcpStsConfig) IntegrationGcpSts {
 	_init_.Initialize()
 
@@ -719,7 +773,7 @@ func NewIntegrationGcpSts(scope constructs.Construct, id *string, config *Integr
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts} Resource.
 func NewIntegrationGcpSts_Override(i IntegrationGcpSts, scope constructs.Construct, id *string, config *IntegrationGcpStsConfig) {
 	_init_.Initialize()
 
@@ -841,6 +895,17 @@ func (j *jsiiProxy_IntegrationGcpSts)SetIsGlobalLocationEnabled(val interface{})
 	_jsii_.Set(
 		j,
 		"isGlobalLocationEnabled",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationGcpSts)SetIsOrgFolderResourceCollectionEnabled(val interface{}) {
+	if err := j.validateSetIsOrgFolderResourceCollectionEnabledParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"isOrgFolderResourceCollectionEnabled",
 		val,
 	)
 }
@@ -1033,6 +1098,17 @@ func IntegrationGcpSts_TfResourceType() *string {
 	return returns
 }
 
+func (i *jsiiProxy_IntegrationGcpSts) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := i.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) AddMoveTarget(moveTarget *string) {
 	if err := i.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1223,6 +1299,22 @@ func (i *jsiiProxy_IntegrationGcpSts) ImportFrom(id *string, provider cdktn.Terr
 	)
 }
 
+func (i *jsiiProxy_IntegrationGcpSts) InstanceFqn(key interface{}) *string {
+	if err := i.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		i,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := i.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1321,6 +1413,17 @@ func (i *jsiiProxy_IntegrationGcpSts) PutMonitoredResourceConfigs(value interfac
 	)
 }
 
+func (i *jsiiProxy_IntegrationGcpSts) PutProjectFilterConfigs(value interface{}) {
+	if err := i.validatePutProjectFilterConfigsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"putProjectFilterConfigs",
+		[]interface{}{value},
+	)
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := i.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1380,6 +1483,14 @@ func (i *jsiiProxy_IntegrationGcpSts) ResetIsGlobalLocationEnabled() {
 	)
 }
 
+func (i *jsiiProxy_IntegrationGcpSts) ResetIsOrgFolderResourceCollectionEnabled() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetIsOrgFolderResourceCollectionEnabled",
+		nil, // no parameters
+	)
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) ResetIsPerProjectQuotaEnabled() {
 	_jsii_.InvokeVoid(
 		i,
@@ -1424,6 +1535,14 @@ func (i *jsiiProxy_IntegrationGcpSts) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationGcpSts) ResetProjectFilterConfigs() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetProjectFilterConfigs",
 		nil, // no parameters
 	)
 }

@@ -7,6 +7,10 @@ package serviceaccesstoken
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceAccessToken) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceAccessToken) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceAccessToken) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_ServiceAccessToken) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceAccessToken) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

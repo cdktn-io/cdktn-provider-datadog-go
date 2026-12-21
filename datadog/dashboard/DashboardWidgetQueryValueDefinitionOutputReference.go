@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type DashboardWidgetQueryValueDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetQueryValueDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	CustomUnit() *string
 	SetCustomUnit(val *string)
@@ -65,6 +65,8 @@ type DashboardWidgetQueryValueDefinitionOutputReference interface {
 	TextAlign() *string
 	SetTextAlign(val *string)
 	TextAlignInput() *string
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetQueryValueDefinitionTime
 	TimeseriesBackground() DashboardWidgetQueryValueDefinitionTimeseriesBackgroundOutputReference
 	TimeseriesBackgroundInput() *DashboardWidgetQueryValueDefinitionTimeseriesBackground
 	Title() *string
@@ -102,6 +104,7 @@ type DashboardWidgetQueryValueDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetQueryValueDefinitionTime)
 	PutTimeseriesBackground(value *DashboardWidgetQueryValueDefinitionTimeseriesBackground)
 	ResetAutoscale()
 	ResetCustomLink()
@@ -112,6 +115,7 @@ type DashboardWidgetQueryValueDefinitionOutputReference interface {
 	ResetPrecision()
 	ResetRequest()
 	ResetTextAlign()
+	ResetTime()
 	ResetTimeseriesBackground()
 	ResetTitle()
 	ResetTitleAlign()
@@ -181,8 +185,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) CreationS
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) CustomLink() DashboardWidgetQueryValueDefinitionCustomLinkList {
-	var returns DashboardWidgetQueryValueDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -376,6 +380,26 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) TextAlign
 	_jsii_.Get(
 		j,
 		"textAlignInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) TimeInput() *DashboardWidgetQueryValueDefinitionTime {
+	var returns *DashboardWidgetQueryValueDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -862,6 +886,17 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) PutReques
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) PutTime(value *DashboardWidgetQueryValueDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) PutTimeseriesBackground(value *DashboardWidgetQueryValueDefinitionTimeseriesBackground) {
 	if err := d.validatePutTimeseriesBackgroundParameters(value); err != nil {
 		panic(err)
@@ -941,6 +976,14 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) ResetText
 	_jsii_.InvokeVoid(
 		d,
 		"resetTextAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

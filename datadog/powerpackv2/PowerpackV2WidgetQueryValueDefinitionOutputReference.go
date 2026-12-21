@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type PowerpackV2WidgetQueryValueDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetQueryValueDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	CustomUnit() *string
 	SetCustomUnit(val *string)
@@ -65,7 +65,7 @@ type PowerpackV2WidgetQueryValueDefinitionOutputReference interface {
 	TextAlign() *string
 	SetTextAlign(val *string)
 	TextAlignInput() *string
-	Time() PowerpackV2WidgetQueryValueDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetQueryValueDefinitionTime
 	TimeseriesBackground() PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundOutputReference
 	TimeseriesBackgroundInput() *PowerpackV2WidgetQueryValueDefinitionTimeseriesBackground
@@ -185,8 +185,8 @@ func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) Creatio
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) CustomLink() PowerpackV2WidgetQueryValueDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetQueryValueDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -385,8 +385,8 @@ func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) TextAli
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) Time() PowerpackV2WidgetQueryValueDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetQueryValueDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

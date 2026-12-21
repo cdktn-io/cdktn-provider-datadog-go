@@ -5,9 +5,9 @@ package datadatadogorganizationsettings
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogorganizationsettings/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogorganizationsettings/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -39,12 +39,12 @@ type DataDatadogOrganizationSettingsSettingsOutputReference interface {
 	SamlAutocreateUsersDomainsInput() interface{}
 	SamlCanBeEnabled() cdktn.IResolvable
 	SamlIdpEndpoint() *string
-	SamlIdpInitiatedLogin() DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList
+	SamlIdpInitiatedLogin() DataDatadogOrganizationSettingsSettingsSamlList
 	SamlIdpInitiatedLoginInput() interface{}
 	SamlIdpMetadataUploaded() cdktn.IResolvable
 	SamlInput() interface{}
 	SamlLoginUrl() *string
-	SamlStrictMode() DataDatadogOrganizationSettingsSettingsSamlStrictModeList
+	SamlStrictMode() DataDatadogOrganizationSettingsSettingsSamlList
 	SamlStrictModeInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -221,8 +221,8 @@ func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlI
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlIdpInitiatedLogin() DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList {
-	var returns DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList
+func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlIdpInitiatedLogin() DataDatadogOrganizationSettingsSettingsSamlList {
+	var returns DataDatadogOrganizationSettingsSettingsSamlList
 	_jsii_.Get(
 		j,
 		"samlIdpInitiatedLogin",
@@ -271,8 +271,8 @@ func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlL
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlStrictMode() DataDatadogOrganizationSettingsSettingsSamlStrictModeList {
-	var returns DataDatadogOrganizationSettingsSettingsSamlStrictModeList
+func (j *jsiiProxy_DataDatadogOrganizationSettingsSettingsOutputReference) SamlStrictMode() DataDatadogOrganizationSettingsSettingsSamlList {
+	var returns DataDatadogOrganizationSettingsSettingsSamlList
 	_jsii_.Get(
 		j,
 		"samlStrictMode",

@@ -5,9 +5,9 @@ package datadatadogteamnotificationrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogteamnotificationrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogteamnotificationrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -36,6 +36,7 @@ type DataDatadogTeamNotificationRulesNotificationRulesOutputReference interface 
 	SetInternalValue(val interface{})
 	MsTeams() DataDatadogTeamNotificationRulesNotificationRulesMsTeamsOutputReference
 	Pagerduty() DataDatadogTeamNotificationRulesNotificationRulesPagerdutyOutputReference
+	Servicenow() DataDatadogTeamNotificationRulesNotificationRulesServicenowOutputReference
 	Slack() DataDatadogTeamNotificationRulesNotificationRulesSlackOutputReference
 	// Experimental.
 	TerraformAttribute() *string
@@ -169,6 +170,16 @@ func (j *jsiiProxy_DataDatadogTeamNotificationRulesNotificationRulesOutputRefere
 	_jsii_.Get(
 		j,
 		"pagerduty",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogTeamNotificationRulesNotificationRulesOutputReference) Servicenow() DataDatadogTeamNotificationRulesNotificationRulesServicenowOutputReference {
+	var returns DataDatadogTeamNotificationRulesNotificationRulesServicenowOutputReference
+	_jsii_.Get(
+		j,
+		"servicenow",
 		&returns,
 	)
 	return returns

@@ -146,6 +146,17 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validatePutS
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetHostmapDefinitionTime) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")
@@ -235,9 +246,37 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetG
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetHostmapDefinition) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil
@@ -286,6 +325,14 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetN
 		if !_jsii_.IsAnonymousProxy(val) {
 			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetNotesParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

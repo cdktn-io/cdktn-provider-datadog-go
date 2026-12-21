@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,6 +28,9 @@ type DashboardWidgetTraceServiceDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	DisplayFormat() *string
 	SetDisplayFormat(val *string)
 	DisplayFormatInput() *string
@@ -79,6 +82,8 @@ type DashboardWidgetTraceServiceDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetTraceServiceDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -112,6 +117,8 @@ type DashboardWidgetTraceServiceDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetTraceServiceDefinitionTime)
+	ResetDescription()
 	ResetDisplayFormat()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
@@ -122,6 +129,7 @@ type DashboardWidgetTraceServiceDefinitionOutputReference interface {
 	ResetShowLatency()
 	ResetShowResourceList()
 	ResetSizeFormat()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -165,6 +173,26 @@ func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Creatio
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
 		&returns,
 	)
 	return returns
@@ -470,6 +498,26 @@ func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Terrafo
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) TimeInput() *DashboardWidgetTraceServiceDefinitionTime {
+	var returns *DashboardWidgetTraceServiceDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -576,6 +624,17 @@ func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference)SetCompl
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -975,6 +1034,25 @@ func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) Interpo
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) PutTime(value *DashboardWidgetTraceServiceDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) ResetDisplayFormat() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1051,6 +1129,14 @@ func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) ResetSi
 	_jsii_.InvokeVoid(
 		d,
 		"resetSizeFormat",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTraceServiceDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

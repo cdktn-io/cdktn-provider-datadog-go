@@ -135,6 +135,37 @@ func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePu
 	return nil
 }
 
+func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePutResourceTypeTagFiltersParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters:
+		value := value.(*[]*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters:
+		value_ := value.([]*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePutTagFiltersParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -215,6 +246,26 @@ func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSe
 }
 
 func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSetCollectCustomMetricsParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSetCollectServiceQuotasParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

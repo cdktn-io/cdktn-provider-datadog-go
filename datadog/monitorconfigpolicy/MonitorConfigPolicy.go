@@ -5,14 +5,14 @@ package monitorconfigpolicy
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitorconfigpolicy/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitorconfigpolicy/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_config_policy datadog_monitor_config_policy}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_config_policy datadog_monitor_config_policy}.
 type MonitorConfigPolicy interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -31,6 +31,8 @@ type MonitorConfigPolicy interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	DowntimePolicy() MonitorConfigPolicyDowntimePolicyOutputReference
+	DowntimePolicyInput() *MonitorConfigPolicyDowntimePolicy
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
 	// Experimental.
@@ -69,6 +71,9 @@ type MonitorConfigPolicy interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -96,6 +101,9 @@ type MonitorConfigPolicy interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -148,6 +156,7 @@ type MonitorConfigPolicy interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutDowntimePolicy(value *MonitorConfigPolicyDowntimePolicy)
 	PutTagPolicy(value *MonitorConfigPolicyTagPolicy)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
@@ -162,6 +171,7 @@ type MonitorConfigPolicy interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetDowntimePolicy()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -239,6 +249,26 @@ func (j *jsiiProxy_MonitorConfigPolicy) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorConfigPolicy) DowntimePolicy() MonitorConfigPolicyDowntimePolicyOutputReference {
+	var returns MonitorConfigPolicyDowntimePolicyOutputReference
+	_jsii_.Get(
+		j,
+		"downtimePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorConfigPolicy) DowntimePolicyInput() *MonitorConfigPolicyDowntimePolicy {
+	var returns *MonitorConfigPolicyDowntimePolicy
+	_jsii_.Get(
+		j,
+		"downtimePolicyInput",
 		&returns,
 	)
 	return returns
@@ -415,7 +445,7 @@ func (j *jsiiProxy_MonitorConfigPolicy) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_config_policy datadog_monitor_config_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_config_policy datadog_monitor_config_policy} Resource.
 func NewMonitorConfigPolicy(scope constructs.Construct, id *string, config *MonitorConfigPolicyConfig) MonitorConfigPolicy {
 	_init_.Initialize()
 
@@ -433,7 +463,7 @@ func NewMonitorConfigPolicy(scope constructs.Construct, id *string, config *Moni
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_config_policy datadog_monitor_config_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_config_policy datadog_monitor_config_policy} Resource.
 func NewMonitorConfigPolicy_Override(m MonitorConfigPolicy, scope constructs.Construct, id *string, config *MonitorConfigPolicyConfig) {
 	_init_.Initialize()
 
@@ -637,6 +667,17 @@ func MonitorConfigPolicy_TfResourceType() *string {
 	return returns
 }
 
+func (m *jsiiProxy_MonitorConfigPolicy) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := m.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (m *jsiiProxy_MonitorConfigPolicy) AddMoveTarget(moveTarget *string) {
 	if err := m.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -827,6 +868,22 @@ func (m *jsiiProxy_MonitorConfigPolicy) ImportFrom(id *string, provider cdktn.Te
 	)
 }
 
+func (m *jsiiProxy_MonitorConfigPolicy) InstanceFqn(key interface{}) *string {
+	if err := m.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		m,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (m *jsiiProxy_MonitorConfigPolicy) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := m.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -903,6 +960,17 @@ func (m *jsiiProxy_MonitorConfigPolicy) OverrideLogicalId(newLogicalId *string) 
 	)
 }
 
+func (m *jsiiProxy_MonitorConfigPolicy) PutDowntimePolicy(value *MonitorConfigPolicyDowntimePolicy) {
+	if err := m.validatePutDowntimePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putDowntimePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_MonitorConfigPolicy) PutTagPolicy(value *MonitorConfigPolicyTagPolicy) {
 	if err := m.validatePutTagPolicyParameters(value); err != nil {
 		panic(err)
@@ -922,6 +990,14 @@ func (m *jsiiProxy_MonitorConfigPolicy) RegisterProviderFeatureUsage(feature cdk
 		m,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (m *jsiiProxy_MonitorConfigPolicy) ResetDowntimePolicy() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDowntimePolicy",
+		nil, // no parameters
 	)
 }
 

@@ -7,6 +7,10 @@ package childorganization
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChildOrganization) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChildOrganization) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChildOrganization) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ChildOrganization) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChildOrganization) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

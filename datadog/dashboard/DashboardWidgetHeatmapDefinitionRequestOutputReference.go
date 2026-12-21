@@ -5,15 +5,15 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetHeatmapDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardWidgetHeatmapDefinitionRequestApmQueryOutputReference
+	ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardWidgetHeatmapDefinitionRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,24 +30,26 @@ type DashboardWidgetHeatmapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardWidgetHeatmapDefinitionRequestFormulaList
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
+	HistogramRequest() DashboardWidgetHeatmapDefinitionRequestHistogramRequestOutputReference
+	HistogramRequestInput() *DashboardWidgetHeatmapDefinitionRequestHistogramRequest
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetHeatmapDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetHeatmapDefinitionRequestLogQuery
-	ProcessQuery() DashboardWidgetHeatmapDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetHeatmapDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardWidgetHeatmapDefinitionRequestQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardWidgetHeatmapDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetHeatmapDefinitionRequestRumQuery
-	SecurityQuery() DashboardWidgetHeatmapDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardWidgetHeatmapDefinitionRequestSecurityQuery
 	Style() DashboardWidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardWidgetHeatmapDefinitionRequestStyle
@@ -85,6 +87,7 @@ type DashboardWidgetHeatmapDefinitionRequestOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmQuery(value *DashboardWidgetHeatmapDefinitionRequestApmQuery)
 	PutFormula(value interface{})
+	PutHistogramRequest(value *DashboardWidgetHeatmapDefinitionRequestHistogramRequest)
 	PutLogQuery(value *DashboardWidgetHeatmapDefinitionRequestLogQuery)
 	PutProcessQuery(value *DashboardWidgetHeatmapDefinitionRequestProcessQuery)
 	PutQuery(value interface{})
@@ -93,6 +96,7 @@ type DashboardWidgetHeatmapDefinitionRequestOutputReference interface {
 	PutStyle(value *DashboardWidgetHeatmapDefinitionRequestStyle)
 	ResetApmQuery()
 	ResetFormula()
+	ResetHistogramRequest()
 	ResetLogQuery()
 	ResetProcessQuery()
 	ResetQ()
@@ -115,8 +119,8 @@ type jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference struct {
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) ApmQuery() DashboardWidgetHeatmapDefinitionRequestApmQueryOutputReference {
-	var returns DashboardWidgetHeatmapDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -165,8 +169,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Creat
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Formula() DashboardWidgetHeatmapDefinitionRequestFormulaList {
-	var returns DashboardWidgetHeatmapDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -195,6 +199,26 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Fqn()
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) HistogramRequest() DashboardWidgetHeatmapDefinitionRequestHistogramRequestOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionRequestHistogramRequestOutputReference
+	_jsii_.Get(
+		j,
+		"histogramRequest",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) HistogramRequestInput() *DashboardWidgetHeatmapDefinitionRequestHistogramRequest {
+	var returns *DashboardWidgetHeatmapDefinitionRequestHistogramRequest
+	_jsii_.Get(
+		j,
+		"histogramRequestInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) InternalValue() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -205,8 +229,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) LogQuery() DashboardWidgetHeatmapDefinitionRequestLogQueryOutputReference {
-	var returns DashboardWidgetHeatmapDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -225,8 +249,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) LogQu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetHeatmapDefinitionRequestProcessQueryOutputReference {
-	var returns DashboardWidgetHeatmapDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -265,8 +289,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) QInpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Query() DashboardWidgetHeatmapDefinitionRequestQueryList {
-	var returns DashboardWidgetHeatmapDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -285,8 +309,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Query
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) RumQuery() DashboardWidgetHeatmapDefinitionRequestRumQueryOutputReference {
-	var returns DashboardWidgetHeatmapDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -305,8 +329,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) RumQu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetHeatmapDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardWidgetHeatmapDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -667,6 +691,17 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) PutFo
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) PutHistogramRequest(value *DashboardWidgetHeatmapDefinitionRequestHistogramRequest) {
+	if err := d.validatePutHistogramRequestParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putHistogramRequest",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) PutLogQuery(value *DashboardWidgetHeatmapDefinitionRequestLogQuery) {
 	if err := d.validatePutLogQueryParameters(value); err != nil {
 		panic(err)
@@ -745,6 +780,14 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) Reset
 	_jsii_.InvokeVoid(
 		d,
 		"resetFormula",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) ResetHistogramRequest() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHistogramRequest",
 		nil, // no parameters
 	)
 }

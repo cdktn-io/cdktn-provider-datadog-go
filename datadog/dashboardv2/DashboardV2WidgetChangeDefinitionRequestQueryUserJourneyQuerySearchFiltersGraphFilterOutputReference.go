@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,7 +38,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersG
 	Operator() *string
 	SetOperator(val *string)
 	OperatorInput() *string
-	Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference
+	Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	TargetInput() *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTarget
 	// Experimental.
 	TerraformAttribute() *string
@@ -185,8 +185,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterOutputReference) Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterOutputReference) Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	_jsii_.Get(
 		j,
 		"target",

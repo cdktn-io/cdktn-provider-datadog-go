@@ -155,6 +155,37 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePut
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutCrowdstrikeFdrParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*ObservabilityPipelineConfigSourceCrowdstrikeFdr:
+		value := value.(*[]*ObservabilityPipelineConfigSourceCrowdstrikeFdr)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*ObservabilityPipelineConfigSourceCrowdstrikeFdr:
+		value_ := value.([]*ObservabilityPipelineConfigSourceCrowdstrikeFdr)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*ObservabilityPipelineConfigSourceCrowdstrikeFdr; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutDatadogAgentParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -428,6 +459,37 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePut
 	default:
 		if !_jsii_.IsAnonymousProxy(value) {
 			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*ObservabilityPipelineConfigSourceOpentelemetry; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutPrometheusRemoteWriteParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*ObservabilityPipelineConfigSourcePrometheusRemoteWrite:
+		value := value.(*[]*ObservabilityPipelineConfigSourcePrometheusRemoteWrite)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*ObservabilityPipelineConfigSourcePrometheusRemoteWrite:
+		value_ := value.([]*ObservabilityPipelineConfigSourcePrometheusRemoteWrite)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*ObservabilityPipelineConfigSourcePrometheusRemoteWrite; received %#v (a %T)", value, value)
 		}
 	}
 

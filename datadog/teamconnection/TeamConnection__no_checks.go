@@ -7,6 +7,10 @@ package teamconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TeamConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TeamConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TeamConnection) validateGetStringMapAttributeParameters(terra
 }
 
 func (t *jsiiProxy_TeamConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TeamConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

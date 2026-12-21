@@ -47,6 +47,10 @@ func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) validateIn
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) validatePutValueAwsSecretsManagerParameters(value *ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetQueryTableDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetQueryTableDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -56,6 +56,8 @@ type DashboardWidgetQueryTableDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetQueryTableDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -91,12 +93,14 @@ type DashboardWidgetQueryTableDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetQueryTableDefinitionTime)
 	ResetCustomLink()
 	ResetDescription()
 	ResetHasSearchBar()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
 	ResetRequest()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -145,8 +149,8 @@ func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) CreationS
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) CustomLink() DashboardWidgetQueryTableDefinitionCustomLinkList {
-	var returns DashboardWidgetQueryTableDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -300,6 +304,26 @@ func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) Terraform
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) TimeInput() *DashboardWidgetQueryTableDefinitionTime {
+	var returns *DashboardWidgetQueryTableDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -733,6 +757,17 @@ func (d *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) PutReques
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) PutTime(value *DashboardWidgetQueryTableDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) ResetCustomLink() {
 	_jsii_.InvokeVoid(
 		d,
@@ -777,6 +812,14 @@ func (d *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) ResetRequ
 	_jsii_.InvokeVoid(
 		d,
 		"resetRequest",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetQueryTableDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

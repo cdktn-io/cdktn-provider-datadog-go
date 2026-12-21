@@ -47,6 +47,14 @@ func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) vali
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) validatePutAuthEmailAwsSecretsManagerParameters(value *ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) validatePutGlobalApiKeyAwsSecretsManagerParameters(value *ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

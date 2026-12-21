@@ -7,6 +7,10 @@ package teamnotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TeamNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TeamNotificationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (t *jsiiProxy_TeamNotificationRule) validateImportFromParameters(id *string
 	return nil
 }
 
+func (t *jsiiProxy_TeamNotificationRule) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (t *jsiiProxy_TeamNotificationRule) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -88,6 +96,10 @@ func (t *jsiiProxy_TeamNotificationRule) validatePutMsTeamsParameters(value *Tea
 }
 
 func (t *jsiiProxy_TeamNotificationRule) validatePutPagerdutyParameters(value *TeamNotificationRulePagerduty) error {
+	return nil
+}
+
+func (t *jsiiProxy_TeamNotificationRule) validatePutServicenowParameters(value *TeamNotificationRuleServicenow) error {
 	return nil
 }
 

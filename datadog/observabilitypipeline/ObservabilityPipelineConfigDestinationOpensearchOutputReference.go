@@ -5,17 +5,17 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationOpensearchOutputReference interface {
 	cdktn.ComplexObject
-	Auth() ObservabilityPipelineConfigDestinationOpensearchAuthList
+	Auth() ObservabilityPipelineConfigDestinationClickhouseAuthList
 	AuthInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationOpensearchBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	BulkIndex() *string
 	SetBulkIndex(val *string)
@@ -99,8 +99,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReference s
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReference) Auth() ObservabilityPipelineConfigDestinationOpensearchAuthList {
-	var returns ObservabilityPipelineConfigDestinationOpensearchAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReference) Auth() ObservabilityPipelineConfigDestinationClickhouseAuthList {
+	var returns ObservabilityPipelineConfigDestinationClickhouseAuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -119,8 +119,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationOpensearchBufferList {
-	var returns ObservabilityPipelineConfigDestinationOpensearchBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOpensearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",

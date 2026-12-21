@@ -59,6 +59,10 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validatePutS
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetHostmapDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -79,7 +83,15 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetG
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetHostmapDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -92,6 +104,10 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetN
 }
 
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetNoMetricHostsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionOutputReference) validateSetNotesParameters(val *string) error {
 	return nil
 }
 

@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference)
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) validatePutCellDisplayModeOptionsParameters(value *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) validatePutConditionalFormatsParameters(value interface{}) error {
 	return nil
 }

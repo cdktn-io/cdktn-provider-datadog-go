@@ -55,7 +55,11 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) validatePutR
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) validatePutStyleParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) validatePutStyleParameters(value *DashboardWidgetToplistDefinitionStyle) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetToplistDefinitionTime) error {
 	return nil
 }
 

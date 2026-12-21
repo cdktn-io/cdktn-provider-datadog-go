@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,7 +38,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersG
 	Operator() *string
 	SetOperator(val *string)
 	OperatorInput() *string
-	Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference
+	Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	TargetInput() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTarget
 	// Experimental.
 	TerraformAttribute() *string
@@ -185,8 +185,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterOutputReference) Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTargetOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterOutputReference) Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	_jsii_.Get(
 		j,
 		"target",

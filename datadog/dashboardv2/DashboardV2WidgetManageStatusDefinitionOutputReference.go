@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -73,7 +73,7 @@ type DashboardV2WidgetManageStatusDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetManageStatusDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetManageStatusDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -428,8 +428,8 @@ func (j *jsiiProxy_DashboardV2WidgetManageStatusDefinitionOutputReference) Terra
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetManageStatusDefinitionOutputReference) Time() DashboardV2WidgetManageStatusDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetManageStatusDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetManageStatusDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

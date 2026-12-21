@@ -93,6 +93,39 @@ func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validateI
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutInstanceAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutPasswordAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutUsernameAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")

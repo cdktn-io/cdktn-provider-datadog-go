@@ -59,7 +59,7 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference) validateSetInternalValueParameters(val *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions) error {
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }
 
@@ -75,7 +75,7 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
 	return nil
 }
 
-func validateNewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+func validateNewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
 	return nil
 }
 

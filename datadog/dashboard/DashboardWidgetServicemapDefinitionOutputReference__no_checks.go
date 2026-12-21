@@ -51,6 +51,10 @@ func (d *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetServicemapDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -71,7 +75,15 @@ func (j *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateS
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetServicemapDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetServicemapDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 

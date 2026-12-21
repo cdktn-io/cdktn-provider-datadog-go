@@ -5,17 +5,17 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationGooglePubsubOutputReference interface {
 	cdktn.ComplexObject
-	Auth() ObservabilityPipelineConfigDestinationGooglePubsubAuthList
+	Auth() ObservabilityPipelineConfigSourceGooglePubsubAuthList
 	AuthInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationGooglePubsubBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -53,7 +53,7 @@ type ObservabilityPipelineConfigDestinationGooglePubsubOutputReference interface
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationGooglePubsubTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	Topic() *string
 	SetTopic(val *string)
@@ -104,8 +104,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Auth() ObservabilityPipelineConfigDestinationGooglePubsubAuthList {
-	var returns ObservabilityPipelineConfigDestinationGooglePubsubAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Auth() ObservabilityPipelineConfigSourceGooglePubsubAuthList {
+	var returns ObservabilityPipelineConfigSourceGooglePubsubAuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -124,8 +124,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputRefer
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Buffer() ObservabilityPipelineConfigDestinationGooglePubsubBufferList {
-	var returns ObservabilityPipelineConfigDestinationGooglePubsubBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -274,8 +274,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputRefer
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Tls() ObservabilityPipelineConfigDestinationGooglePubsubTlsList {
-	var returns ObservabilityPipelineConfigDestinationGooglePubsubTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGooglePubsubOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

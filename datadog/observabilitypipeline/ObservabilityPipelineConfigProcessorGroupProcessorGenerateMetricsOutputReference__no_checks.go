@@ -63,6 +63,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference) validateSetEnabledMetricAggregationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }

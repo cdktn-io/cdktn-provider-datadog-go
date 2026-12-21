@@ -7,6 +7,10 @@ package tagindexingrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagIndexingRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagIndexingRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagIndexingRule) validateGetStringMapAttributeParameters(terr
 }
 
 func (t *jsiiProxy_TagIndexingRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagIndexingRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

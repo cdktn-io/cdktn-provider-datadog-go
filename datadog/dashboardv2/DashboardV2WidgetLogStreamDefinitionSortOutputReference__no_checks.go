@@ -63,6 +63,10 @@ func (j *jsiiProxy_DashboardV2WidgetLogStreamDefinitionSortOutputReference) vali
 	return nil
 }
 
+func (j *jsiiProxy_DashboardV2WidgetLogStreamDefinitionSortOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardV2WidgetLogStreamDefinitionSortOutputReference) validateSetInternalValueParameters(val *DashboardV2WidgetLogStreamDefinitionSort) error {
 	return nil
 }

@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference interface {
 	cdktn.ComplexObject
-	AudienceFilters() DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference
+	AudienceFilters() DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	AudienceFiltersInput() *DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFilters
 	// the index of the complex object in a list.
 	// Experimental.
@@ -120,8 +120,8 @@ type jsiiProxy_DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryOutputRefe
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference) AudienceFilters() DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference {
-	var returns DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference) AudienceFilters() DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"audienceFilters",

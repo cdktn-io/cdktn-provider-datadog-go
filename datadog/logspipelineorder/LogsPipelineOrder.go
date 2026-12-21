@@ -5,14 +5,14 @@ package logspipelineorder
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logspipelineorder/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logspipelineorder/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order}.
 type LogsPipelineOrder interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -42,6 +42,9 @@ type LogsPipelineOrder interface {
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
+	IgnoreUnlistedPipelines() interface{}
+	SetIgnoreUnlistedPipelines(val interface{})
+	IgnoreUnlistedPipelinesInput() interface{}
 	// Experimental.
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
@@ -70,6 +73,9 @@ type LogsPipelineOrder interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -97,6 +103,9 @@ type LogsPipelineOrder interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -163,6 +172,7 @@ type LogsPipelineOrder interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetId()
+	ResetIgnoreUnlistedPipelines()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -293,6 +303,26 @@ func (j *jsiiProxy_LogsPipelineOrder) IdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_LogsPipelineOrder) IgnoreUnlistedPipelines() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreUnlistedPipelines",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LogsPipelineOrder) IgnoreUnlistedPipelinesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreUnlistedPipelinesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LogsPipelineOrder) Lifecycle() *cdktn.TerraformResourceLifecycle {
 	var returns *cdktn.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -414,7 +444,7 @@ func (j *jsiiProxy_LogsPipelineOrder) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order} Resource.
 func NewLogsPipelineOrder(scope constructs.Construct, id *string, config *LogsPipelineOrderConfig) LogsPipelineOrder {
 	_init_.Initialize()
 
@@ -432,7 +462,7 @@ func NewLogsPipelineOrder(scope constructs.Construct, id *string, config *LogsPi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order} Resource.
 func NewLogsPipelineOrder_Override(l LogsPipelineOrder, scope constructs.Construct, id *string, config *LogsPipelineOrderConfig) {
 	_init_.Initialize()
 
@@ -488,6 +518,17 @@ func (j *jsiiProxy_LogsPipelineOrder)SetId(val *string) {
 	_jsii_.Set(
 		j,
 		"id",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LogsPipelineOrder)SetIgnoreUnlistedPipelines(val interface{}) {
+	if err := j.validateSetIgnoreUnlistedPipelinesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreUnlistedPipelines",
 		val,
 	)
 }
@@ -645,6 +686,17 @@ func LogsPipelineOrder_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (l *jsiiProxy_LogsPipelineOrder) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := l.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (l *jsiiProxy_LogsPipelineOrder) AddMoveTarget(moveTarget *string) {
@@ -837,6 +889,22 @@ func (l *jsiiProxy_LogsPipelineOrder) ImportFrom(id *string, provider cdktn.Terr
 	)
 }
 
+func (l *jsiiProxy_LogsPipelineOrder) InstanceFqn(key interface{}) *string {
+	if err := l.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		l,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (l *jsiiProxy_LogsPipelineOrder) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := l.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -928,6 +996,14 @@ func (l *jsiiProxy_LogsPipelineOrder) ResetId() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetId",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LogsPipelineOrder) ResetIgnoreUnlistedPipelines() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetIgnoreUnlistedPipelines",
 		nil, // no parameters
 	)
 }

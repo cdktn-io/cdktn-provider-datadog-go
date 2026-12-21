@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,11 +32,15 @@ type ActionConnectionServiceNowBasicAuthOutputReference interface {
 	Fqn() *string
 	Instance() *string
 	SetInstance(val *string)
+	InstanceAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	InstanceAwsSecretsManagerInput() interface{}
 	InstanceInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Password() *string
 	SetPassword(val *string)
+	PasswordAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	PasswordAwsSecretsManagerInput() interface{}
 	PasswordInput() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -48,6 +52,8 @@ type ActionConnectionServiceNowBasicAuthOutputReference interface {
 	SetTerraformResource(val cdktn.IInterpolatingParent)
 	Username() *string
 	SetUsername(val *string)
+	UsernameAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	UsernameAwsSecretsManagerInput() interface{}
 	UsernameInput() *string
 	// Experimental.
 	ComputeFqn() *string
@@ -73,9 +79,15 @@ type ActionConnectionServiceNowBasicAuthOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutInstanceAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager)
+	PutPasswordAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager)
+	PutUsernameAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager)
 	ResetInstance()
+	ResetInstanceAwsSecretsManager()
 	ResetPassword()
+	ResetPasswordAwsSecretsManager()
 	ResetUsername()
+	ResetUsernameAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -141,6 +153,26 @@ func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) Instance(
 	return returns
 }
 
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) InstanceAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"instanceAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) InstanceAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"instanceAwsSecretsManagerInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) InstanceInput() *string {
 	var returns *string
 	_jsii_.Get(
@@ -166,6 +198,26 @@ func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) Password(
 	_jsii_.Get(
 		j,
 		"password",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) PasswordAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"passwordAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) PasswordAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"passwordAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -206,6 +258,26 @@ func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) Username(
 	_jsii_.Get(
 		j,
 		"username",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) UsernameAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"usernameAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) UsernameAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"usernameAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -523,10 +595,51 @@ func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) Interpola
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) PutInstanceAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager) {
+	if err := a.validatePutInstanceAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putInstanceAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) PutPasswordAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager) {
+	if err := a.validatePutPasswordAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putPasswordAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) PutUsernameAwsSecretsManager(value *ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager) {
+	if err := a.validatePutUsernameAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putUsernameAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetInstance() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetInstance",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetInstanceAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetInstanceAwsSecretsManager",
 		nil, // no parameters
 	)
 }
@@ -539,10 +652,26 @@ func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetPass
 	)
 }
 
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetPasswordAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetPasswordAwsSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetUsername() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetUsername",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) ResetUsernameAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetUsernameAwsSecretsManager",
 		nil, // no parameters
 	)
 }

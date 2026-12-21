@@ -7,6 +7,10 @@ package logscustomdestination
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsCustomDestination) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsCustomDestination) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsCustomDestination) validateGetStringMapAttributeParameter
 }
 
 func (l *jsiiProxy_LogsCustomDestination) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsCustomDestination) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

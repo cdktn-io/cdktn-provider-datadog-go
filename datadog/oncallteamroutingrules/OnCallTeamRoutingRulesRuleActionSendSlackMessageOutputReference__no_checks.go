@@ -63,7 +63,19 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReferen
 	return nil
 }
 
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) validateSetIncludeDescriptionParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) validateSetIncludeSourceParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) validateSetInternalValueParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) validateSetMirrorRepliesParameters(val interface{}) error {
 	return nil
 }
 

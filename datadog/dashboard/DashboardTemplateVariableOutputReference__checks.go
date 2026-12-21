@@ -246,6 +246,14 @@ func (j *jsiiProxy_DashboardTemplateVariableOutputReference) validateSetTerrafor
 	return nil
 }
 
+func (j *jsiiProxy_DashboardTemplateVariableOutputReference) validateSetTypeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func validateNewDashboardTemplateVariableOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")

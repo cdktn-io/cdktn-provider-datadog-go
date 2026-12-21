@@ -5,14 +5,17 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetFreeTextDefinitionOutputReference interface {
 	cdktn.ComplexObject
+	BackgroundColor() *string
+	SetBackgroundColor(val *string)
+	BackgroundColorInput() *string
 	Color() *string
 	SetColor(val *string)
 	ColorInput() *string
@@ -39,8 +42,14 @@ type DashboardWidgetFreeTextDefinitionOutputReference interface {
 	FontSizeInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetFreeTextDefinition
 	SetInternalValue(val *DashboardWidgetFreeTextDefinition)
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -55,6 +64,17 @@ type DashboardWidgetFreeTextDefinitionOutputReference interface {
 	SetTextAlign(val *string)
 	TextAlignInput() *string
 	TextInput() *string
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetFreeTextDefinitionTime
+	Title() *string
+	SetTitle(val *string)
+	TitleAlign() *string
+	SetTitleAlign(val *string)
+	TitleAlignInput() *string
+	TitleInput() *string
+	TitleSize() *string
+	SetTitleSize(val *string)
+	TitleSizeInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -79,10 +99,18 @@ type DashboardWidgetFreeTextDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetFreeTextDefinitionTime)
+	ResetBackgroundColor()
 	ResetColor()
 	ResetDescription()
 	ResetFontSize()
+	ResetHideIncompleteCostData()
+	ResetLiveSpan()
 	ResetTextAlign()
+	ResetTime()
+	ResetTitle()
+	ResetTitleAlign()
+	ResetTitleSize()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -96,6 +124,26 @@ type DashboardWidgetFreeTextDefinitionOutputReference interface {
 // The jsii proxy struct for DashboardWidgetFreeTextDefinitionOutputReference
 type jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) BackgroundColor() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"backgroundColor",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) BackgroundColorInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"backgroundColorInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) Color() *string {
@@ -198,11 +246,51 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) Fqn() *stri
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) InternalValue() *DashboardWidgetFreeTextDefinition {
 	var returns *DashboardWidgetFreeTextDefinition
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -268,6 +356,86 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TextInput()
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TimeInput() *DashboardWidgetFreeTextDefinitionTime {
+	var returns *DashboardWidgetFreeTextDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) Title() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"title",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TitleAlign() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlign",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TitleAlignInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlignInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TitleInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TitleSize() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSize",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) TitleSizeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSizeInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewDashboardWidgetFreeTextDefinitionOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetFreeTextDefinitionOutputReference {
 	_init_.Initialize()
@@ -293,6 +461,17 @@ func NewDashboardWidgetFreeTextDefinitionOutputReference_Override(d DashboardWid
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetFreeTextDefinitionOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		d,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetBackgroundColor(val *string) {
+	if err := j.validateSetBackgroundColorParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"backgroundColor",
+		val,
 	)
 }
 
@@ -351,6 +530,17 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetFontSize(
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetInternalValue(val *DashboardWidgetFreeTextDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -358,6 +548,17 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetInternalV
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -402,6 +603,39 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetTextAlign
 	_jsii_.Set(
 		j,
 		"textAlign",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetTitle(val *string) {
+	if err := j.validateSetTitleParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"title",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetTitleAlign(val *string) {
+	if err := j.validateSetTitleAlignParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleAlign",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference)SetTitleSize(val *string) {
+	if err := j.validateSetTitleSizeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleSize",
 		val,
 	)
 }
@@ -592,6 +826,25 @@ func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) Interpolati
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) PutTime(value *DashboardWidgetFreeTextDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetBackgroundColor() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetBackgroundColor",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetColor() {
 	_jsii_.InvokeVoid(
 		d,
@@ -616,10 +869,58 @@ func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetFontSi
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetTextAlign() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetTextAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetTitle() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitle",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetTitleAlign() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) ResetTitleSize() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleSize",
 		nil, // no parameters
 	)
 }

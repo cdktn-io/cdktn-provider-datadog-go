@@ -7,6 +7,10 @@ package rumapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RumApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RumApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RumApplication) validateGetStringMapAttributeParameters(terra
 }
 
 func (r *jsiiProxy_RumApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RumApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -104,6 +112,10 @@ func (j *jsiiProxy_RumApplication) validateSetConnectionParameters(val interface
 }
 
 func (j *jsiiProxy_RumApplication) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_RumApplication) validateSetCreateDefaultRetentionFiltersParameters(val interface{}) error {
 	return nil
 }
 

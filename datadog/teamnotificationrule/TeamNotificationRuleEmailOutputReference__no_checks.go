@@ -67,6 +67,10 @@ func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetInternal
 	return nil
 }
 
+func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetRecipientEmailParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

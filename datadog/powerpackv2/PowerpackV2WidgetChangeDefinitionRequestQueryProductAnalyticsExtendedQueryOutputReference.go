@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference interface {
 	cdktn.ComplexObject
-	AudienceFilters() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference
+	AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	AudienceFiltersInput() *PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFilters
 	// the index of the complex object in a list.
 	// Experimental.
@@ -47,7 +47,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryO
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Query() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference
+	Query() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	QueryInput() *PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -103,8 +103,8 @@ type jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExte
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) AudienceFilters() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"audienceFilters",
@@ -273,8 +273,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) Query() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

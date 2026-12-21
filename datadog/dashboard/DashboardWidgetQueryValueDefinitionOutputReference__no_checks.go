@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetQueryValueDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validatePutTimeseriesBackgroundParameters(value *DashboardWidgetQueryValueDefinitionTimeseriesBackground) error {
 	return nil
 }

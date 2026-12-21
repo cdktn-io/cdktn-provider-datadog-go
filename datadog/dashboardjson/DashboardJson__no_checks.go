@@ -7,6 +7,10 @@ package dashboardjson
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DashboardJson) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardJson) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DashboardJson) validateGetStringMapAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DashboardJson) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardJson) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

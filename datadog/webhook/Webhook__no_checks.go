@@ -7,6 +7,10 @@ package webhook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_Webhook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_Webhook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_Webhook) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (w *jsiiProxy_Webhook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_Webhook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -43,7 +43,7 @@ type PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundOutputReference in
 	Type() *string
 	SetType(val *string)
 	TypeInput() *string
-	Yaxis() PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference
+	Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -176,8 +176,8 @@ func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundOutp
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundOutputReference) Yaxis() PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference {
-	var returns PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetQueryValueDefinitionTimeseriesBackgroundOutputReference) Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

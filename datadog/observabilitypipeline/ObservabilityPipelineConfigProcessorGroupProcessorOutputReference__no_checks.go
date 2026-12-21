@@ -95,6 +95,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) validatePutMetricEnrichmentTableParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) validatePutMetricTagsParameters(value interface{}) error {
 	return nil
 }
@@ -140,6 +144,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) validatePutSensitiveDataScannerParameters(value interface{}) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) validatePutSpikeProtectionParameters(value interface{}) error {
 	return nil
 }
 

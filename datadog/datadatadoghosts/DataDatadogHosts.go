@@ -5,14 +5,14 @@ package datadatadoghosts
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadoghosts/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadoghosts/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/hosts datadog_hosts}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/hosts datadog_hosts}.
 type DataDatadogHosts interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -72,6 +72,9 @@ type DataDatadogHosts interface {
 	TerraformResourceType() *string
 	TotalMatching() *float64
 	TotalReturned() *float64
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -92,6 +95,9 @@ type DataDatadogHosts interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -427,7 +433,7 @@ func (j *jsiiProxy_DataDatadogHosts) TotalReturned() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/hosts datadog_hosts} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/hosts datadog_hosts} Data Source.
 func NewDataDatadogHosts(scope constructs.Construct, id *string, config *DataDatadogHostsConfig) DataDatadogHosts {
 	_init_.Initialize()
 
@@ -445,7 +451,7 @@ func NewDataDatadogHosts(scope constructs.Construct, id *string, config *DataDat
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/hosts datadog_hosts} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/hosts datadog_hosts} Data Source.
 func NewDataDatadogHosts_Override(d DataDatadogHosts, scope constructs.Construct, id *string, config *DataDatadogHostsConfig) {
 	_init_.Initialize()
 
@@ -660,6 +666,17 @@ func DataDatadogHosts_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataDatadogHosts) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataDatadogHosts) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -809,6 +826,22 @@ func (d *jsiiProxy_DataDatadogHosts) GetStringMapAttribute(terraformAttribute *s
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataDatadogHosts) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

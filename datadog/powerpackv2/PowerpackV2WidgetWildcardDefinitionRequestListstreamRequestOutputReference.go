@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference interface {
 	cdktn.ComplexObject
-	Columns() PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList
+	Columns() PowerpackV2WidgetListStreamDefinitionRequestColumnsList
 	ColumnsInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -34,7 +34,7 @@ type PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference 
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetWildcardDefinitionRequestListstreamRequest
 	SetInternalValue(val *PowerpackV2WidgetWildcardDefinitionRequestListstreamRequest)
-	Query() PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference
+	Query() PowerpackV2WidgetListStreamDefinitionRequestQueryOutputReference
 	QueryInput() *PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -85,8 +85,8 @@ type jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutput
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Columns() PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Columns() PowerpackV2WidgetListStreamDefinitionRequestColumnsList {
+	var returns PowerpackV2WidgetListStreamDefinitionRequestColumnsList
 	_jsii_.Get(
 		j,
 		"columns",
@@ -155,8 +155,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Query() PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Query() PowerpackV2WidgetListStreamDefinitionRequestQueryOutputReference {
+	var returns PowerpackV2WidgetListStreamDefinitionRequestQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

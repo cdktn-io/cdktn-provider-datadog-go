@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReferenc
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference
+	Compute() DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	ComputeInput() *DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryCompute
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -35,11 +35,11 @@ type DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReferenc
 	DataSourceInput() *string
 	// Experimental.
 	Fqn() *string
-	GroupBy() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList
+	GroupBy() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList
 	GroupByInput() interface{}
 	InternalValue() *DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	SetInternalValue(val *DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuery)
-	Search() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference
+	Search() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference
 	SearchInput() *DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearch
 	SubqueryId() *string
 	SetSubqueryId(val *string)
@@ -117,8 +117,8 @@ func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Compute() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference {
-	var returns DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Compute() DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	_jsii_.Get(
 		j,
 		"compute",
@@ -177,8 +177,8 @@ func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) GroupBy() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList {
-	var returns DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList
+func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) GroupBy() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",
@@ -207,8 +207,8 @@ func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Search() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference {
-	var returns DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference
+func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Search() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

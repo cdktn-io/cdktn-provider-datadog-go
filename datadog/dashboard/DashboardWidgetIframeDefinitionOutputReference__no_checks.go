@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateInter
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetIframeDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -59,7 +63,19 @@ func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetCo
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetIframeDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -68,6 +84,18 @@ func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetTe
 }
 
 func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetIframeDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

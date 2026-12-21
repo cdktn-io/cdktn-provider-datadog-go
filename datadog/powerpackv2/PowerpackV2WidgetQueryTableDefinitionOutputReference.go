@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type PowerpackV2WidgetQueryTableDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetQueryTableDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -56,7 +56,7 @@ type PowerpackV2WidgetQueryTableDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetQueryTableDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetQueryTableDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -149,8 +149,8 @@ func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) Creatio
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) CustomLink() PowerpackV2WidgetQueryTableDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetQueryTableDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) Terrafo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) Time() PowerpackV2WidgetQueryTableDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetQueryTableDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetQueryTableDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

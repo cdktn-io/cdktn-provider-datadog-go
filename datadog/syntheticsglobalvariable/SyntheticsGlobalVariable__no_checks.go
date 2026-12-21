@@ -7,6 +7,10 @@ package syntheticsglobalvariable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SyntheticsGlobalVariable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SyntheticsGlobalVariable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SyntheticsGlobalVariable) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SyntheticsGlobalVariable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SyntheticsGlobalVariable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

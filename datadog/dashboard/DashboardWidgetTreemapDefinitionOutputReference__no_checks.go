@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validatePutR
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetTreemapDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -71,7 +75,15 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetD
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetTreemapDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -84,6 +96,14 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetT
 }
 
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

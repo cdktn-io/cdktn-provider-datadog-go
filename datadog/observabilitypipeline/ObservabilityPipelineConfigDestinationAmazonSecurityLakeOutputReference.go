@@ -5,20 +5,20 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference interface {
 	cdktn.ComplexObject
-	Auth() ObservabilityPipelineConfigDestinationAmazonSecurityLakeAuthList
+	Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList
 	AuthInput() interface{}
 	Bucket() *string
 	SetBucket(val *string)
 	BucketInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationAmazonSecurityLakeBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -53,7 +53,7 @@ type ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference int
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationAmazonSecurityLakeTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -100,8 +100,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputRef
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Auth() ObservabilityPipelineConfigDestinationAmazonSecurityLakeAuthList {
-	var returns ObservabilityPipelineConfigDestinationAmazonSecurityLakeAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList {
+	var returns ObservabilityPipelineConfigSourceAmazonS3AuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -140,8 +140,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutpu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Buffer() ObservabilityPipelineConfigDestinationAmazonSecurityLakeBufferList {
-	var returns ObservabilityPipelineConfigDestinationAmazonSecurityLakeBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -270,8 +270,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutpu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Tls() ObservabilityPipelineConfigDestinationAmazonSecurityLakeTlsList {
-	var returns ObservabilityPipelineConfigDestinationAmazonSecurityLakeTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

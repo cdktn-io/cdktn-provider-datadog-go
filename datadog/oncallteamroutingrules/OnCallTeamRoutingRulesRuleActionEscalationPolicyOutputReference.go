@@ -5,9 +5,9 @@ package oncallteamroutingrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/oncallteamroutingrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallteamroutingrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,7 +38,7 @@ type OnCallTeamRoutingRulesRuleActionEscalationPolicyOutputReference interface {
 	PolicyId() *string
 	SetPolicyId(val *string)
 	PolicyIdInput() *string
-	SupportHours() OnCallTeamRoutingRulesRuleActionEscalationPolicySupportHoursOutputReference
+	SupportHours() OnCallTeamRoutingRulesRuleTimeRestrictionsOutputReference
 	SupportHoursInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -185,8 +185,8 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionEscalationPolicyOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionEscalationPolicyOutputReference) SupportHours() OnCallTeamRoutingRulesRuleActionEscalationPolicySupportHoursOutputReference {
-	var returns OnCallTeamRoutingRulesRuleActionEscalationPolicySupportHoursOutputReference
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionEscalationPolicyOutputReference) SupportHours() OnCallTeamRoutingRulesRuleTimeRestrictionsOutputReference {
+	var returns OnCallTeamRoutingRulesRuleTimeRestrictionsOutputReference
 	_jsii_.Get(
 		j,
 		"supportHours",

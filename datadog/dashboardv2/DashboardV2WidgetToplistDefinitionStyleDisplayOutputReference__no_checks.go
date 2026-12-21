@@ -79,6 +79,10 @@ func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionStyleDisplayOutputReference
 	return nil
 }
 
+func (j *jsiiProxy_DashboardV2WidgetToplistDefinitionStyleDisplayOutputReference) validateSetTypeParameters(val *string) error {
+	return nil
+}
+
 func validateNewDashboardV2WidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

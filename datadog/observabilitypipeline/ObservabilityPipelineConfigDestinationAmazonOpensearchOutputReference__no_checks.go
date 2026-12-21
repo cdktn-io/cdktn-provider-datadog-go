@@ -55,6 +55,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) validatePutDataStreamParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -68,6 +72,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) validateSetEndpointUrlKeyParameters(val *string) error {
 	return nil
 }
 

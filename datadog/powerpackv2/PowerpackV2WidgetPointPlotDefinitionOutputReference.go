@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type PowerpackV2WidgetPointPlotDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetPointPlotDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -45,7 +45,7 @@ type PowerpackV2WidgetPointPlotDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
-	Marker() PowerpackV2WidgetPointPlotDefinitionMarkerList
+	Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList
 	MarkerInput() interface{}
 	Request() PowerpackV2WidgetPointPlotDefinitionRequestList
 	RequestInput() interface{}
@@ -57,7 +57,7 @@ type PowerpackV2WidgetPointPlotDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetPointPlotDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetPointPlotDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -68,7 +68,7 @@ type PowerpackV2WidgetPointPlotDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Yaxis() PowerpackV2WidgetPointPlotDefinitionYaxisOutputReference
+	Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackV2WidgetPointPlotDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -157,8 +157,8 @@ func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) CustomLink() PowerpackV2WidgetPointPlotDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetPointPlotDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) LiveSpan
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Marker() PowerpackV2WidgetPointPlotDefinitionMarkerList {
-	var returns PowerpackV2WidgetPointPlotDefinitionMarkerList
+func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList {
+	var returns PowerpackV2WidgetHeatmapDefinitionMarkerList
 	_jsii_.Get(
 		j,
 		"marker",
@@ -337,8 +337,8 @@ func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Terrafor
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Time() PowerpackV2WidgetPointPlotDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetPointPlotDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",
@@ -417,8 +417,8 @@ func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) TitleSiz
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Yaxis() PowerpackV2WidgetPointPlotDefinitionYaxisOutputReference {
-	var returns PowerpackV2WidgetPointPlotDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetPointPlotDefinitionOutputReference) Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

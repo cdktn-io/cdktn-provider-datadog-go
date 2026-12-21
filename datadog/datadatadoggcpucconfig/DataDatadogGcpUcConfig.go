@@ -5,14 +5,14 @@ package datadatadoggcpucconfig
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadoggcpucconfig/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadoggcpucconfig/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config}.
 type DataDatadogGcpUcConfig interface {
 	cdktn.TerraformDataSource
 	AccountId() *string
@@ -29,6 +29,10 @@ type DataDatadogGcpUcConfig interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreatedAt() *string
+	CudMetadataConfig() DataDatadogGcpUcConfigCudMetadataConfigOutputReference
+	CudMetadataErrorCodes() *[]*float64
+	CudMetadataState() *string
+	CudMetadataStatusUpdatedAt() *string
 	Dataset() *string
 	// Experimental.
 	DependsOn() *[]*string
@@ -69,6 +73,9 @@ type DataDatadogGcpUcConfig interface {
 	// Experimental.
 	TerraformResourceType() *string
 	UpdatedAt() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -89,6 +96,9 @@ type DataDatadogGcpUcConfig interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -213,6 +223,46 @@ func (j *jsiiProxy_DataDatadogGcpUcConfig) CreatedAt() *string {
 	_jsii_.Get(
 		j,
 		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogGcpUcConfig) CudMetadataConfig() DataDatadogGcpUcConfigCudMetadataConfigOutputReference {
+	var returns DataDatadogGcpUcConfigCudMetadataConfigOutputReference
+	_jsii_.Get(
+		j,
+		"cudMetadataConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogGcpUcConfig) CudMetadataErrorCodes() *[]*float64 {
+	var returns *[]*float64
+	_jsii_.Get(
+		j,
+		"cudMetadataErrorCodes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogGcpUcConfig) CudMetadataState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cudMetadataState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogGcpUcConfig) CudMetadataStatusUpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cudMetadataStatusUpdatedAt",
 		&returns,
 	)
 	return returns
@@ -429,7 +479,7 @@ func (j *jsiiProxy_DataDatadogGcpUcConfig) UpdatedAt() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source.
 func NewDataDatadogGcpUcConfig(scope constructs.Construct, id *string, config *DataDatadogGcpUcConfigConfig) DataDatadogGcpUcConfig {
 	_init_.Initialize()
 
@@ -447,7 +497,7 @@ func NewDataDatadogGcpUcConfig(scope constructs.Construct, id *string, config *D
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source.
 func NewDataDatadogGcpUcConfig_Override(d DataDatadogGcpUcConfig, scope constructs.Construct, id *string, config *DataDatadogGcpUcConfigConfig) {
 	_init_.Initialize()
 
@@ -618,6 +668,17 @@ func DataDatadogGcpUcConfig_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataDatadogGcpUcConfig) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataDatadogGcpUcConfig) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -767,6 +828,22 @@ func (d *jsiiProxy_DataDatadogGcpUcConfig) GetStringMapAttribute(terraformAttrib
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataDatadogGcpUcConfig) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

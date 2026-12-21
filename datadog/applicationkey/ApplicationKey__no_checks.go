@@ -7,6 +7,10 @@ package applicationkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApplicationKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApplicationKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApplicationKey) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApplicationKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApplicationKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

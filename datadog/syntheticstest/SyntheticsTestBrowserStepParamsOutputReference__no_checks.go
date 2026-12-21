@@ -119,7 +119,15 @@ func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetFi
 	return nil
 }
 
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetFreezeThresholdParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetInternalValueParameters(val *SyntheticsTestBrowserStepParams) error {
+	return nil
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) validateSetKeepPlayingForParameters(val *float64) error {
 	return nil
 }
 

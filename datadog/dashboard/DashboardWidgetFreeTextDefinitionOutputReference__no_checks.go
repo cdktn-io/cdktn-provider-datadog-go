@@ -47,7 +47,15 @@ func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateInt
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetFreeTextDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetBackgroundColorParameters(val *string) error {
 	return nil
 }
 
@@ -71,7 +79,15 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSet
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetFreeTextDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -88,6 +104,18 @@ func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSet
 }
 
 func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetTextAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetFreeTextDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

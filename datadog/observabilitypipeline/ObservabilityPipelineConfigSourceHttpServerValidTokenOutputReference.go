@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference interf
 	Enabled() interface{}
 	SetEnabled(val interface{})
 	EnabledInput() interface{}
-	FieldToAdd() ObservabilityPipelineConfigSourceHttpServerValidTokenFieldToAddList
+	FieldToAdd() ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList
 	FieldToAddInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -144,8 +144,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceHttpServerValidTokenOutputRe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference) FieldToAdd() ObservabilityPipelineConfigSourceHttpServerValidTokenFieldToAddList {
-	var returns ObservabilityPipelineConfigSourceHttpServerValidTokenFieldToAddList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference) FieldToAdd() ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList {
+	var returns ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList
 	_jsii_.Get(
 		j,
 		"fieldToAdd",

@@ -7,6 +7,10 @@ package sensitivedatascannerrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SensitiveDataScannerRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SensitiveDataScannerRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SensitiveDataScannerRule) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SensitiveDataScannerRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SensitiveDataScannerRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -168,6 +176,10 @@ func (j *jsiiProxy_SensitiveDataScannerRule) validateSetStandardPatternIdParamet
 }
 
 func (j *jsiiProxy_SensitiveDataScannerRule) validateSetTagsParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SensitiveDataScannerRule) validateSetUseRecommendedSuppressionsParameters(val interface{}) error {
 	return nil
 }
 

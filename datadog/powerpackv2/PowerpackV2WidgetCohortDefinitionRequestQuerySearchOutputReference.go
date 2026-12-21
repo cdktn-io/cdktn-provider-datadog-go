@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -30,7 +30,7 @@ type PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference interfac
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Filters() PowerpackV2WidgetCohortDefinitionRequestQuerySearchFiltersOutputReference
+	Filters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersOutputReference
 	FiltersInput() *PowerpackV2WidgetCohortDefinitionRequestQuerySearchFilters
 	// Experimental.
 	Fqn() *string
@@ -146,8 +146,8 @@ func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference) Filters() PowerpackV2WidgetCohortDefinitionRequestQuerySearchFiltersOutputReference {
-	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchFiltersOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference) Filters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"filters",

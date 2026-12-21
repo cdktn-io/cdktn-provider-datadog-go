@@ -115,6 +115,48 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutFormulaParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetDistributionDefinitionRequestFormula:
+		value := value.(*[]*DashboardWidgetDistributionDefinitionRequestFormula)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetDistributionDefinitionRequestFormula:
+		value_ := value.([]*DashboardWidgetDistributionDefinitionRequestFormula)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetDistributionDefinitionRequestFormula; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutHistogramQueryParameters(value *DashboardWidgetDistributionDefinitionRequestHistogramQuery) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutLogQueryParameters(value *DashboardWidgetDistributionDefinitionRequestLogQuery) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -132,6 +174,37 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) 
 	}
 	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutQueryParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetDistributionDefinitionRequestQuery:
+		value := value.(*[]*DashboardWidgetDistributionDefinitionRequestQuery)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetDistributionDefinitionRequestQuery:
+		value_ := value.([]*DashboardWidgetDistributionDefinitionRequestQuery)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetDistributionDefinitionRequestQuery; received %#v (a %T)", value, value)
+		}
 	}
 
 	return nil
@@ -268,6 +341,14 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) 
 }
 
 func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validateSetQParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validateSetRequestTypeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

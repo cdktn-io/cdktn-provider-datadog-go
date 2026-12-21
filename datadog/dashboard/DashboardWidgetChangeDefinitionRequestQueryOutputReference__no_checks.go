@@ -51,6 +51,10 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) v
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutApmMetricsQueryParameters(value *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutApmResourceStatsQueryParameters(value *DashboardWidgetChangeDefinitionRequestQueryApmResourceStatsQuery) error {
 	return nil
 }
@@ -71,7 +75,19 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) v
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutProductAnalyticsExtendedQueryParameters(value *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutRetentionQueryParameters(value *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutSloQueryParameters(value *DashboardWidgetChangeDefinitionRequestQuerySloQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) validatePutUserJourneyQueryParameters(value *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery) error {
 	return nil
 }
 

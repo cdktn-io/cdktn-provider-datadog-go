@@ -7,6 +7,10 @@ package datadatadogrumretentionfilters
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogRumRetentionFilters) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogRumRetentionFilters) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogRumRetentionFilters) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataDatadogRumRetentionFilters) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogRumRetentionFilters) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

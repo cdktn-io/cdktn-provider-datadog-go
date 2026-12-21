@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -35,9 +35,12 @@ type ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutpu
 	IncludeInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	MatchRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleMatchRuleList
+	MatchRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	MatchRuleInput() interface{}
-	SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleSupportRuleList
+	Name() *string
+	SetName(val *string)
+	NameInput() *string
+	SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	SupportRuleInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -74,6 +77,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutpu
 	PutMatchRule(value interface{})
 	PutSupportRule(value interface{})
 	ResetMatchRule()
+	ResetName()
 	ResetSupportRule()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -160,8 +164,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) MatchRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleMatchRuleList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleMatchRuleList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) MatchRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	_jsii_.Get(
 		j,
 		"matchRule",
@@ -180,8 +184,28 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleSupportRuleList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleSupportRuleList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) Name() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"name",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) NameInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) SupportRule() ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList
 	_jsii_.Get(
 		j,
 		"supportRule",
@@ -288,6 +312,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference)SetName(val *string) {
+	if err := j.validateSetNameParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"name",
 		val,
 	)
 }
@@ -526,6 +561,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 	_jsii_.InvokeVoid(
 		o,
 		"resetMatchRule",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) ResetName() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetName",
 		nil, // no parameters
 	)
 }

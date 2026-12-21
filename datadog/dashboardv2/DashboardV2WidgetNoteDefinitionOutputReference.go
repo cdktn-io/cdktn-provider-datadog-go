@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -73,7 +73,7 @@ type DashboardV2WidgetNoteDefinitionOutputReference interface {
 	TickPos() *string
 	SetTickPos(val *string)
 	TickPosInput() *string
-	Time() DashboardV2WidgetNoteDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetNoteDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -432,8 +432,8 @@ func (j *jsiiProxy_DashboardV2WidgetNoteDefinitionOutputReference) TickPosInput(
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetNoteDefinitionOutputReference) Time() DashboardV2WidgetNoteDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetNoteDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetNoteDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

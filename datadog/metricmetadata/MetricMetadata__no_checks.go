@@ -7,6 +7,10 @@ package metricmetadata
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MetricMetadata) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MetricMetadata) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MetricMetadata) validateGetStringMapAttributeParameters(terra
 }
 
 func (m *jsiiProxy_MetricMetadata) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MetricMetadata) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

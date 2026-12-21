@@ -7,6 +7,10 @@ package referencetable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ReferenceTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ReferenceTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ReferenceTable) validateGetStringMapAttributeParameters(terra
 }
 
 func (r *jsiiProxy_ReferenceTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ReferenceTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -104,6 +112,10 @@ func validateReferenceTable_IsTerraformElementParameters(x interface{}) error {
 }
 
 func validateReferenceTable_IsTerraformResourceParameters(x interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ReferenceTable) validateSetAdditionalPropertiesParameters(val *map[string]*string) error {
 	return nil
 }
 

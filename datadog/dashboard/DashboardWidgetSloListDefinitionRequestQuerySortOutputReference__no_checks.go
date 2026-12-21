@@ -67,7 +67,7 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReferen
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference) validateSetInternalValueParameters(val *DashboardWidgetSloListDefinitionRequestQuerySort) error {
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }
 
@@ -83,7 +83,7 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReferen
 	return nil
 }
 
-func validateNewDashboardWidgetSloListDefinitionRequestQuerySortOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+func validateNewDashboardWidgetSloListDefinitionRequestQuerySortOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
 	return nil
 }
 

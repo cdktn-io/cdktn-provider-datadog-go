@@ -75,6 +75,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) validateSetNameParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

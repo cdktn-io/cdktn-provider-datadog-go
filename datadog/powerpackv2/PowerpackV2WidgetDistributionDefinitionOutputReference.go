@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type PowerpackV2WidgetDistributionDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
-	Marker() PowerpackV2WidgetDistributionDefinitionMarkerList
+	Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList
 	MarkerInput() interface{}
 	Request() PowerpackV2WidgetDistributionDefinitionRequestList
 	RequestInput() interface{}
@@ -59,7 +59,7 @@ type PowerpackV2WidgetDistributionDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetDistributionDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetDistributionDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -72,7 +72,7 @@ type PowerpackV2WidgetDistributionDefinitionOutputReference interface {
 	TitleSizeInput() *string
 	Xaxis() PowerpackV2WidgetDistributionDefinitionXaxisOutputReference
 	XaxisInput() *PowerpackV2WidgetDistributionDefinitionXaxis
-	Yaxis() PowerpackV2WidgetDistributionDefinitionYaxisOutputReference
+	Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackV2WidgetDistributionDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -261,8 +261,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) LiveS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Marker() PowerpackV2WidgetDistributionDefinitionMarkerList {
-	var returns PowerpackV2WidgetDistributionDefinitionMarkerList
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList {
+	var returns PowerpackV2WidgetHeatmapDefinitionMarkerList
 	_jsii_.Get(
 		j,
 		"marker",
@@ -341,8 +341,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Terra
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Time() PowerpackV2WidgetDistributionDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",
@@ -441,8 +441,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Xaxis
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Yaxis() PowerpackV2WidgetDistributionDefinitionYaxisOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionOutputReference) Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

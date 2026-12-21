@@ -47,7 +47,7 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) v
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) validatePutQueryParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) validatePutQueryParameters(value *DashboardWidgetTopologyMapDefinitionRequestQuery) error {
 	return nil
 }
 

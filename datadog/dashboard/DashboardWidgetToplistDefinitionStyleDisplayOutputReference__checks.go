@@ -93,6 +93,28 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) validatePutFlatParameters(value *DashboardWidgetToplistDefinitionStyleDisplayFlat) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) validatePutStackedParameters(value *DashboardWidgetToplistDefinitionStyleDisplayStacked) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")
@@ -166,25 +188,9 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) validateSetInternalValueParameters(val interface{}) error {
-	switch val.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *DashboardWidgetToplistDefinitionStyleDisplay:
-		val := val.(*DashboardWidgetToplistDefinitionStyleDisplay)
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	case DashboardWidgetToplistDefinitionStyleDisplay:
-		val_ := val.(DashboardWidgetToplistDefinitionStyleDisplay)
-		val := &val_
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: cdktn.IResolvable, *DashboardWidgetToplistDefinitionStyleDisplay; received %#v (a %T)", val, val)
-		}
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) validateSetInternalValueParameters(val *DashboardWidgetToplistDefinitionStyleDisplay) error {
+	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+		return err
 	}
 
 	return nil
@@ -214,21 +220,13 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	return nil
 }
 
-func validateNewDashboardWidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")
 	}
 
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
-	}
-
-	if complexObjectIndex == nil {
-		return fmt.Errorf("parameter complexObjectIndex is required, but nil was provided")
-	}
-
-	if complexObjectIsFromSet == nil {
-		return fmt.Errorf("parameter complexObjectIsFromSet is required, but nil was provided")
 	}
 
 	return nil

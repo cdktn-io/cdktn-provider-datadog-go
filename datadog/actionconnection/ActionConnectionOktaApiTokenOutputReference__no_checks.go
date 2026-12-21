@@ -47,6 +47,14 @@ func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validateInterpol
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validatePutApiTokenAwsSecretsManagerParameters(value *ActionConnectionOktaApiTokenApiTokenAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validatePutDomainAwsSecretsManagerParameters(value *ActionConnectionOktaApiTokenDomainAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

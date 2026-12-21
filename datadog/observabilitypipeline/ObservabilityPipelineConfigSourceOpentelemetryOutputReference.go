@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -46,7 +46,7 @@ type ObservabilityPipelineConfigSourceOpentelemetryOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigSourceOpentelemetryTlsList
+	Tls() ObservabilityPipelineConfigSourceSocketTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -201,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOpentelemetryOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceOpentelemetryOutputReference) Tls() ObservabilityPipelineConfigSourceOpentelemetryTlsList {
-	var returns ObservabilityPipelineConfigSourceOpentelemetryTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOpentelemetryOutputReference) Tls() ObservabilityPipelineConfigSourceSocketTlsList {
+	var returns ObservabilityPipelineConfigSourceSocketTlsList
 	_jsii_.Get(
 		j,
 		"tls",

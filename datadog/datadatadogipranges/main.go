@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-datadog.dataDatadogIpRanges.DataDatadogIpRanges",
 		reflect.TypeOf((*DataDatadogIpRanges)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "agentsIpv4", GoGetter: "AgentsIpv4"},
 			_jsii_.MemberProperty{JsiiProperty: "agentsIpv6", GoGetter: "AgentsIpv6"},
@@ -40,6 +41,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "globalIpv4", GoGetter: "GlobalIpv4"},
 			_jsii_.MemberProperty{JsiiProperty: "globalIpv6", GoGetter: "GlobalIpv6"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "logsIpv4", GoGetter: "LogsIpv4"},

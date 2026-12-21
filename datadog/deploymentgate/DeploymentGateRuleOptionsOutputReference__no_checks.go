@@ -47,7 +47,15 @@ func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateInterpolati
 	return nil
 }
 
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validatePutMonitorIdsParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetAllowedResourcesParameters(val *[]*string) error {
 	return nil
 }
 
@@ -67,6 +75,14 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetExcluded
 	return nil
 }
 
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetFailOnNoDataParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetFailOnNoGroupsFoundParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }
@@ -80,6 +96,10 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetTerrafor
 }
 
 func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) validateSetWarmupParameters(val *float64) error {
 	return nil
 }
 

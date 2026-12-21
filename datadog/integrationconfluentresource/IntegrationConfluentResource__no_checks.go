@@ -7,6 +7,10 @@ package integrationconfluentresource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationConfluentResource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationConfluentResource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationConfluentResource) validateGetStringMapAttributePa
 }
 
 func (i *jsiiProxy_IntegrationConfluentResource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationConfluentResource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

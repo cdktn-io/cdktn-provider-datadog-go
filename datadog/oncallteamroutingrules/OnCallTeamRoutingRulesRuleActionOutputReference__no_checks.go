@@ -51,6 +51,10 @@ func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) validatePutE
 	return nil
 }
 
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) validatePutRerouteToTeamParameters(value *OnCallTeamRoutingRulesRuleActionRerouteToTeam) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) validatePutSendSlackMessageParameters(value *OnCallTeamRoutingRulesRuleActionSendSlackMessage) error {
 	return nil
 }

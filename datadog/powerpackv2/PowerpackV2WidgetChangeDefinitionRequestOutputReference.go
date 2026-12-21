@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -45,7 +45,7 @@ type PowerpackV2WidgetChangeDefinitionRequestOutputReference interface {
 	IncreaseGoodInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackV2WidgetChangeDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetChangeDefinitionRequestLogQuery
 	OrderBy() *string
 	SetOrderBy(val *string)
@@ -60,9 +60,9 @@ type PowerpackV2WidgetChangeDefinitionRequestOutputReference interface {
 	QInput() *string
 	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetChangeDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetChangeDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetChangeDefinitionRequestSecurityQuery
 	ShowPresent() interface{}
 	SetShowPresent(val interface{})
@@ -285,8 +285,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) Inte
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -405,8 +405,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) Quer
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -425,8 +425,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) RumQ
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

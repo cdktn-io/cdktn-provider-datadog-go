@@ -7,6 +7,10 @@ package workflowautomation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkflowAutomation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkflowAutomation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (w *jsiiProxy_WorkflowAutomation) validateImportFromParameters(id *string) 
 	return nil
 }
 
+func (w *jsiiProxy_WorkflowAutomation) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkflowAutomation) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -76,6 +84,10 @@ func (w *jsiiProxy_WorkflowAutomation) validateMoveToIdParameters(id *string) er
 }
 
 func (w *jsiiProxy_WorkflowAutomation) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkflowAutomation) validatePutRunAsParameters(value *WorkflowAutomationRunAs) error {
 	return nil
 }
 
@@ -124,6 +136,10 @@ func (j *jsiiProxy_WorkflowAutomation) validateSetProvisionersParameters(val *[]
 }
 
 func (j *jsiiProxy_WorkflowAutomation) validateSetPublishedParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_WorkflowAutomation) validateSetSensitivePrivilegesParameters(val interface{}) error {
 	return nil
 }
 

@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference interface {
 	cdktn.ComplexObject
-	AudienceFilters() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference
+	AudienceFilters() DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	AudienceFiltersInput() *DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFilters
 	// the index of the complex object in a list.
 	// Experimental.
@@ -47,7 +47,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryO
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Query() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference
+	Query() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	QueryInput() *DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -103,8 +103,8 @@ type jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExte
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) AudienceFilters() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryAudienceFiltersOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) AudienceFilters() DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"audienceFilters",
@@ -273,8 +273,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) Query() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference) Query() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

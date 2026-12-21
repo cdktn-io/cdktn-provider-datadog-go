@@ -75,6 +75,10 @@ func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutDistributionDefi
 	return nil
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutEmbeddedAppDefinitionParameters(value *PowerpackV2WidgetEmbeddedAppDefinition) error {
+	return nil
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutEventStreamDefinitionParameters(value *PowerpackV2WidgetEventStreamDefinition) error {
 	return nil
 }

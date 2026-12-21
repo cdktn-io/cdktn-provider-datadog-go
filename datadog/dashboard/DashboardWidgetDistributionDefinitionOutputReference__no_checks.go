@@ -47,7 +47,15 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) validat
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) validatePutMarkerParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) validatePutRequestParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetDistributionDefinitionTime) error {
 	return nil
 }
 

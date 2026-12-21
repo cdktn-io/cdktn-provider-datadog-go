@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,12 +28,12 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetTimeseriesDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
-	Event() DashboardWidgetTimeseriesDefinitionEventList
+	Event() DashboardWidgetHeatmapDefinitionEventList
 	EventInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -54,11 +54,11 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
-	Marker() DashboardWidgetTimeseriesDefinitionMarkerList
+	Marker() DashboardWidgetHeatmapDefinitionMarkerList
 	MarkerInput() interface{}
 	Request() DashboardWidgetTimeseriesDefinitionRequestList
 	RequestInput() interface{}
-	RightYaxis() DashboardWidgetTimeseriesDefinitionRightYaxisOutputReference
+	RightYaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	RightYaxisInput() *DashboardWidgetTimeseriesDefinitionRightYaxis
 	ShowLegend() interface{}
 	SetShowLegend(val interface{})
@@ -71,6 +71,8 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetTimeseriesDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -80,7 +82,7 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Yaxis() DashboardWidgetTimeseriesDefinitionYaxisOutputReference
+	Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardWidgetTimeseriesDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -111,6 +113,7 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	PutMarker(value interface{})
 	PutRequest(value interface{})
 	PutRightYaxis(value *DashboardWidgetTimeseriesDefinitionRightYaxis)
+	PutTime(value *DashboardWidgetTimeseriesDefinitionTime)
 	PutYaxis(value *DashboardWidgetTimeseriesDefinitionYaxis)
 	ResetCustomLink()
 	ResetDescription()
@@ -124,6 +127,7 @@ type DashboardWidgetTimeseriesDefinitionOutputReference interface {
 	ResetRequest()
 	ResetRightYaxis()
 	ResetShowLegend()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -173,8 +177,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) CreationS
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) CustomLink() DashboardWidgetTimeseriesDefinitionCustomLinkList {
-	var returns DashboardWidgetTimeseriesDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -213,8 +217,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Descripti
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Event() DashboardWidgetTimeseriesDefinitionEventList {
-	var returns DashboardWidgetTimeseriesDefinitionEventList
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Event() DashboardWidgetHeatmapDefinitionEventList {
+	var returns DashboardWidgetHeatmapDefinitionEventList
 	_jsii_.Get(
 		j,
 		"event",
@@ -353,8 +357,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) LiveSpanI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Marker() DashboardWidgetTimeseriesDefinitionMarkerList {
-	var returns DashboardWidgetTimeseriesDefinitionMarkerList
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Marker() DashboardWidgetHeatmapDefinitionMarkerList {
+	var returns DashboardWidgetHeatmapDefinitionMarkerList
 	_jsii_.Get(
 		j,
 		"marker",
@@ -393,8 +397,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) RequestIn
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) RightYaxis() DashboardWidgetTimeseriesDefinitionRightYaxisOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRightYaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) RightYaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"rightYaxis",
@@ -448,6 +452,26 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Terraform
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) TimeInput() *DashboardWidgetTimeseriesDefinitionTime {
+	var returns *DashboardWidgetTimeseriesDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -513,8 +537,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) TitleSize
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Yaxis() DashboardWidgetTimeseriesDefinitionYaxisOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionYaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",
@@ -967,6 +991,17 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) PutRightY
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) PutTime(value *DashboardWidgetTimeseriesDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) PutYaxis(value *DashboardWidgetTimeseriesDefinitionYaxis) {
 	if err := d.validatePutYaxisParameters(value); err != nil {
 		panic(err)
@@ -1070,6 +1105,14 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) ResetShow
 	_jsii_.InvokeVoid(
 		d,
 		"resetShowLegend",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

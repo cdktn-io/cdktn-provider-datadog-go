@@ -67,6 +67,10 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetTimeseriesDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionOutputReference) validatePutYaxisParameters(value *DashboardWidgetTimeseriesDefinitionYaxis) error {
 	return nil
 }

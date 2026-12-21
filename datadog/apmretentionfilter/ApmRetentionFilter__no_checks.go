@@ -7,6 +7,10 @@ package apmretentionfilter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApmRetentionFilter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApmRetentionFilter) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApmRetentionFilter) validateGetStringMapAttributeParameters(t
 }
 
 func (a *jsiiProxy_ApmRetentionFilter) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApmRetentionFilter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

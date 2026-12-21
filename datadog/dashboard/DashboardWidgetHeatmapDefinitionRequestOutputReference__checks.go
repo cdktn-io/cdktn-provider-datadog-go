@@ -135,6 +135,17 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) valid
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) validatePutHistogramRequestParameters(value *DashboardWidgetHeatmapDefinitionRequestHistogramRequest) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) validatePutLogQueryParameters(value *DashboardWidgetHeatmapDefinitionRequestLogQuery) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

@@ -75,6 +75,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) validateSetCustomKeyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) validateSetEncodingParameters(val *string) error {
 	return nil
 }

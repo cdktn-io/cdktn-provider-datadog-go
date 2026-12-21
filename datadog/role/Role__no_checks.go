@@ -7,6 +7,10 @@ package role
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_Role) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_Role) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_Role) validateGetStringMapAttributeParameters(terraformAttrib
 }
 
 func (r *jsiiProxy_Role) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_Role) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package dashboard
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_Dashboard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_Dashboard) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (d *jsiiProxy_Dashboard) validateImportFromParameters(id *string) error {
 	return nil
 }
 
+func (d *jsiiProxy_Dashboard) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_Dashboard) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -76,6 +84,10 @@ func (d *jsiiProxy_Dashboard) validateMoveToIdParameters(id *string) error {
 }
 
 func (d *jsiiProxy_Dashboard) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_Dashboard) validatePutDefaultTimeframeParameters(value *DashboardDefaultTimeframe) error {
 	return nil
 }
 
@@ -127,6 +139,10 @@ func (j *jsiiProxy_Dashboard) validateSetDashboardListsParameters(val *[]*float6
 	return nil
 }
 
+func (j *jsiiProxy_Dashboard) validateSetDashboardListsRemovedParameters(val *[]*float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_Dashboard) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
@@ -172,6 +188,10 @@ func (j *jsiiProxy_Dashboard) validateSetTitleParameters(val *string) error {
 }
 
 func (j *jsiiProxy_Dashboard) validateSetUrlParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Dashboard) validateSetValidateParameters(val interface{}) error {
 	return nil
 }
 

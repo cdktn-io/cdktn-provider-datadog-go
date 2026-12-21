@@ -7,6 +7,10 @@ package appsecwafcustomrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppsecWafCustomRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppsecWafCustomRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppsecWafCustomRule) validateGetStringMapAttributeParameters(
 }
 
 func (a *jsiiProxy_AppsecWafCustomRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppsecWafCustomRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

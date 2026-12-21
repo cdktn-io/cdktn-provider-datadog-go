@@ -5,17 +5,17 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetSunburstDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetSunburstDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestApmQuery
-	AuditQuery() PowerpackV2WidgetSunburstDefinitionRequestAuditQueryOutputReference
+	AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,30 +32,30 @@ type PowerpackV2WidgetSunburstDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetSunburstDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackV2WidgetSunburstDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestLogQuery
-	NetworkQuery() PowerpackV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference
+	NetworkQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	NetworkQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestNetworkQuery
-	ProcessQuery() PowerpackV2WidgetSunburstDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetSunburstDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetSunburstDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetSunburstDefinitionRequestSecurityQuery
-	Sort() PowerpackV2WidgetSunburstDefinitionRequestSortOutputReference
+	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetSunburstDefinitionRequestSort
-	Style() PowerpackV2WidgetSunburstDefinitionRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetSunburstDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -127,8 +127,8 @@ type jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetSunburstDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -147,8 +147,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetSunburstDefinitionRequestAuditQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -197,8 +197,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Formula() PowerpackV2WidgetSunburstDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -237,8 +237,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetSunburstDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -257,8 +257,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) NetworkQuery() PowerpackV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) NetworkQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"networkQuery",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Ne
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetSunburstDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -317,8 +317,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Query() PowerpackV2WidgetSunburstDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -337,8 +337,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetSunburstDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -357,8 +357,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -377,8 +377,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Se
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Sort() PowerpackV2WidgetSunburstDefinitionRequestSortOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestSortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -397,8 +397,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) So
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Style() PowerpackV2WidgetSunburstDefinitionRequestStyleOutputReference {
-	var returns PowerpackV2WidgetSunburstDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSunburstDefinitionRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

@@ -47,7 +47,11 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateInte
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutRequestParameters(value *DashboardWidgetSloListDefinitionRequest) error {
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutRequestParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetSloListDefinitionTime) error {
 	return nil
 }
 
@@ -63,7 +67,19 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetC
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetSloListDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 

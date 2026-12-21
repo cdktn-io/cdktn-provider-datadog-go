@@ -5,9 +5,9 @@ package logscustompipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustompipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustompipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type LogsCustomPipelineProcessorPipelineOutputReference interface {
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
-	Filter() LogsCustomPipelineProcessorPipelineFilterList
+	Filter() LogsCustomPipelineFilterList
 	FilterInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -151,8 +151,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineOutputReference) Descripti
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineOutputReference) Filter() LogsCustomPipelineProcessorPipelineFilterList {
-	var returns LogsCustomPipelineProcessorPipelineFilterList
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineOutputReference) Filter() LogsCustomPipelineFilterList {
+	var returns LogsCustomPipelineFilterList
 	_jsii_.Get(
 		j,
 		"filter",

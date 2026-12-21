@@ -7,6 +7,10 @@ package monitorconfigpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorConfigPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorConfigPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (m *jsiiProxy_MonitorConfigPolicy) validateImportFromParameters(id *string)
 	return nil
 }
 
+func (m *jsiiProxy_MonitorConfigPolicy) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorConfigPolicy) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -76,6 +84,10 @@ func (m *jsiiProxy_MonitorConfigPolicy) validateMoveToIdParameters(id *string) e
 }
 
 func (m *jsiiProxy_MonitorConfigPolicy) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorConfigPolicy) validatePutDowntimePolicyParameters(value *MonitorConfigPolicyDowntimePolicy) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,7 +15,7 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference inter
 	cdktn.ComplexObject
 	Auth() ObservabilityPipelineConfigDestinationAmazonOpensearchAuthList
 	AuthInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationAmazonOpensearchBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	BulkIndex() *string
 	SetBulkIndex(val *string)
@@ -35,6 +35,11 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference inter
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DataStream() ObservabilityPipelineConfigDestinationOpensearchDataStreamList
+	DataStreamInput() interface{}
+	EndpointUrlKey() *string
+	SetEndpointUrlKey(val *string)
+	EndpointUrlKeyInput() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
@@ -73,9 +78,12 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference inter
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutAuth(value interface{})
 	PutBuffer(value interface{})
+	PutDataStream(value interface{})
 	ResetAuth()
 	ResetBuffer()
 	ResetBulkIndex()
+	ResetDataStream()
+	ResetEndpointUrlKey()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -111,8 +119,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationAmazonOpensearchBufferList {
-	var returns ObservabilityPipelineConfigDestinationAmazonOpensearchBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -176,6 +184,46 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) DataStream() ObservabilityPipelineConfigDestinationOpensearchDataStreamList {
+	var returns ObservabilityPipelineConfigDestinationOpensearchDataStreamList
+	_jsii_.Get(
+		j,
+		"dataStream",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) DataStreamInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"dataStreamInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) EndpointUrlKey() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"endpointUrlKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) EndpointUrlKeyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"endpointUrlKeyInput",
 		&returns,
 	)
 	return returns
@@ -278,6 +326,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference)SetEndpointUrlKey(val *string) {
+	if err := j.validateSetEndpointUrlKeyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"endpointUrlKey",
 		val,
 	)
 }
@@ -523,6 +582,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) PutDataStream(value interface{}) {
+	if err := o.validatePutDataStreamParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putDataStream",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) ResetAuth() {
 	_jsii_.InvokeVoid(
 		o,
@@ -543,6 +613,22 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputR
 	_jsii_.InvokeVoid(
 		o,
 		"resetBulkIndex",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) ResetDataStream() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDataStream",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference) ResetEndpointUrlKey() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetEndpointUrlKey",
 		nil, // no parameters
 	)
 }

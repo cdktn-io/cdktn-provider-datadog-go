@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,6 +23,9 @@ type MonitorVariablesDataQualityQueryMonitorOptionsOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	ConsecutiveRuns() *float64
+	SetConsecutiveRuns(val *float64)
+	ConsecutiveRunsInput() *float64
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -37,6 +40,9 @@ type MonitorVariablesDataQualityQueryMonitorOptionsOutputReference interface {
 	CustomWhere() *string
 	SetCustomWhere(val *string)
 	CustomWhereInput() *string
+	DetectionType() *string
+	SetDetectionType(val *string)
+	DetectionTypeInput() *string
 	// Experimental.
 	Fqn() *string
 	GroupByColumns() *[]*string
@@ -44,9 +50,16 @@ type MonitorVariablesDataQualityQueryMonitorOptionsOutputReference interface {
 	GroupByColumnsInput() *[]*string
 	InternalValue() *MonitorVariablesDataQualityQueryMonitorOptions
 	SetInternalValue(val *MonitorVariablesDataQualityQueryMonitorOptions)
+	ModelConfiguration() MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference
+	ModelConfigurationInput() *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration
 	ModelTypeOverride() *string
 	SetModelTypeOverride(val *string)
 	ModelTypeOverrideInput() *string
+	Sensitivity() *float64
+	SetSensitivity(val *float64)
+	SensitivityInput() *float64
+	SourceToTargetConfig() MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference
+	SourceToTargetConfigInput() *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -79,11 +92,18 @@ type MonitorVariablesDataQualityQueryMonitorOptionsOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutModelConfiguration(value *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration)
+	PutSourceToTargetConfig(value *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig)
+	ResetConsecutiveRuns()
 	ResetCrontabOverride()
 	ResetCustomSql()
 	ResetCustomWhere()
+	ResetDetectionType()
 	ResetGroupByColumns()
+	ResetModelConfiguration()
 	ResetModelTypeOverride()
+	ResetSensitivity()
+	ResetSourceToTargetConfig()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -114,6 +134,26 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ConsecutiveRuns() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"consecutiveRuns",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ConsecutiveRunsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"consecutiveRunsInput",
 		&returns,
 	)
 	return returns
@@ -189,6 +229,26 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	return returns
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) DetectionType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"detectionType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) DetectionTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"detectionTypeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -229,6 +289,26 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	return returns
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ModelConfiguration() MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference {
+	var returns MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference
+	_jsii_.Get(
+		j,
+		"modelConfiguration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ModelConfigurationInput() *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration {
+	var returns *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration
+	_jsii_.Get(
+		j,
+		"modelConfigurationInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ModelTypeOverride() *string {
 	var returns *string
 	_jsii_.Get(
@@ -244,6 +324,46 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	_jsii_.Get(
 		j,
 		"modelTypeOverrideInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) Sensitivity() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"sensitivity",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) SensitivityInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"sensitivityInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) SourceToTargetConfig() MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference {
+	var returns MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference
+	_jsii_.Get(
+		j,
+		"sourceToTargetConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) SourceToTargetConfigInput() *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig {
+	var returns *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig
+	_jsii_.Get(
+		j,
+		"sourceToTargetConfigInput",
 		&returns,
 	)
 	return returns
@@ -319,6 +439,17 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	)
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference)SetConsecutiveRuns(val *float64) {
+	if err := j.validateSetConsecutiveRunsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"consecutiveRuns",
+		val,
+	)
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference)SetCrontabOverride(val *string) {
 	if err := j.validateSetCrontabOverrideParameters(val); err != nil {
 		panic(err)
@@ -352,6 +483,17 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	)
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference)SetDetectionType(val *string) {
+	if err := j.validateSetDetectionTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"detectionType",
+		val,
+	)
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference)SetGroupByColumns(val *[]*string) {
 	if err := j.validateSetGroupByColumnsParameters(val); err != nil {
 		panic(err)
@@ -381,6 +523,17 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	_jsii_.Set(
 		j,
 		"modelTypeOverride",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference)SetSensitivity(val *float64) {
+	if err := j.validateSetSensitivityParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sensitivity",
 		val,
 	)
 }
@@ -593,6 +746,36 @@ func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	return returns
 }
 
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) PutModelConfiguration(value *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration) {
+	if err := m.validatePutModelConfigurationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putModelConfiguration",
+		[]interface{}{value},
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) PutSourceToTargetConfig(value *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig) {
+	if err := m.validatePutSourceToTargetConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putSourceToTargetConfig",
+		[]interface{}{value},
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetConsecutiveRuns() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetConsecutiveRuns",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetCrontabOverride() {
 	_jsii_.InvokeVoid(
 		m,
@@ -617,6 +800,14 @@ func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	)
 }
 
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetDetectionType() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDetectionType",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetGroupByColumns() {
 	_jsii_.InvokeVoid(
 		m,
@@ -625,10 +816,34 @@ func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	)
 }
 
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetModelConfiguration() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetModelConfiguration",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetModelTypeOverride() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetModelTypeOverride",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetSensitivity() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetSensitivity",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) ResetSourceToTargetConfig() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetSourceToTargetConfig",
 		nil, // no parameters
 	)
 }

@@ -7,6 +7,10 @@ package orggrouppolicyoverride
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OrgGroupPolicyOverride) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OrgGroupPolicyOverride) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OrgGroupPolicyOverride) validateGetStringMapAttributeParamete
 }
 
 func (o *jsiiProxy_OrgGroupPolicyOverride) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OrgGroupPolicyOverride) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

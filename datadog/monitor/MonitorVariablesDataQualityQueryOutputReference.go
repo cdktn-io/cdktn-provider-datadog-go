@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -49,6 +49,9 @@ type MonitorVariablesDataQualityQueryOutputReference interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	RunFilter() *string
+	SetRunFilter(val *string)
+	RunFilterInput() *string
 	SchemaVersion() *string
 	SetSchemaVersion(val *string)
 	SchemaVersionInput() *string
@@ -90,6 +93,7 @@ type MonitorVariablesDataQualityQueryOutputReference interface {
 	PutMonitorOptions(value *MonitorVariablesDataQualityQueryMonitorOptions)
 	ResetGroupBy()
 	ResetMonitorOptions()
+	ResetRunFilter()
 	ResetSchemaVersion()
 	ResetScope()
 	// Produce the Token's value at resolution time.
@@ -277,6 +281,26 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) NameInput() 
 	return returns
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) RunFilter() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runFilter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) RunFilterInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runFilterInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) SchemaVersion() *string {
 	var returns *string
 	_jsii_.Get(
@@ -449,6 +473,17 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference)SetName(val *
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference)SetRunFilter(val *string) {
+	if err := j.validateSetRunFilterParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"runFilter",
 		val,
 	)
 }
@@ -706,6 +741,14 @@ func (m *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) ResetMonitor
 	_jsii_.InvokeVoid(
 		m,
 		"resetMonitorOptions",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) ResetRunFilter() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetRunFilter",
 		nil, // no parameters
 	)
 }

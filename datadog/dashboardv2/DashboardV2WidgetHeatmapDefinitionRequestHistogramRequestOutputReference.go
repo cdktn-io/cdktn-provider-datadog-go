@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference in
 	HistogramQueryInput() *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery
 	InternalValue() *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequest
 	SetInternalValue(val *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequest)
-	Style() DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference
+	Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -156,8 +156,8 @@ func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference {
-	var returns DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference
+func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

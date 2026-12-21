@@ -47,6 +47,22 @@ func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validateInterpo
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutApiKeyAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutAppKeyAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutDatacenterAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validatePutSubdomainAwsSecretsManagerParameters(value *ActionConnectionDatadogApiKeySubdomainAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionDatadogApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

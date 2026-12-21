@@ -5,20 +5,20 @@ package datadatadogcustomallocationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogcustomallocationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogcustomallocationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogCustomAllocationRuleStrategyOutputReference interface {
 	cdktn.ComplexObject
 	AllocatedBy() DataDatadogCustomAllocationRuleStrategyAllocatedByList
-	AllocatedByFilters() DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList
+	AllocatedByFilters() DataDatadogCustomAllocationRuleCostsToAllocateList
 	AllocatedByFiltersInput() interface{}
 	AllocatedByInput() interface{}
 	AllocatedByTagKeys() *[]*string
-	BasedOnCosts() DataDatadogCustomAllocationRuleStrategyBasedOnCostsList
+	BasedOnCosts() DataDatadogCustomAllocationRuleCostsToAllocateList
 	BasedOnCostsInput() interface{}
 	BasedOnTimeseries() DataDatadogCustomAllocationRuleStrategyBasedOnTimeseriesOutputReference
 	// the index of the complex object in a list.
@@ -36,7 +36,7 @@ type DataDatadogCustomAllocationRuleStrategyOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	EvaluateGroupedByFilters() DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList
+	EvaluateGroupedByFilters() DataDatadogCustomAllocationRuleCostsToAllocateList
 	EvaluateGroupedByFiltersInput() interface{}
 	EvaluateGroupedByTagKeys() *[]*string
 	// Experimental.
@@ -110,8 +110,8 @@ func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) Alloc
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) AllocatedByFilters() DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList {
-	var returns DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList
+func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) AllocatedByFilters() DataDatadogCustomAllocationRuleCostsToAllocateList {
+	var returns DataDatadogCustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"allocatedByFilters",
@@ -150,8 +150,8 @@ func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) Alloc
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) BasedOnCosts() DataDatadogCustomAllocationRuleStrategyBasedOnCostsList {
-	var returns DataDatadogCustomAllocationRuleStrategyBasedOnCostsList
+func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) BasedOnCosts() DataDatadogCustomAllocationRuleCostsToAllocateList {
+	var returns DataDatadogCustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"basedOnCosts",
@@ -210,8 +210,8 @@ func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) Creat
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) EvaluateGroupedByFilters() DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList {
-	var returns DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList
+func (j *jsiiProxy_DataDatadogCustomAllocationRuleStrategyOutputReference) EvaluateGroupedByFilters() DataDatadogCustomAllocationRuleCostsToAllocateList {
+	var returns DataDatadogCustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"evaluateGroupedByFilters",

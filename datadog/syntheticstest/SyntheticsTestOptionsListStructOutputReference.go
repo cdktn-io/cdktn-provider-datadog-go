@@ -5,9 +5,9 @@ package syntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/syntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/syntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -19,6 +19,9 @@ type SyntheticsTestOptionsListStructOutputReference interface {
 	AllowInsecure() interface{}
 	SetAllowInsecure(val interface{})
 	AllowInsecureInput() interface{}
+	BitsAiAutoInvestigate() interface{}
+	SetBitsAiAutoInvestigate(val interface{})
+	BitsAiAutoInvestigateInput() interface{}
 	BlockedRequestPatterns() *[]*string
 	SetBlockedRequestPatterns(val *[]*string)
 	BlockedRequestPatternsInput() *[]*string
@@ -93,7 +96,7 @@ type SyntheticsTestOptionsListStructOutputReference interface {
 	RestrictedRoles() *[]*string
 	SetRestrictedRoles(val *[]*string)
 	RestrictedRolesInput() *[]*string
-	Retry() SyntheticsTestOptionsListRetryOutputReference
+	Retry() SyntheticsTestApiStepRetryOutputReference
 	RetryInput() *SyntheticsTestOptionsListRetry
 	RumSettings() SyntheticsTestOptionsListRumSettingsOutputReference
 	RumSettingsInput() *SyntheticsTestOptionsListRumSettings
@@ -141,6 +144,7 @@ type SyntheticsTestOptionsListStructOutputReference interface {
 	PutScheduling(value *SyntheticsTestOptionsListScheduling)
 	ResetAcceptSelfSigned()
 	ResetAllowInsecure()
+	ResetBitsAiAutoInvestigate()
 	ResetBlockedRequestPatterns()
 	ResetCaptureNetworkPayloads()
 	ResetCheckCertificateRevocation()
@@ -213,6 +217,26 @@ func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) AllowInsecure
 	_jsii_.Get(
 		j,
 		"allowInsecureInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) BitsAiAutoInvestigate() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"bitsAiAutoInvestigate",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) BitsAiAutoInvestigateInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"bitsAiAutoInvestigateInput",
 		&returns,
 	)
 	return returns
@@ -648,8 +672,8 @@ func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) RestrictedRol
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) Retry() SyntheticsTestOptionsListRetryOutputReference {
-	var returns SyntheticsTestOptionsListRetryOutputReference
+func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) Retry() SyntheticsTestApiStepRetryOutputReference {
+	var returns SyntheticsTestApiStepRetryOutputReference
 	_jsii_.Get(
 		j,
 		"retry",
@@ -794,6 +818,17 @@ func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference)SetAllowInsecu
 	_jsii_.Set(
 		j,
 		"allowInsecure",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SyntheticsTestOptionsListStructOutputReference)SetBitsAiAutoInvestigate(val interface{}) {
+	if err := j.validateSetBitsAiAutoInvestigateParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"bitsAiAutoInvestigate",
 		val,
 	)
 }
@@ -1304,6 +1339,14 @@ func (s *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) ResetAllowIns
 	_jsii_.InvokeVoid(
 		s,
 		"resetAllowInsecure",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SyntheticsTestOptionsListStructOutputReference) ResetBitsAiAutoInvestigate() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetBitsAiAutoInvestigate",
 		nil, // no parameters
 	)
 }

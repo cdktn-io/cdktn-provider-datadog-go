@@ -55,6 +55,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) validatePutCompressionParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) validatePutMetadataParameters(value interface{}) error {
 	return nil
 }

@@ -93,32 +93,12 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) v
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) validatePutQueryParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) validatePutQueryParameters(value *DashboardWidgetTopologyMapDefinitionRequestQuery) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
-	switch value.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *[]*DashboardWidgetTopologyMapDefinitionRequestQuery:
-		value := value.(*[]*DashboardWidgetTopologyMapDefinitionRequestQuery)
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	case []*DashboardWidgetTopologyMapDefinitionRequestQuery:
-		value_ := value.([]*DashboardWidgetTopologyMapDefinitionRequestQuery)
-		value := &value_
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(value) {
-			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetTopologyMapDefinitionRequestQuery; received %#v (a %T)", value, value)
-		}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
 	}
 
 	return nil

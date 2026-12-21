@@ -115,6 +115,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutAlertValueDefiniti
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutBarChartDefinitionParameters(value *DashboardWidgetBarChartDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutChangeDefinitionParameters(value *DashboardWidgetChangeDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -137,7 +148,29 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutCheckStatusDefinit
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutCohortDefinitionParameters(value *DashboardWidgetCohortDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutDistributionDefinitionParameters(value *DashboardWidgetDistributionDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutEmbeddedAppDefinitionParameters(value *DashboardWidgetEmbeddedAppDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -171,6 +204,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutEventTimelineDefin
 }
 
 func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutFreeTextDefinitionParameters(value *DashboardWidgetFreeTextDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutFunnelDefinitionParameters(value *DashboardWidgetFunnelDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -291,7 +335,29 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutNoteDefinitionPara
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutPointPlotDefinitionParameters(value *DashboardWidgetPointPlotDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutPowerpackDefinitionParameters(value *DashboardWidgetPowerpackDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutProductAnalyticsFunnelDefinitionParameters(value *DashboardWidgetProductAnalyticsFunnelDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -324,7 +390,29 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutQueryValueDefiniti
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutRetentionCurveDefinitionParameters(value *DashboardWidgetRetentionCurveDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutRunWorkflowDefinitionParameters(value *DashboardWidgetRunWorkflowDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutSankeyDefinitionParameters(value *DashboardWidgetSankeyDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -467,6 +555,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutWidgetLayoutParame
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) validatePutWildcardDefinitionParameters(value *DashboardWidgetWildcardDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")
@@ -533,6 +632,14 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) validateSetComplexObjectIndex
 }
 
 func (j *jsiiProxy_DashboardWidgetOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) validateSetIdParameters(val *float64) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

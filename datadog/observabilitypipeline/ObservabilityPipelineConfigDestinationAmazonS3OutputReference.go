@@ -5,20 +5,20 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationAmazonS3OutputReference interface {
 	cdktn.ComplexObject
-	Auth() ObservabilityPipelineConfigDestinationAmazonS3AuthList
+	Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList
 	AuthInput() interface{}
 	Bucket() *string
 	SetBucket(val *string)
 	BucketInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationAmazonS3BufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,6 +30,8 @@ type ObservabilityPipelineConfigDestinationAmazonS3OutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	CompressionInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -88,8 +90,10 @@ type ObservabilityPipelineConfigDestinationAmazonS3OutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutAuth(value interface{})
 	PutBuffer(value interface{})
+	PutCompression(value interface{})
 	ResetAuth()
 	ResetBuffer()
+	ResetCompression()
 	ResetServerSideEncryption()
 	ResetSsekmsKeyId()
 	// Produce the Token's value at resolution time.
@@ -107,8 +111,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference str
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) Auth() ObservabilityPipelineConfigDestinationAmazonS3AuthList {
-	var returns ObservabilityPipelineConfigDestinationAmazonS3AuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList {
+	var returns ObservabilityPipelineConfigSourceAmazonS3AuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -147,8 +151,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) Buffer() ObservabilityPipelineConfigDestinationAmazonS3BufferList {
-	var returns ObservabilityPipelineConfigDestinationAmazonS3BufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -182,6 +186,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList {
+	var returns ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	_jsii_.Get(
+		j,
+		"compression",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) CompressionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"compressionInput",
 		&returns,
 	)
 	return returns
@@ -694,6 +718,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) PutCompression(value interface{}) {
+	if err := o.validatePutCompressionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putCompression",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) ResetAuth() {
 	_jsii_.InvokeVoid(
 		o,
@@ -706,6 +741,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference
 	_jsii_.InvokeVoid(
 		o,
 		"resetBuffer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3OutputReference) ResetCompression() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetCompression",
 		nil, // no parameters
 	)
 }

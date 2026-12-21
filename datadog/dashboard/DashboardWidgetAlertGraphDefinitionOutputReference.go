@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,6 +31,9 @@ type DashboardWidgetAlertGraphDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
 	HideIncompleteCostData() interface{}
@@ -49,6 +52,8 @@ type DashboardWidgetAlertGraphDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetAlertGraphDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -85,8 +90,11 @@ type DashboardWidgetAlertGraphDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetAlertGraphDefinitionTime)
+	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -150,6 +158,26 @@ func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) CreationS
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
 		&returns,
 	)
 	return returns
@@ -230,6 +258,26 @@ func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) Terraform
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) TimeInput() *DashboardWidgetAlertGraphDefinitionTime {
+	var returns *DashboardWidgetAlertGraphDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -372,6 +420,17 @@ func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference)SetComplex
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -661,6 +720,25 @@ func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) Interpola
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) PutTime(value *DashboardWidgetAlertGraphDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) ResetHideIncompleteCostData() {
 	_jsii_.InvokeVoid(
 		d,
@@ -673,6 +751,14 @@ func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) ResetLive
 	_jsii_.InvokeVoid(
 		d,
 		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

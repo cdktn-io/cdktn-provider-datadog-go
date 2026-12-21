@@ -7,6 +7,10 @@ package datadatadogserviceaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogServiceAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogServiceAccount) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogServiceAccount) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataDatadogServiceAccount) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogServiceAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

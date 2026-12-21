@@ -104,6 +104,37 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutFormulaParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetHostmapDefinitionRequestFillFormula:
+		value := value.(*[]*DashboardWidgetHostmapDefinitionRequestFillFormula)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetHostmapDefinitionRequestFillFormula:
+		value_ := value.([]*DashboardWidgetHostmapDefinitionRequestFillFormula)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetHostmapDefinitionRequestFillFormula; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutLogQueryParameters(value *DashboardWidgetHostmapDefinitionRequestFillLogQuery) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -121,6 +152,37 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	}
 	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutQueryParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetHostmapDefinitionRequestFillQuery:
+		value := value.(*[]*DashboardWidgetHostmapDefinitionRequestFillQuery)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetHostmapDefinitionRequestFillQuery:
+		value_ := value.([]*DashboardWidgetHostmapDefinitionRequestFillQuery)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetHostmapDefinitionRequestFillQuery; received %#v (a %T)", value, value)
+		}
 	}
 
 	return nil
@@ -221,25 +283,9 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validateSetInternalValueParameters(val interface{}) error {
-	switch val.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *DashboardWidgetHostmapDefinitionRequestFill:
-		val := val.(*DashboardWidgetHostmapDefinitionRequestFill)
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	case DashboardWidgetHostmapDefinitionRequestFill:
-		val_ := val.(DashboardWidgetHostmapDefinitionRequestFill)
-		val := &val_
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: cdktn.IResolvable, *DashboardWidgetHostmapDefinitionRequestFill; received %#v (a %T)", val, val)
-		}
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validateSetInternalValueParameters(val *DashboardWidgetHostmapDefinitionRequestFill) error {
+	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+		return err
 	}
 
 	return nil
@@ -269,21 +315,13 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
-func validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")
 	}
 
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
-	}
-
-	if complexObjectIndex == nil {
-		return fmt.Errorf("parameter complexObjectIndex is required, but nil was provided")
-	}
-
-	if complexObjectIsFromSet == nil {
-		return fmt.Errorf("parameter complexObjectIsFromSet is required, but nil was provided")
 	}
 
 	return nil

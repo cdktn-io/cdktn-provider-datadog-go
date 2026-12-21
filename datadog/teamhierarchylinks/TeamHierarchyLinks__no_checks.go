@@ -7,6 +7,10 @@ package teamhierarchylinks
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TeamHierarchyLinks) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TeamHierarchyLinks) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TeamHierarchyLinks) validateGetStringMapAttributeParameters(t
 }
 
 func (t *jsiiProxy_TeamHierarchyLinks) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TeamHierarchyLinks) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

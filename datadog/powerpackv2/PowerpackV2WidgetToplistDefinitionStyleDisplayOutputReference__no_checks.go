@@ -79,6 +79,10 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference
 	return nil
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference) validateSetTypeParameters(val *string) error {
+	return nil
+}
+
 func validateNewPowerpackV2WidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }

@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -27,7 +27,7 @@ type MonitorVariablesAggregateFilteredQueryOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() MonitorVariablesAggregateFilteredQueryComputeList
+	Compute() MonitorVariablesEventQueryComputeList
 	ComputeInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -37,7 +37,7 @@ type MonitorVariablesAggregateFilteredQueryOutputReference interface {
 	DataSource() *string
 	SetDataSource(val *string)
 	DataSourceInput() *string
-	FilterEventQuery() MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference
+	FilterEventQuery() MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference
 	FilterEventQueryInput() *MonitorVariablesAggregateFilteredQueryFilterEventQuery
 	FilterReferenceTable() MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference
 	FilterReferenceTableInput() *MonitorVariablesAggregateFilteredQueryFilterReferenceTable
@@ -45,7 +45,7 @@ type MonitorVariablesAggregateFilteredQueryOutputReference interface {
 	FiltersInput() interface{}
 	// Experimental.
 	Fqn() *string
-	GroupBy() MonitorVariablesAggregateFilteredQueryGroupByList
+	GroupBy() MonitorVariablesEventQueryGroupByList
 	GroupByInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
@@ -173,8 +173,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) Comple
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) Compute() MonitorVariablesAggregateFilteredQueryComputeList {
-	var returns MonitorVariablesAggregateFilteredQueryComputeList
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) Compute() MonitorVariablesEventQueryComputeList {
+	var returns MonitorVariablesEventQueryComputeList
 	_jsii_.Get(
 		j,
 		"compute",
@@ -223,8 +223,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) DataSo
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) FilterEventQuery() MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference {
-	var returns MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) FilterEventQuery() MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference {
+	var returns MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference
 	_jsii_.Get(
 		j,
 		"filterEventQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) Fqn() 
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) GroupBy() MonitorVariablesAggregateFilteredQueryGroupByList {
-	var returns MonitorVariablesAggregateFilteredQueryGroupByList
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryOutputReference) GroupBy() MonitorVariablesEventQueryGroupByList {
+	var returns MonitorVariablesEventQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",

@@ -7,6 +7,10 @@ package csmthreatsagentrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CsmThreatsAgentRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CsmThreatsAgentRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CsmThreatsAgentRule) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_CsmThreatsAgentRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CsmThreatsAgentRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

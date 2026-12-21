@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -55,7 +55,7 @@ type PowerpackV2WidgetEventTimelineDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetEventTimelineDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetEventTimelineDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -284,8 +284,8 @@ func (j *jsiiProxy_PowerpackV2WidgetEventTimelineDefinitionOutputReference) Terr
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetEventTimelineDefinitionOutputReference) Time() PowerpackV2WidgetEventTimelineDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetEventTimelineDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetEventTimelineDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

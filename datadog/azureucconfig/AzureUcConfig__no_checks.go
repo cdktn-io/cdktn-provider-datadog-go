@@ -7,6 +7,10 @@ package azureucconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AzureUcConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AzureUcConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AzureUcConfig) validateGetStringMapAttributeParameters(terraf
 }
 
 func (a *jsiiProxy_AzureUcConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AzureUcConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,12 +28,21 @@ type DashboardWidgetSloListDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetSloListDefinition
 	SetInternalValue(val *DashboardWidgetSloListDefinition)
-	Request() DashboardWidgetSloListDefinitionRequestOutputReference
-	RequestInput() *DashboardWidgetSloListDefinitionRequest
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
+	Request() DashboardWidgetSloListDefinitionRequestList
+	RequestInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -42,6 +51,8 @@ type DashboardWidgetSloListDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetSloListDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -75,7 +86,12 @@ type DashboardWidgetSloListDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	PutRequest(value *DashboardWidgetSloListDefinitionRequest)
+	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetSloListDefinitionTime)
+	ResetDescription()
+	ResetHideIncompleteCostData()
+	ResetLiveSpan()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -124,11 +140,51 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) CreationStac
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
 		&returns,
 	)
 	return returns
@@ -144,8 +200,28 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) InternalValu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Request() DashboardWidgetSloListDefinitionRequestOutputReference {
-	var returns DashboardWidgetSloListDefinitionRequestOutputReference
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Request() DashboardWidgetSloListDefinitionRequestList {
+	var returns DashboardWidgetSloListDefinitionRequestList
 	_jsii_.Get(
 		j,
 		"request",
@@ -154,8 +230,8 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Request() Da
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) RequestInput() *DashboardWidgetSloListDefinitionRequest {
-	var returns *DashboardWidgetSloListDefinitionRequest
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) RequestInput() interface{} {
+	var returns interface{}
 	_jsii_.Get(
 		j,
 		"requestInput",
@@ -179,6 +255,26 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) TerraformRes
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) TimeInput() *DashboardWidgetSloListDefinitionTime {
+	var returns *DashboardWidgetSloListDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -294,6 +390,28 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetComplexObj
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetInternalValue(val *DashboardWidgetSloListDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -301,6 +419,17 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetInternalVa
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -546,7 +675,7 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) Interpolatio
 	return returns
 }
 
-func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) PutRequest(value *DashboardWidgetSloListDefinitionRequest) {
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) PutRequest(value interface{}) {
 	if err := d.validatePutRequestParameters(value); err != nil {
 		panic(err)
 	}
@@ -554,6 +683,49 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) PutRequest(v
 		d,
 		"putRequest",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) PutTime(value *DashboardWidgetSloListDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
 	)
 }
 

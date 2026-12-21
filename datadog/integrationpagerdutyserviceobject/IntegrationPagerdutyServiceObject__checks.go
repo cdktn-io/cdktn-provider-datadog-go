@@ -14,6 +14,14 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	if dependency == nil {
+		return fmt.Errorf("parameter dependency is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateAddMoveTargetParameters(moveTarget *string) error {
 	if moveTarget == nil {
 		return fmt.Errorf("parameter moveTarget is required, but nil was provided")
@@ -109,6 +117,66 @@ func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateGetStringMapAttrib
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateImportFromParameters(id *string) error {
 	if id == nil {
 		return fmt.Errorf("parameter id is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateInstanceFqnParameters(key interface{}) error {
+	if key == nil {
+		return fmt.Errorf("parameter key is required, but nil was provided")
+	}
+	switch key.(type) {
+	case *string:
+		// ok
+	case string:
+		// ok
+	case *float64:
+		// ok
+	case float64:
+		// ok
+	case *int:
+		// ok
+	case int:
+		// ok
+	case *uint:
+		// ok
+	case uint:
+		// ok
+	case *int8:
+		// ok
+	case int8:
+		// ok
+	case *int16:
+		// ok
+	case int16:
+		// ok
+	case *int32:
+		// ok
+	case int32:
+		// ok
+	case *int64:
+		// ok
+	case int64:
+		// ok
+	case *uint8:
+		// ok
+	case uint8:
+		// ok
+	case *uint16:
+		// ok
+	case uint16:
+		// ok
+	case *uint32:
+		// ok
+	case uint32:
+		// ok
+	case *uint64:
+		// ok
+	case uint64:
+		// ok
+	default:
+		return fmt.Errorf("parameter key must be one of the allowed types: *string, *float64; received %#v (a %T)", key, key)
 	}
 
 	return nil
@@ -416,6 +484,22 @@ func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetProvisionersPar
 }
 
 func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyWoParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyWoVersionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

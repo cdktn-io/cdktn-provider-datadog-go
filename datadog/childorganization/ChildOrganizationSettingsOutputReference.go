@@ -5,9 +5,9 @@ package childorganization
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/childorganization/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/childorganization/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,10 +38,10 @@ type ChildOrganizationSettingsOutputReference interface {
 	SamlAutocreateUsersDomains() ChildOrganizationSettingsSamlAutocreateUsersDomainsList
 	SamlCanBeEnabled() cdktn.IResolvable
 	SamlIdpEndpoint() *string
-	SamlIdpInitiatedLogin() ChildOrganizationSettingsSamlIdpInitiatedLoginList
+	SamlIdpInitiatedLogin() ChildOrganizationSettingsSamlList
 	SamlIdpMetadataUploaded() cdktn.IResolvable
 	SamlLoginUrl() *string
-	SamlStrictMode() ChildOrganizationSettingsSamlStrictModeList
+	SamlStrictMode() ChildOrganizationSettingsSamlList
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -199,8 +199,8 @@ func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlIdpEndpoint() *
 	return returns
 }
 
-func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlIdpInitiatedLogin() ChildOrganizationSettingsSamlIdpInitiatedLoginList {
-	var returns ChildOrganizationSettingsSamlIdpInitiatedLoginList
+func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlIdpInitiatedLogin() ChildOrganizationSettingsSamlList {
+	var returns ChildOrganizationSettingsSamlList
 	_jsii_.Get(
 		j,
 		"samlIdpInitiatedLogin",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlLoginUrl() *str
 	return returns
 }
 
-func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlStrictMode() ChildOrganizationSettingsSamlStrictModeList {
-	var returns ChildOrganizationSettingsSamlStrictModeList
+func (j *jsiiProxy_ChildOrganizationSettingsOutputReference) SamlStrictMode() ChildOrganizationSettingsSamlList {
+	var returns ChildOrganizationSettingsSamlList
 	_jsii_.Get(
 		j,
 		"samlStrictMode",

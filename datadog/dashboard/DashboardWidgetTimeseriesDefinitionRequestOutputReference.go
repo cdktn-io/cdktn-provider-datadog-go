@@ -5,17 +5,17 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetTimeseriesDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardWidgetTimeseriesDefinitionRequestApmQueryOutputReference
+	ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardWidgetTimeseriesDefinitionRequestApmQuery
-	AuditQuery() DashboardWidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+	AuditQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *DashboardWidgetTimeseriesDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,31 +35,35 @@ type DashboardWidgetTimeseriesDefinitionRequestOutputReference interface {
 	DisplayType() *string
 	SetDisplayType(val *string)
 	DisplayTypeInput() *string
-	Formula() DashboardWidgetTimeseriesDefinitionRequestFormulaList
+	EventQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
+	EventQueryInput() *DashboardWidgetTimeseriesDefinitionRequestEventQuery
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetTimeseriesDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetTimeseriesDefinitionRequestLogQuery
 	Metadata() DashboardWidgetTimeseriesDefinitionRequestMetadataList
 	MetadataInput() interface{}
-	NetworkQuery() DashboardWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+	NetworkQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	NetworkQueryInput() *DashboardWidgetTimeseriesDefinitionRequestNetworkQuery
 	OnRightYaxis() interface{}
 	SetOnRightYaxis(val interface{})
 	OnRightYaxisInput() interface{}
-	ProcessQuery() DashboardWidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetTimeseriesDefinitionRequestProcessQuery
+	ProfileMetricsQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
+	ProfileMetricsQueryInput() *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardWidgetTimeseriesDefinitionRequestQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardWidgetTimeseriesDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetTimeseriesDefinitionRequestRumQuery
-	SecurityQuery() DashboardWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardWidgetTimeseriesDefinitionRequestSecurityQuery
 	Style() DashboardWidgetTimeseriesDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardWidgetTimeseriesDefinitionRequestStyle
@@ -97,11 +101,13 @@ type DashboardWidgetTimeseriesDefinitionRequestOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmQuery(value *DashboardWidgetTimeseriesDefinitionRequestApmQuery)
 	PutAuditQuery(value *DashboardWidgetTimeseriesDefinitionRequestAuditQuery)
+	PutEventQuery(value *DashboardWidgetTimeseriesDefinitionRequestEventQuery)
 	PutFormula(value interface{})
 	PutLogQuery(value *DashboardWidgetTimeseriesDefinitionRequestLogQuery)
 	PutMetadata(value interface{})
 	PutNetworkQuery(value *DashboardWidgetTimeseriesDefinitionRequestNetworkQuery)
 	PutProcessQuery(value *DashboardWidgetTimeseriesDefinitionRequestProcessQuery)
+	PutProfileMetricsQuery(value *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery)
 	PutQuery(value interface{})
 	PutRumQuery(value *DashboardWidgetTimeseriesDefinitionRequestRumQuery)
 	PutSecurityQuery(value *DashboardWidgetTimeseriesDefinitionRequestSecurityQuery)
@@ -109,12 +115,14 @@ type DashboardWidgetTimeseriesDefinitionRequestOutputReference interface {
 	ResetApmQuery()
 	ResetAuditQuery()
 	ResetDisplayType()
+	ResetEventQuery()
 	ResetFormula()
 	ResetLogQuery()
 	ResetMetadata()
 	ResetNetworkQuery()
 	ResetOnRightYaxis()
 	ResetProcessQuery()
+	ResetProfileMetricsQuery()
 	ResetQ()
 	ResetQuery()
 	ResetRumQuery()
@@ -135,8 +143,8 @@ type jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() DashboardWidgetTimeseriesDefinitionRequestApmQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -155,8 +163,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() DashboardWidgetTimeseriesDefinitionRequestAuditQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -225,8 +233,28 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Di
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Formula() DashboardWidgetTimeseriesDefinitionRequestFormulaList {
-	var returns DashboardWidgetTimeseriesDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) EventQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
+	_jsii_.Get(
+		j,
+		"eventQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) EventQueryInput() *DashboardWidgetTimeseriesDefinitionRequestEventQuery {
+	var returns *DashboardWidgetTimeseriesDefinitionRequestEventQuery
+	_jsii_.Get(
+		j,
+		"eventQueryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -265,8 +293,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) LogQuery() DashboardWidgetTimeseriesDefinitionRequestLogQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -305,8 +333,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Me
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() DashboardWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"networkQuery",
@@ -345,8 +373,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) On
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetTimeseriesDefinitionRequestProcessQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -360,6 +388,26 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Pr
 	_jsii_.Get(
 		j,
 		"processQueryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ProfileMetricsQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
+	_jsii_.Get(
+		j,
+		"profileMetricsQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ProfileMetricsQueryInput() *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery {
+	var returns *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery
+	_jsii_.Get(
+		j,
+		"profileMetricsQueryInput",
 		&returns,
 	)
 	return returns
@@ -385,8 +433,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Query() DashboardWidgetTimeseriesDefinitionRequestQueryList {
-	var returns DashboardWidgetTimeseriesDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -405,8 +453,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) RumQuery() DashboardWidgetTimeseriesDefinitionRequestRumQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -425,8 +473,8 @@ func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -809,6 +857,17 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Pu
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) PutEventQuery(value *DashboardWidgetTimeseriesDefinitionRequestEventQuery) {
+	if err := d.validatePutEventQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putEventQuery",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) PutFormula(value interface{}) {
 	if err := d.validatePutFormulaParameters(value); err != nil {
 		panic(err)
@@ -860,6 +919,17 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Pu
 	_jsii_.InvokeVoid(
 		d,
 		"putProcessQuery",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) PutProfileMetricsQuery(value *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery) {
+	if err := d.validatePutProfileMetricsQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putProfileMetricsQuery",
 		[]interface{}{value},
 	)
 }
@@ -932,6 +1002,14 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Re
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ResetEventQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetEventQuery",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ResetFormula() {
 	_jsii_.InvokeVoid(
 		d,
@@ -976,6 +1054,14 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) Re
 	_jsii_.InvokeVoid(
 		d,
 		"resetProcessQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) ResetProfileMetricsQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProfileMetricsQuery",
 		nil, // no parameters
 	)
 }

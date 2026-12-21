@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,6 +28,9 @@ type DashboardWidgetSplitGraphDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
 	HasUniformYAxes() interface{}
@@ -56,9 +59,17 @@ type DashboardWidgetSplitGraphDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetSplitGraphDefinitionTime
 	Title() *string
 	SetTitle(val *string)
+	TitleAlign() *string
+	SetTitleAlign(val *string)
+	TitleAlignInput() *string
 	TitleInput() *string
+	TitleSize() *string
+	SetTitleSize(val *string)
+	TitleSizeInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -85,10 +96,16 @@ type DashboardWidgetSplitGraphDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutSourceWidgetDefinition(value *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinition)
 	PutSplitConfig(value *DashboardWidgetSplitGraphDefinitionSplitConfig)
+	PutTime(value *DashboardWidgetSplitGraphDefinitionTime)
+	ResetDescription()
 	ResetHasUniformYAxes()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
+	ResetSourceWidgetDefinition()
+	ResetTime()
 	ResetTitle()
+	ResetTitleAlign()
+	ResetTitleSize()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -129,6 +146,26 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) CreationS
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
 		&returns,
 	)
 	return returns
@@ -294,6 +331,26 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) Terraform
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TimeInput() *DashboardWidgetSplitGraphDefinitionTime {
+	var returns *DashboardWidgetSplitGraphDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -304,11 +361,51 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) Title() *
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TitleAlign() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlign",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TitleAlignInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlignInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TitleInput() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"titleInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TitleSize() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSize",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) TitleSizeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSizeInput",
 		&returns,
 	)
 	return returns
@@ -360,6 +457,17 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference)SetComplex
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -448,6 +556,28 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference)SetTitle(v
 	_jsii_.Set(
 		j,
 		"title",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference)SetTitleAlign(val *string) {
+	if err := j.validateSetTitleAlignParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleAlign",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference)SetTitleSize(val *string) {
+	if err := j.validateSetTitleSizeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleSize",
 		val,
 	)
 }
@@ -660,6 +790,25 @@ func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) PutSplitC
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) PutTime(value *DashboardWidgetSplitGraphDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetHasUniformYAxes() {
 	_jsii_.InvokeVoid(
 		d,
@@ -684,10 +833,42 @@ func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetLive
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetSourceWidgetDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSourceWidgetDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetTitle() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetTitle",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetTitleAlign() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionOutputReference) ResetTitleSize() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleSize",
 		nil, // no parameters
 	)
 }

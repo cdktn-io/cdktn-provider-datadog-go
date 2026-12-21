@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type ActionConnectionGitlabApiKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiToken() *string
 	SetApiToken(val *string)
+	ApiTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ApiTokenAwsSecretsManagerInput() interface{}
 	ApiTokenInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -67,7 +69,9 @@ type ActionConnectionGitlabApiKeyOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutApiTokenAwsSecretsManager(value *ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager)
 	ResetApiToken()
+	ResetApiTokenAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -88,6 +92,26 @@ func (j *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) ApiToken() *stri
 	_jsii_.Get(
 		j,
 		"apiToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) ApiTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiTokenAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) ApiTokenAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"apiTokenAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -453,10 +477,29 @@ func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) InterpolationFor
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) PutApiTokenAwsSecretsManager(value *ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager) {
+	if err := a.validatePutApiTokenAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putApiTokenAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) ResetApiToken() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetApiToken",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) ResetApiTokenAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetApiTokenAwsSecretsManager",
 		nil, // no parameters
 	)
 }

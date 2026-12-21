@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validat
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetManageStatusDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -63,7 +67,15 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validat
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateSetDisplayFormatParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
 	return nil
 }
 
@@ -72,6 +84,10 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validat
 }
 
 func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetManageStatusDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 

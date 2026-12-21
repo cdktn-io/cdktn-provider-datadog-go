@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,6 +44,9 @@ type ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutpu
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
+	Sample() *string
+	SetSample(val *string)
+	SampleInput() *string
 	Source() *string
 	SetSource(val *string)
 	SourceInput() *string
@@ -79,6 +82,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutpu
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetSample()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -219,6 +223,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 	_jsii_.Get(
 		j,
 		"nameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) Sample() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sample",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) SampleInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"sampleInput",
 		&returns,
 	)
 	return returns
@@ -365,6 +389,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 	_jsii_.Set(
 		j,
 		"name",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference)SetSample(val *string) {
+	if err := j.validateSetSampleParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"sample",
 		val,
 	)
 }
@@ -586,6 +621,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 	)
 
 	return returns
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) ResetSample() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetSample",
+		nil, // no parameters
+	)
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,13 +28,13 @@ type DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Flat() DashboardV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference
+	Flat() DashboardV2WidgetToplistDefinitionStyleDisplayFlatOutputReference
 	FlatInput() *DashboardV2WidgetBarChartDefinitionStyleDisplayFlat
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetBarChartDefinitionStyleDisplay
 	SetInternalValue(val *DashboardV2WidgetBarChartDefinitionStyleDisplay)
-	Stacked() DashboardV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference
+	Stacked() DashboardV2WidgetToplistDefinitionStyleDisplayStackedOutputReference
 	StackedInput() *DashboardV2WidgetBarChartDefinitionStyleDisplayStacked
 	// Experimental.
 	TerraformAttribute() *string
@@ -117,8 +117,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReference) Flat() DashboardV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionStyleDisplayFlatOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReference) Flat() DashboardV2WidgetToplistDefinitionStyleDisplayFlatOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionStyleDisplayFlatOutputReference
 	_jsii_.Get(
 		j,
 		"flat",
@@ -157,8 +157,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReference) Stacked() DashboardV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionStyleDisplayStackedOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionStyleDisplayOutputReference) Stacked() DashboardV2WidgetToplistDefinitionStyleDisplayStackedOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionStyleDisplayStackedOutputReference
 	_jsii_.Get(
 		j,
 		"stacked",

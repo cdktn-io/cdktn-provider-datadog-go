@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type DashboardV2WidgetRetentionCurveDefinitionRequestOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() DashboardV2WidgetRetentionCurveDefinitionRequestQueryOutputReference
+	Query() DashboardV2WidgetCohortDefinitionRequestQueryOutputReference
 	QueryInput() *DashboardV2WidgetRetentionCurveDefinitionRequestQuery
 	RequestType() *string
 	SetRequestType(val *string)
@@ -139,8 +139,8 @@ func (j *jsiiProxy_DashboardV2WidgetRetentionCurveDefinitionRequestOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetRetentionCurveDefinitionRequestOutputReference) Query() DashboardV2WidgetRetentionCurveDefinitionRequestQueryOutputReference {
-	var returns DashboardV2WidgetRetentionCurveDefinitionRequestQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetRetentionCurveDefinitionRequestOutputReference) Query() DashboardV2WidgetCohortDefinitionRequestQueryOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

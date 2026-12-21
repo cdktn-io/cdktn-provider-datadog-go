@@ -75,6 +75,10 @@ func (d *jsiiProxy_DashboardV2WidgetGroupDefinitionWidgetOutputReference) valida
 	return nil
 }
 
+func (d *jsiiProxy_DashboardV2WidgetGroupDefinitionWidgetOutputReference) validatePutEmbeddedAppDefinitionParameters(value *DashboardV2WidgetGroupDefinitionWidgetEmbeddedAppDefinition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardV2WidgetGroupDefinitionWidgetOutputReference) validatePutEventStreamDefinitionParameters(value *DashboardV2WidgetGroupDefinitionWidgetEventStreamDefinition) error {
 	return nil
 }

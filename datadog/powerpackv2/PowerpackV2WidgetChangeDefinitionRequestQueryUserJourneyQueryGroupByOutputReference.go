@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,9 +41,9 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputR
 	ShouldExcludeMissing() interface{}
 	SetShouldExcludeMissing(val interface{})
 	ShouldExcludeMissingInput() interface{}
-	Sort() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference
+	Sort() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	SortInput() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySort
-	Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference
+	Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	TargetInput() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTarget
 	// Experimental.
 	TerraformAttribute() *string
@@ -208,8 +208,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Sort() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Sort() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -228,8 +228,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Target() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	_jsii_.Get(
 		j,
 		"target",

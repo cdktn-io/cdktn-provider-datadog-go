@@ -5,17 +5,17 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetTimeseriesDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestApmQuery
-	AuditQuery() PowerpackV2WidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+	AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,35 +35,35 @@ type PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference interface {
 	DisplayType() *string
 	SetDisplayType(val *string)
 	DisplayTypeInput() *string
-	EventQuery() PowerpackV2WidgetTimeseriesDefinitionRequestEventQueryOutputReference
+	EventQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	EventQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestEventQuery
-	Formula() PowerpackV2WidgetTimeseriesDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackV2WidgetTimeseriesDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestLogQuery
 	Metadata() PowerpackV2WidgetTimeseriesDefinitionRequestMetadataList
 	MetadataInput() interface{}
-	NetworkQuery() PowerpackV2WidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+	NetworkQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	NetworkQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestNetworkQuery
 	OnRightYaxis() interface{}
 	SetOnRightYaxis(val interface{})
 	OnRightYaxisInput() interface{}
-	ProcessQuery() PowerpackV2WidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestProcessQuery
-	ProfileMetricsQuery() PowerpackV2WidgetTimeseriesDefinitionRequestProfileMetricsQueryOutputReference
+	ProfileMetricsQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ProfileMetricsQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestProfileMetricsQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetTimeseriesDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetTimeseriesDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetTimeseriesDefinitionRequestSecurityQuery
 	Style() PowerpackV2WidgetTimeseriesDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetTimeseriesDefinitionRequestStyle
@@ -143,8 +143,8 @@ type jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference struc
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetTimeseriesDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -163,8 +163,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetTimeseriesDefinitionRequestAuditQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) EventQuery() PowerpackV2WidgetTimeseriesDefinitionRequestEventQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestEventQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) EventQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"eventQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) Formula() PowerpackV2WidgetTimeseriesDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetTimeseriesDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() PowerpackV2WidgetTimeseriesDefinitionRequestNetworkQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"networkQuery",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetTimeseriesDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -393,8 +393,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ProfileMetricsQuery() PowerpackV2WidgetTimeseriesDefinitionRequestProfileMetricsQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestProfileMetricsQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) ProfileMetricsQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"profileMetricsQuery",
@@ -433,8 +433,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) Query() PowerpackV2WidgetTimeseriesDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -453,8 +453,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetTimeseriesDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -473,8 +473,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetTimeseriesDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

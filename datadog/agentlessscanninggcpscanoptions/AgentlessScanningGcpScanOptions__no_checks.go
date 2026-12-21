@@ -7,6 +7,10 @@ package agentlessscanninggcpscanoptions
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AgentlessScanningGcpScanOptions) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentlessScanningGcpScanOptions) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AgentlessScanningGcpScanOptions) validateGetStringMapAttribut
 }
 
 func (a *jsiiProxy_AgentlessScanningGcpScanOptions) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentlessScanningGcpScanOptions) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

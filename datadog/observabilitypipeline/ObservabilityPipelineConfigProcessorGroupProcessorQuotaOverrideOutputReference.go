@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,13 +28,13 @@ type ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputRefere
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Field() ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideFieldList
+	Field() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	FieldInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Limit() ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideLimitList
+	Limit() ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList
 	LimitInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -117,8 +117,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverri
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference) Field() ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideFieldList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideFieldList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference) Field() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList {
+	var returns ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	_jsii_.Get(
 		j,
 		"field",
@@ -157,8 +157,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverri
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference) Limit() ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideLimitList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideLimitList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference) Limit() ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList
 	_jsii_.Get(
 		j,
 		"limit",

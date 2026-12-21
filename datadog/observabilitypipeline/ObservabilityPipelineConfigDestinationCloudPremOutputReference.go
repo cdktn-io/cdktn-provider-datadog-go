@@ -5,15 +5,15 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationCloudPremOutputReference interface {
 	cdktn.ComplexObject
-	Buffer() ObservabilityPipelineConfigDestinationCloudPremBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -45,7 +45,7 @@ type ObservabilityPipelineConfigDestinationCloudPremOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationCloudPremTlsList
+	Tls() ObservabilityPipelineConfigSourceHttpClientTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -91,8 +91,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReference st
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReference) Buffer() ObservabilityPipelineConfigDestinationCloudPremBufferList {
-	var returns ObservabilityPipelineConfigDestinationCloudPremBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -201,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReference) Tls() ObservabilityPipelineConfigDestinationCloudPremTlsList {
-	var returns ObservabilityPipelineConfigDestinationCloudPremTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationCloudPremOutputReference) Tls() ObservabilityPipelineConfigSourceHttpClientTlsList {
+	var returns ObservabilityPipelineConfigSourceHttpClientTlsList
 	_jsii_.Get(
 		j,
 		"tls",

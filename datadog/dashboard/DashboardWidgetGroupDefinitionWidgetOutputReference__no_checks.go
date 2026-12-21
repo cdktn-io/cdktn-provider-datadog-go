@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutBarChartDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetBarChartDefinition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutChangeDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetChangeDefinition) error {
 	return nil
 }
@@ -63,7 +67,15 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutCohortDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetCohortDefinition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutDistributionDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetDistributionDefinition) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutEmbeddedAppDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetEmbeddedAppDefinition) error {
 	return nil
 }
 
@@ -76,6 +88,10 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 }
 
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutFreeTextDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetFreeTextDefinition) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutFunnelDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetFunnelDefinition) error {
 	return nil
 }
 
@@ -115,7 +131,11 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutPowerpackDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetPowerpackDefinition) error {
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutPointPlotDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetPointPlotDefinition) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutProductAnalyticsFunnelDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetProductAnalyticsFunnelDefinition) error {
 	return nil
 }
 
@@ -127,7 +147,15 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutRetentionCurveDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetRetentionCurveDefinition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutRunWorkflowDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetRunWorkflowDefinition) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutSankeyDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetSankeyDefinition) error {
 	return nil
 }
 
@@ -144,10 +172,6 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 }
 
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutSloListDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetSloListDefinition) error {
-	return nil
-}
-
-func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutSplitGraphDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetSplitGraphDefinition) error {
 	return nil
 }
 
@@ -179,6 +203,10 @@ func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validatePutWildcardDefinitionParameters(value *DashboardWidgetGroupDefinitionWidgetWildcardDefinition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -188,6 +216,10 @@ func (j *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validate
 }
 
 func (j *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetGroupDefinitionWidgetOutputReference) validateSetIdParameters(val *float64) error {
 	return nil
 }
 

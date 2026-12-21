@@ -5,15 +5,16 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogActionConnectionGitlabApiKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiToken() *string
+	ApiTokenAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -85,6 +86,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionGitlabApiKeyOutputReference) ApiTo
 	_jsii_.Get(
 		j,
 		"apiToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionGitlabApiKeyOutputReference) ApiTokenAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiTokenAwsSecretsManager",
 		&returns,
 	)
 	return returns

@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type ActionConnectionSplitApiKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiKey() *string
 	SetApiKey(val *string)
+	ApiKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ApiKeyAwsSecretsManagerInput() interface{}
 	ApiKeyInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -67,7 +69,9 @@ type ActionConnectionSplitApiKeyOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutApiKeyAwsSecretsManager(value *ActionConnectionSplitApiKeyApiKeyAwsSecretsManager)
 	ResetApiKey()
+	ResetApiKeyAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -88,6 +92,26 @@ func (j *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) ApiKey() *string 
 	_jsii_.Get(
 		j,
 		"apiKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) ApiKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) ApiKeyAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"apiKeyAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -453,10 +477,29 @@ func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) InterpolationForA
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) PutApiKeyAwsSecretsManager(value *ActionConnectionSplitApiKeyApiKeyAwsSecretsManager) {
+	if err := a.validatePutApiKeyAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putApiKeyAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) ResetApiKey() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetApiKey",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) ResetApiKeyAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetApiKeyAwsSecretsManager",
 		nil, // no parameters
 	)
 }

@@ -7,6 +7,10 @@ package tagpipelineruleset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagPipelineRuleset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagPipelineRuleset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagPipelineRuleset) validateGetStringMapAttributeParameters(t
 }
 
 func (t *jsiiProxy_TagPipelineRuleset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagPipelineRuleset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

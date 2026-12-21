@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -21,6 +21,8 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	AmazonS3Input() interface{}
 	AmazonSecurityLake() ObservabilityPipelineConfigDestinationAmazonSecurityLakeList
 	AmazonSecurityLakeInput() interface{}
+	AzureDataExplorer() ObservabilityPipelineConfigDestinationAzureDataExplorerList
+	AzureDataExplorerInput() interface{}
 	AzureStorage() ObservabilityPipelineConfigDestinationAzureStorageList
 	AzureStorageInput() interface{}
 	Clickhouse() ObservabilityPipelineConfigDestinationClickhouseList
@@ -48,8 +50,10 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	DatabricksZerobusInput() interface{}
 	DatadogLogs() ObservabilityPipelineConfigDestinationDatadogLogsList
 	DatadogLogsInput() interface{}
-	DatadogMetrics() ObservabilityPipelineConfigDestinationDatadogMetricsList
+	DatadogMetrics() ObservabilityPipelineConfigDestinationDatadogTracesList
 	DatadogMetricsInput() interface{}
+	DatadogTraces() ObservabilityPipelineConfigDestinationDatadogTracesList
+	DatadogTracesInput() interface{}
 	Elasticsearch() ObservabilityPipelineConfigDestinationElasticsearchList
 	ElasticsearchInput() interface{}
 	// Experimental.
@@ -78,6 +82,10 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	NewRelicInput() interface{}
 	Opensearch() ObservabilityPipelineConfigDestinationOpensearchList
 	OpensearchInput() interface{}
+	Opentelemetry() ObservabilityPipelineConfigDestinationOpentelemetryList
+	OpentelemetryInput() interface{}
+	PrometheusRemoteWrite() ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList
+	PrometheusRemoteWriteInput() interface{}
 	Rsyslog() ObservabilityPipelineConfigDestinationRsyslogList
 	RsyslogInput() interface{}
 	SentinelOne() ObservabilityPipelineConfigDestinationSentinelOneList
@@ -128,6 +136,7 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	PutAmazonS3(value interface{})
 	PutAmazonS3Generic(value interface{})
 	PutAmazonSecurityLake(value interface{})
+	PutAzureDataExplorer(value interface{})
 	PutAzureStorage(value interface{})
 	PutClickhouse(value interface{})
 	PutCloudPrem(value interface{})
@@ -135,6 +144,7 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	PutDatabricksZerobus(value interface{})
 	PutDatadogLogs(value interface{})
 	PutDatadogMetrics(value interface{})
+	PutDatadogTraces(value interface{})
 	PutElasticsearch(value interface{})
 	PutGoogleCloudStorage(value interface{})
 	PutGooglePubsub(value interface{})
@@ -144,6 +154,8 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	PutMicrosoftSentinel(value interface{})
 	PutNewRelic(value interface{})
 	PutOpensearch(value interface{})
+	PutOpentelemetry(value interface{})
+	PutPrometheusRemoteWrite(value interface{})
 	PutRsyslog(value interface{})
 	PutSentinelOne(value interface{})
 	PutSocket(value interface{})
@@ -155,6 +167,7 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	ResetAmazonS3()
 	ResetAmazonS3Generic()
 	ResetAmazonSecurityLake()
+	ResetAzureDataExplorer()
 	ResetAzureStorage()
 	ResetClickhouse()
 	ResetCloudPrem()
@@ -162,6 +175,7 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	ResetDatabricksZerobus()
 	ResetDatadogLogs()
 	ResetDatadogMetrics()
+	ResetDatadogTraces()
 	ResetElasticsearch()
 	ResetGoogleCloudStorage()
 	ResetGooglePubsub()
@@ -171,6 +185,8 @@ type ObservabilityPipelineConfigDestinationOutputReference interface {
 	ResetMicrosoftSentinel()
 	ResetNewRelic()
 	ResetOpensearch()
+	ResetOpentelemetry()
+	ResetPrometheusRemoteWrite()
 	ResetRsyslog()
 	ResetSentinelOne()
 	ResetSocket()
@@ -268,6 +284,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) Amazon
 	_jsii_.Get(
 		j,
 		"amazonSecurityLakeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) AzureDataExplorer() ObservabilityPipelineConfigDestinationAzureDataExplorerList {
+	var returns ObservabilityPipelineConfigDestinationAzureDataExplorerList
+	_jsii_.Get(
+		j,
+		"azureDataExplorer",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) AzureDataExplorerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"azureDataExplorerInput",
 		&returns,
 	)
 	return returns
@@ -423,8 +459,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) Datado
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) DatadogMetrics() ObservabilityPipelineConfigDestinationDatadogMetricsList {
-	var returns ObservabilityPipelineConfigDestinationDatadogMetricsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) DatadogMetrics() ObservabilityPipelineConfigDestinationDatadogTracesList {
+	var returns ObservabilityPipelineConfigDestinationDatadogTracesList
 	_jsii_.Get(
 		j,
 		"datadogMetrics",
@@ -438,6 +474,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) Datado
 	_jsii_.Get(
 		j,
 		"datadogMetricsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) DatadogTraces() ObservabilityPipelineConfigDestinationDatadogTracesList {
+	var returns ObservabilityPipelineConfigDestinationDatadogTracesList
+	_jsii_.Get(
+		j,
+		"datadogTraces",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) DatadogTracesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"datadogTracesInput",
 		&returns,
 	)
 	return returns
@@ -678,6 +734,46 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) Opense
 	_jsii_.Get(
 		j,
 		"opensearchInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) Opentelemetry() ObservabilityPipelineConfigDestinationOpentelemetryList {
+	var returns ObservabilityPipelineConfigDestinationOpentelemetryList
+	_jsii_.Get(
+		j,
+		"opentelemetry",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) OpentelemetryInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"opentelemetryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PrometheusRemoteWrite() ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList {
+	var returns ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList
+	_jsii_.Get(
+		j,
+		"prometheusRemoteWrite",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PrometheusRemoteWriteInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"prometheusRemoteWriteInput",
 		&returns,
 	)
 	return returns
@@ -1178,6 +1274,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutAma
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutAzureDataExplorer(value interface{}) {
+	if err := o.validatePutAzureDataExplorerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putAzureDataExplorer",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutAzureStorage(value interface{}) {
 	if err := o.validatePutAzureStorageParameters(value); err != nil {
 		panic(err)
@@ -1251,6 +1358,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutDat
 	_jsii_.InvokeVoid(
 		o,
 		"putDatadogMetrics",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutDatadogTraces(value interface{}) {
+	if err := o.validatePutDatadogTracesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putDatadogTraces",
 		[]interface{}{value},
 	)
 }
@@ -1350,6 +1468,28 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutOpe
 	_jsii_.InvokeVoid(
 		o,
 		"putOpensearch",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutOpentelemetry(value interface{}) {
+	if err := o.validatePutOpentelemetryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putOpentelemetry",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) PutPrometheusRemoteWrite(value interface{}) {
+	if err := o.validatePutPrometheusRemoteWriteParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putPrometheusRemoteWrite",
 		[]interface{}{value},
 	)
 }
@@ -1463,6 +1603,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetA
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetAzureDataExplorer() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetAzureDataExplorer",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetAzureStorage() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1515,6 +1663,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetD
 	_jsii_.InvokeVoid(
 		o,
 		"resetDatadogMetrics",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetDatadogTraces() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDatadogTraces",
 		nil, // no parameters
 	)
 }
@@ -1587,6 +1743,22 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetO
 	_jsii_.InvokeVoid(
 		o,
 		"resetOpensearch",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetOpentelemetry() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetOpentelemetry",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) ResetPrometheusRemoteWrite() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetPrometheusRemoteWrite",
 		nil, // no parameters
 	)
 }

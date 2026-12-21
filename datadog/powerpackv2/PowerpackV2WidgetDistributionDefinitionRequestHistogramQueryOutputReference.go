@@ -5,17 +5,17 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference interface {
 	cdktn.ComplexObject
-	ApmMetricsQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference
+	ApmMetricsQuery() PowerpackV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
 	ApmMetricsQueryInput() *PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQuery
-	ApmResourceStatsQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference
+	ApmResourceStatsQuery() PowerpackV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference
 	ApmResourceStatsQueryInput() *PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,13 +32,13 @@ type PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	EventQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference
+	EventQuery() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference
 	EventQueryInput() *PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryEventQuery
 	// Experimental.
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetDistributionDefinitionRequestHistogramQuery
 	SetInternalValue(val *PowerpackV2WidgetDistributionDefinitionRequestHistogramQuery)
-	MetricQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference
+	MetricQuery() PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	MetricQueryInput() *PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryMetricQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -95,8 +95,8 @@ type jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutpu
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmMetricsQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmMetricsQuery() PowerpackV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmMetricsQuery",
@@ -115,8 +115,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmResourceStatsQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmResourceStatsQuery() PowerpackV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmResourceStatsQuery",
@@ -165,8 +165,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) EventQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) EventQuery() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference
 	_jsii_.Get(
 		j,
 		"eventQuery",
@@ -205,8 +205,8 @@ func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) MetricQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference {
-	var returns PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) MetricQuery() PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	_jsii_.Get(
 		j,
 		"metricQuery",

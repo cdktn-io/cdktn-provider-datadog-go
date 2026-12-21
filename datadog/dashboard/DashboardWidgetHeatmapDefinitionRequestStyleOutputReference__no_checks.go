@@ -63,6 +63,10 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestStyleOutputReference) 
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestStyleOutputReference) validateSetOrderByParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestStyleOutputReference) validateSetPaletteParameters(val *string) error {
 	return nil
 }

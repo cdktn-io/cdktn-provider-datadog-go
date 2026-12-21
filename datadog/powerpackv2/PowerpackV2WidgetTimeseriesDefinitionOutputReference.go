@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,12 +28,12 @@ type PowerpackV2WidgetTimeseriesDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetTimeseriesDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
-	Event() PowerpackV2WidgetTimeseriesDefinitionEventList
+	Event() PowerpackV2WidgetHeatmapDefinitionEventList
 	EventInput() interface{}
 	// Experimental.
 	Fqn() *string
@@ -54,11 +54,11 @@ type PowerpackV2WidgetTimeseriesDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
-	Marker() PowerpackV2WidgetTimeseriesDefinitionMarkerList
+	Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList
 	MarkerInput() interface{}
 	Request() PowerpackV2WidgetTimeseriesDefinitionRequestList
 	RequestInput() interface{}
-	RightYaxis() PowerpackV2WidgetTimeseriesDefinitionRightYaxisOutputReference
+	RightYaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	RightYaxisInput() *PowerpackV2WidgetTimeseriesDefinitionRightYaxis
 	ShowLegend() interface{}
 	SetShowLegend(val interface{})
@@ -71,7 +71,7 @@ type PowerpackV2WidgetTimeseriesDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetTimeseriesDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetTimeseriesDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -82,7 +82,7 @@ type PowerpackV2WidgetTimeseriesDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Yaxis() PowerpackV2WidgetTimeseriesDefinitionYaxisOutputReference
+	Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackV2WidgetTimeseriesDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -177,8 +177,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Creatio
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) CustomLink() PowerpackV2WidgetTimeseriesDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetTimeseriesDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -217,8 +217,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Descrip
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Event() PowerpackV2WidgetTimeseriesDefinitionEventList {
-	var returns PowerpackV2WidgetTimeseriesDefinitionEventList
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Event() PowerpackV2WidgetHeatmapDefinitionEventList {
+	var returns PowerpackV2WidgetHeatmapDefinitionEventList
 	_jsii_.Get(
 		j,
 		"event",
@@ -357,8 +357,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) LiveSpa
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Marker() PowerpackV2WidgetTimeseriesDefinitionMarkerList {
-	var returns PowerpackV2WidgetTimeseriesDefinitionMarkerList
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Marker() PowerpackV2WidgetHeatmapDefinitionMarkerList {
+	var returns PowerpackV2WidgetHeatmapDefinitionMarkerList
 	_jsii_.Get(
 		j,
 		"marker",
@@ -397,8 +397,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Request
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) RightYaxis() PowerpackV2WidgetTimeseriesDefinitionRightYaxisOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionRightYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) RightYaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"rightYaxis",
@@ -457,8 +457,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Terrafo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Time() PowerpackV2WidgetTimeseriesDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",
@@ -537,8 +537,8 @@ func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) TitleSi
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Yaxis() PowerpackV2WidgetTimeseriesDefinitionYaxisOutputReference {
-	var returns PowerpackV2WidgetTimeseriesDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetTimeseriesDefinitionOutputReference) Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

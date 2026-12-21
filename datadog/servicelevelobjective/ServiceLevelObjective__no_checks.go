@@ -7,6 +7,10 @@ package servicelevelobjective
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceLevelObjective) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceLevelObjective) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceLevelObjective) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_ServiceLevelObjective) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceLevelObjective) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

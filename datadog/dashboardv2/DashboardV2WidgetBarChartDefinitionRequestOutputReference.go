@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetBarChartDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardV2WidgetBarChartDefinitionRequestApmQueryOutputReference
+	ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardV2WidgetBarChartDefinitionRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -25,35 +25,35 @@ type DashboardV2WidgetBarChartDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() DashboardV2WidgetBarChartDefinitionRequestConditionalFormatsList
+	ConditionalFormats() DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardV2WidgetBarChartDefinitionRequestFormulaList
+	Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetBarChartDefinitionRequest
 	SetInternalValue(val *DashboardV2WidgetBarChartDefinitionRequest)
-	LogQuery() DashboardV2WidgetBarChartDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardV2WidgetBarChartDefinitionRequestLogQuery
-	ProcessQuery() DashboardV2WidgetBarChartDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardV2WidgetBarChartDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardV2WidgetBarChartDefinitionRequestQueryList
+	Query() DashboardV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardV2WidgetBarChartDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardV2WidgetBarChartDefinitionRequestRumQuery
-	SecurityQuery() DashboardV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardV2WidgetBarChartDefinitionRequestSecurityQuery
-	Sort() DashboardV2WidgetBarChartDefinitionRequestSortOutputReference
+	Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *DashboardV2WidgetBarChartDefinitionRequestSort
-	Style() DashboardV2WidgetBarChartDefinitionRequestStyleOutputReference
+	Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardV2WidgetBarChartDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -123,8 +123,8 @@ type jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ApmQuery() DashboardV2WidgetBarChartDefinitionRequestApmQueryOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -163,8 +163,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Co
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ConditionalFormats() DashboardV2WidgetBarChartDefinitionRequestConditionalFormatsList {
-	var returns DashboardV2WidgetBarChartDefinitionRequestConditionalFormatsList
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ConditionalFormats() DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Formula() DashboardV2WidgetBarChartDefinitionRequestFormulaList {
-	var returns DashboardV2WidgetBarChartDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetBarChartDefinitionRequestLogQueryOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ProcessQuery() DashboardV2WidgetBarChartDefinitionRequestProcessQueryOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Query() DashboardV2WidgetBarChartDefinitionRequestQueryList {
-	var returns DashboardV2WidgetBarChartDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Query() DashboardV2WidgetChangeDefinitionRequestQueryList {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -313,8 +313,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetBarChartDefinitionRequestRumQueryOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -353,8 +353,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Se
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Sort() DashboardV2WidgetBarChartDefinitionRequestSortOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestSortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) So
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Style() DashboardV2WidgetBarChartDefinitionRequestStyleOutputReference {
-	var returns DashboardV2WidgetBarChartDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_DashboardV2WidgetBarChartDefinitionRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

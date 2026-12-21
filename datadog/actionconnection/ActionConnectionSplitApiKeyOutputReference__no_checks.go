@@ -47,6 +47,10 @@ func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) validateInterpola
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) validatePutApiKeyAwsSecretsManagerParameters(value *ActionConnectionSplitApiKeyApiKeyAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionSplitApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

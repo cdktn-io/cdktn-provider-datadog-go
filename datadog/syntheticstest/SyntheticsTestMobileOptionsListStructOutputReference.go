@@ -5,9 +5,9 @@ package syntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/syntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/syntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -56,7 +56,7 @@ type SyntheticsTestMobileOptionsListStructOutputReference interface {
 	MonitorName() *string
 	SetMonitorName(val *string)
 	MonitorNameInput() *string
-	MonitorOptions() SyntheticsTestMobileOptionsListMonitorOptionsOutputReference
+	MonitorOptions() SyntheticsTestOptionsListMonitorOptionsOutputReference
 	MonitorOptionsInput() *SyntheticsTestMobileOptionsListMonitorOptions
 	MonitorPriority() *float64
 	SetMonitorPriority(val *float64)
@@ -67,9 +67,9 @@ type SyntheticsTestMobileOptionsListStructOutputReference interface {
 	RestrictedRoles() *[]*string
 	SetRestrictedRoles(val *[]*string)
 	RestrictedRolesInput() *[]*string
-	Retry() SyntheticsTestMobileOptionsListRetryOutputReference
+	Retry() SyntheticsTestApiStepRetryOutputReference
 	RetryInput() *SyntheticsTestMobileOptionsListRetry
-	Scheduling() SyntheticsTestMobileOptionsListSchedulingOutputReference
+	Scheduling() SyntheticsTestOptionsListSchedulingOutputReference
 	SchedulingInput() *SyntheticsTestMobileOptionsListScheduling
 	// Experimental.
 	TerraformAttribute() *string
@@ -374,8 +374,8 @@ func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Monitor
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) MonitorOptions() SyntheticsTestMobileOptionsListMonitorOptionsOutputReference {
-	var returns SyntheticsTestMobileOptionsListMonitorOptionsOutputReference
+func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) MonitorOptions() SyntheticsTestOptionsListMonitorOptionsOutputReference {
+	var returns SyntheticsTestOptionsListMonitorOptionsOutputReference
 	_jsii_.Get(
 		j,
 		"monitorOptions",
@@ -454,8 +454,8 @@ func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Restric
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Retry() SyntheticsTestMobileOptionsListRetryOutputReference {
-	var returns SyntheticsTestMobileOptionsListRetryOutputReference
+func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Retry() SyntheticsTestApiStepRetryOutputReference {
+	var returns SyntheticsTestApiStepRetryOutputReference
 	_jsii_.Get(
 		j,
 		"retry",
@@ -474,8 +474,8 @@ func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) RetryIn
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Scheduling() SyntheticsTestMobileOptionsListSchedulingOutputReference {
-	var returns SyntheticsTestMobileOptionsListSchedulingOutputReference
+func (j *jsiiProxy_SyntheticsTestMobileOptionsListStructOutputReference) Scheduling() SyntheticsTestOptionsListSchedulingOutputReference {
+	var returns SyntheticsTestOptionsListSchedulingOutputReference
 	_jsii_.Get(
 		j,
 		"scheduling",

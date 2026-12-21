@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type DashboardV2WidgetScatterplotDefinitionRequestOutputReference interface {
 	SetTerraformResource(val cdktn.IInterpolatingParent)
 	X() DashboardV2WidgetScatterplotDefinitionRequestXOutputReference
 	XInput() *DashboardV2WidgetScatterplotDefinitionRequestX
-	Y() DashboardV2WidgetScatterplotDefinitionRequestYOutputReference
+	Y() DashboardV2WidgetScatterplotDefinitionRequestXOutputReference
 	YInput() *DashboardV2WidgetScatterplotDefinitionRequestY
 	// Experimental.
 	ComputeFqn() *string
@@ -201,8 +201,8 @@ func (j *jsiiProxy_DashboardV2WidgetScatterplotDefinitionRequestOutputReference)
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetScatterplotDefinitionRequestOutputReference) Y() DashboardV2WidgetScatterplotDefinitionRequestYOutputReference {
-	var returns DashboardV2WidgetScatterplotDefinitionRequestYOutputReference
+func (j *jsiiProxy_DashboardV2WidgetScatterplotDefinitionRequestOutputReference) Y() DashboardV2WidgetScatterplotDefinitionRequestXOutputReference {
+	var returns DashboardV2WidgetScatterplotDefinitionRequestXOutputReference
 	_jsii_.Get(
 		j,
 		"y",

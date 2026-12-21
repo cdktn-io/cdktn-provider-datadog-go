@@ -47,6 +47,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOu
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) validatePutAggregationTimingParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

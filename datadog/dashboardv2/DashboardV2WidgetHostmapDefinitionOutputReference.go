@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetHostmapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetHostmapDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -73,7 +73,7 @@ type DashboardV2WidgetHostmapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetHostmapDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetHostmapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -173,8 +173,8 @@ func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) CreationSt
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) CustomLink() DashboardV2WidgetHostmapDefinitionCustomLinkList {
-	var returns DashboardV2WidgetHostmapDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -453,8 +453,8 @@ func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) TerraformR
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) Time() DashboardV2WidgetHostmapDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetHostmapDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetHostmapDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

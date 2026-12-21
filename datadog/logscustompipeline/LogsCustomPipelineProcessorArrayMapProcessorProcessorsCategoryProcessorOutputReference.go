@@ -5,15 +5,15 @@ package logscustompipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustompipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustompipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference interface {
 	cdktn.ComplexObject
-	Category() LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList
+	Category() LogsCustomPipelineProcessorCategoryProcessorCategoryList
 	CategoryInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -89,8 +89,8 @@ type jsiiProxy_LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryPro
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference) Category() LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList {
-	var returns LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList
+func (j *jsiiProxy_LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference) Category() LogsCustomPipelineProcessorCategoryProcessorCategoryList {
+	var returns LogsCustomPipelineProcessorCategoryProcessorCategoryList
 	_jsii_.Get(
 		j,
 		"category",

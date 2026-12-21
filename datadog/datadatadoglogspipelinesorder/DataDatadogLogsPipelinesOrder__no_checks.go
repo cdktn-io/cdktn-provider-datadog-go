@@ -7,6 +7,10 @@ package datadatadoglogspipelinesorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogLogsPipelinesOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogLogsPipelinesOrder) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogLogsPipelinesOrder) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataDatadogLogsPipelinesOrder) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogLogsPipelinesOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

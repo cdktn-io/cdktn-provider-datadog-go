@@ -5,9 +5,9 @@ package datadatadogmonitorconfigpolicies
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogmonitorconfigpolicies/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogmonitorconfigpolicies/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,6 +28,7 @@ type DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesOutputReference interf
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DowntimePolicy() DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesDowntimePolicyList
 	// Experimental.
 	Fqn() *string
 	Id() *string
@@ -107,6 +108,16 @@ func (j *jsiiProxy_DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesOutputRe
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesOutputReference) DowntimePolicy() DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesDowntimePolicyList {
+	var returns DataDatadogMonitorConfigPoliciesMonitorConfigPoliciesDowntimePolicyList
+	_jsii_.Get(
+		j,
+		"downtimePolicy",
 		&returns,
 	)
 	return returns

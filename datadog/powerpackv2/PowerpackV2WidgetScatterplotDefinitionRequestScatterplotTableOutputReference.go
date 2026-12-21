@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableOutputReferenc
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -157,8 +157,8 @@ func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTable
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableOutputReference) Query() PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableQueryList {
-	var returns PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableQueryList
+func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionRequestScatterplotTableOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",

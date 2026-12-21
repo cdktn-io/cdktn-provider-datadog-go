@@ -7,6 +7,10 @@ package securitymonitoringcriticalasset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityMonitoringCriticalAsset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityMonitoringCriticalAsset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityMonitoringCriticalAsset) validateGetStringMapAttribut
 }
 
 func (s *jsiiProxy_SecurityMonitoringCriticalAsset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityMonitoringCriticalAsset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -51,6 +51,10 @@ func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetListStreamDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -63,7 +67,27 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateS
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetListStreamDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetLegendSizeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) validateSetShowLegendParameters(val interface{}) error {
 	return nil
 }
 

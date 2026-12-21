@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference interface {
 	cdktn.ComplexObject
-	Columns() DashboardV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList
+	Columns() DashboardV2WidgetListStreamDefinitionRequestColumnsList
 	ColumnsInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -34,7 +34,7 @@ type DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference 
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetWildcardDefinitionRequestListstreamRequest
 	SetInternalValue(val *DashboardV2WidgetWildcardDefinitionRequestListstreamRequest)
-	Query() DashboardV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference
+	Query() DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference
 	QueryInput() *DashboardV2WidgetWildcardDefinitionRequestListstreamRequestQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -85,8 +85,8 @@ type jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutput
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Columns() DashboardV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList {
-	var returns DashboardV2WidgetWildcardDefinitionRequestListstreamRequestColumnsList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Columns() DashboardV2WidgetListStreamDefinitionRequestColumnsList {
+	var returns DashboardV2WidgetListStreamDefinitionRequestColumnsList
 	_jsii_.Get(
 		j,
 		"columns",
@@ -155,8 +155,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Query() DashboardV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestListstreamRequestQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestListstreamRequestOutputReference) Query() DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference {
+	var returns DashboardV2WidgetListStreamDefinitionRequestQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

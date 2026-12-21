@@ -210,6 +210,14 @@ func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetInternal
 	return nil
 }
 
+func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetRecipientEmailParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

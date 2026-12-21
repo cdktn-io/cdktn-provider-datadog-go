@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference 
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference
+	Compute() DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	ComputeInput() *DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryCompute
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -35,14 +35,14 @@ type DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference 
 	DataSourceInput() *string
 	// Experimental.
 	Fqn() *string
-	GroupBy() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList
+	GroupBy() DashboardV2WidgetCohortDefinitionRequestQueryGroupByList
 	GroupByInput() interface{}
 	InternalValue() *DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuery
 	SetInternalValue(val *DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuery)
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Search() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference
+	Search() DashboardV2WidgetCohortDefinitionRequestQuerySearchOutputReference
 	SearchInput() *DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuerySearch
 	// Experimental.
 	TerraformAttribute() *string
@@ -115,8 +115,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Compute() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Compute() DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	_jsii_.Get(
 		j,
 		"compute",
@@ -175,8 +175,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) GroupBy() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) GroupBy() DashboardV2WidgetCohortDefinitionRequestQueryGroupByList {
+	var returns DashboardV2WidgetCohortDefinitionRequestQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",
@@ -225,8 +225,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Search() DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Search() DashboardV2WidgetCohortDefinitionRequestQuerySearchOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

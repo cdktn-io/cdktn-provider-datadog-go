@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetRunWorkflowDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetRunWorkflowDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -38,7 +38,7 @@ type DashboardWidgetRunWorkflowDefinitionOutputReference interface {
 	HideIncompleteCostData() interface{}
 	SetHideIncompleteCostData(val interface{})
 	HideIncompleteCostDataInput() interface{}
-	Input() DashboardWidgetRunWorkflowDefinitionInputList
+	Input() DashboardWidgetEmbeddedAppDefinitionInputList
 	InputInput() interface{}
 	InternalValue() *DashboardWidgetRunWorkflowDefinition
 	SetInternalValue(val *DashboardWidgetRunWorkflowDefinition)
@@ -53,6 +53,8 @@ type DashboardWidgetRunWorkflowDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetRunWorkflowDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -91,11 +93,13 @@ type DashboardWidgetRunWorkflowDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutInput(value interface{})
+	PutTime(value *DashboardWidgetRunWorkflowDefinitionTime)
 	ResetCustomLink()
 	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetInput()
 	ResetLiveSpan()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -144,8 +148,8 @@ func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) CustomLink() DashboardWidgetRunWorkflowDefinitionCustomLinkList {
-	var returns DashboardWidgetRunWorkflowDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -214,8 +218,8 @@ func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) HideInco
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) Input() DashboardWidgetRunWorkflowDefinitionInputList {
-	var returns DashboardWidgetRunWorkflowDefinitionInputList
+func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) Input() DashboardWidgetEmbeddedAppDefinitionInputList {
+	var returns DashboardWidgetEmbeddedAppDefinitionInputList
 	_jsii_.Get(
 		j,
 		"input",
@@ -279,6 +283,26 @@ func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) Terrafor
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) TimeInput() *DashboardWidgetRunWorkflowDefinitionTime {
+	var returns *DashboardWidgetRunWorkflowDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -732,6 +756,17 @@ func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) PutInput
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) PutTime(value *DashboardWidgetRunWorkflowDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) ResetCustomLink() {
 	_jsii_.InvokeVoid(
 		d,
@@ -768,6 +803,14 @@ func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) ResetLiv
 	_jsii_.InvokeVoid(
 		d,
 		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

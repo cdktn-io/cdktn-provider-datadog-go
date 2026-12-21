@@ -5,14 +5,14 @@ package userrole
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/userrole/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/userrole/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/user_role datadog_user_role}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/user_role datadog_user_role}.
 type UserRole interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -68,6 +68,9 @@ type UserRole interface {
 	UserId() *string
 	SetUserId(val *string)
 	UserIdInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -95,6 +98,9 @@ type UserRole interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -401,7 +407,7 @@ func (j *jsiiProxy_UserRole) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/user_role datadog_user_role} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/user_role datadog_user_role} Resource.
 func NewUserRole(scope constructs.Construct, id *string, config *UserRoleConfig) UserRole {
 	_init_.Initialize()
 
@@ -419,7 +425,7 @@ func NewUserRole(scope constructs.Construct, id *string, config *UserRoleConfig)
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/user_role datadog_user_role} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/user_role datadog_user_role} Resource.
 func NewUserRole_Override(u UserRole, scope constructs.Construct, id *string, config *UserRoleConfig) {
 	_init_.Initialize()
 
@@ -623,6 +629,17 @@ func UserRole_TfResourceType() *string {
 	return returns
 }
 
+func (u *jsiiProxy_UserRole) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := u.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		u,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (u *jsiiProxy_UserRole) AddMoveTarget(moveTarget *string) {
 	if err := u.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -811,6 +828,22 @@ func (u *jsiiProxy_UserRole) ImportFrom(id *string, provider cdktn.TerraformProv
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (u *jsiiProxy_UserRole) InstanceFqn(key interface{}) *string {
+	if err := u.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		u,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (u *jsiiProxy_UserRole) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

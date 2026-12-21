@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -42,6 +42,8 @@ type DashboardV2WidgetOutputReference interface {
 	CreationStack() *[]*string
 	DistributionDefinition() DashboardV2WidgetDistributionDefinitionOutputReference
 	DistributionDefinitionInput() *DashboardV2WidgetDistributionDefinition
+	EmbeddedAppDefinition() DashboardV2WidgetEmbeddedAppDefinitionOutputReference
+	EmbeddedAppDefinitionInput() *DashboardV2WidgetEmbeddedAppDefinition
 	EventStreamDefinition() DashboardV2WidgetEventStreamDefinitionOutputReference
 	EventStreamDefinitionInput() *DashboardV2WidgetEventStreamDefinition
 	EventTimelineDefinition() DashboardV2WidgetEventTimelineDefinitionOutputReference
@@ -158,6 +160,7 @@ type DashboardV2WidgetOutputReference interface {
 	PutCheckStatusDefinition(value *DashboardV2WidgetCheckStatusDefinition)
 	PutCohortDefinition(value *DashboardV2WidgetCohortDefinition)
 	PutDistributionDefinition(value *DashboardV2WidgetDistributionDefinition)
+	PutEmbeddedAppDefinition(value *DashboardV2WidgetEmbeddedAppDefinition)
 	PutEventStreamDefinition(value *DashboardV2WidgetEventStreamDefinition)
 	PutEventTimelineDefinition(value *DashboardV2WidgetEventTimelineDefinition)
 	PutFreeTextDefinition(value *DashboardV2WidgetFreeTextDefinition)
@@ -200,6 +203,7 @@ type DashboardV2WidgetOutputReference interface {
 	ResetCheckStatusDefinition()
 	ResetCohortDefinition()
 	ResetDistributionDefinition()
+	ResetEmbeddedAppDefinition()
 	ResetEventStreamDefinition()
 	ResetEventTimelineDefinition()
 	ResetFreeTextDefinition()
@@ -416,6 +420,26 @@ func (j *jsiiProxy_DashboardV2WidgetOutputReference) DistributionDefinitionInput
 	_jsii_.Get(
 		j,
 		"distributionDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardV2WidgetOutputReference) EmbeddedAppDefinition() DashboardV2WidgetEmbeddedAppDefinitionOutputReference {
+	var returns DashboardV2WidgetEmbeddedAppDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardV2WidgetOutputReference) EmbeddedAppDefinitionInput() *DashboardV2WidgetEmbeddedAppDefinition {
+	var returns *DashboardV2WidgetEmbeddedAppDefinition
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -1538,6 +1562,17 @@ func (d *jsiiProxy_DashboardV2WidgetOutputReference) PutDistributionDefinition(v
 	)
 }
 
+func (d *jsiiProxy_DashboardV2WidgetOutputReference) PutEmbeddedAppDefinition(value *DashboardV2WidgetEmbeddedAppDefinition) {
+	if err := d.validatePutEmbeddedAppDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putEmbeddedAppDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardV2WidgetOutputReference) PutEventStreamDefinition(value *DashboardV2WidgetEventStreamDefinition) {
 	if err := d.validatePutEventStreamDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1975,6 +2010,14 @@ func (d *jsiiProxy_DashboardV2WidgetOutputReference) ResetDistributionDefinition
 	_jsii_.InvokeVoid(
 		d,
 		"resetDistributionDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardV2WidgetOutputReference) ResetEmbeddedAppDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetEmbeddedAppDefinition",
 		nil, // no parameters
 	)
 }

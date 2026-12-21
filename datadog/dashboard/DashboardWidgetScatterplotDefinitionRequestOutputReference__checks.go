@@ -124,63 +124,23 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) v
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutXParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutXParameters(value *DashboardWidgetScatterplotDefinitionRequestX) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
-	switch value.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *[]*DashboardWidgetScatterplotDefinitionRequestX:
-		value := value.(*[]*DashboardWidgetScatterplotDefinitionRequestX)
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	case []*DashboardWidgetScatterplotDefinitionRequestX:
-		value_ := value.([]*DashboardWidgetScatterplotDefinitionRequestX)
-		value := &value_
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(value) {
-			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetScatterplotDefinitionRequestX; received %#v (a %T)", value, value)
-		}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
 	}
 
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutYParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutYParameters(value *DashboardWidgetScatterplotDefinitionRequestY) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
-	switch value.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *[]*DashboardWidgetScatterplotDefinitionRequestY:
-		value := value.(*[]*DashboardWidgetScatterplotDefinitionRequestY)
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	case []*DashboardWidgetScatterplotDefinitionRequestY:
-		value_ := value.([]*DashboardWidgetScatterplotDefinitionRequestY)
-		value := &value_
-		for idx_cd4240, v := range *value {
-			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
-				return err
-			}
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(value) {
-			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetScatterplotDefinitionRequestY; received %#v (a %T)", value, value)
-		}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
 	}
 
 	return nil

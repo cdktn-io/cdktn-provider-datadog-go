@@ -7,6 +7,10 @@ package incidentpostmortemtemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentPostmortemTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentPostmortemTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentPostmortemTemplate) validateGetStringMapAttributePara
 }
 
 func (i *jsiiProxy_IncidentPostmortemTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentPostmortemTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

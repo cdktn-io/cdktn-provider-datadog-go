@@ -5,14 +5,14 @@ package orggroupmembership
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/orggroupmembership/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggroupmembership/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_membership datadog_org_group_membership}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_membership datadog_org_group_membership}.
 type OrgGroupMembership interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -70,6 +70,9 @@ type OrgGroupMembership interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -97,6 +100,9 @@ type OrgGroupMembership interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -423,7 +429,7 @@ func (j *jsiiProxy_OrgGroupMembership) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_membership datadog_org_group_membership} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_membership datadog_org_group_membership} Resource.
 func NewOrgGroupMembership(scope constructs.Construct, id *string, config *OrgGroupMembershipConfig) OrgGroupMembership {
 	_init_.Initialize()
 
@@ -441,7 +447,7 @@ func NewOrgGroupMembership(scope constructs.Construct, id *string, config *OrgGr
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_membership datadog_org_group_membership} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_membership datadog_org_group_membership} Resource.
 func NewOrgGroupMembership_Override(o OrgGroupMembership, scope constructs.Construct, id *string, config *OrgGroupMembershipConfig) {
 	_init_.Initialize()
 
@@ -645,6 +651,17 @@ func OrgGroupMembership_TfResourceType() *string {
 	return returns
 }
 
+func (o *jsiiProxy_OrgGroupMembership) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := o.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (o *jsiiProxy_OrgGroupMembership) AddMoveTarget(moveTarget *string) {
 	if err := o.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -833,6 +850,22 @@ func (o *jsiiProxy_OrgGroupMembership) ImportFrom(id *string, provider cdktn.Ter
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (o *jsiiProxy_OrgGroupMembership) InstanceFqn(key interface{}) *string {
+	if err := o.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		o,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (o *jsiiProxy_OrgGroupMembership) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

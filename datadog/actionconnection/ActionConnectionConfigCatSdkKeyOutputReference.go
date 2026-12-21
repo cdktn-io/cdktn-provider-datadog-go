@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,9 +15,13 @@ type ActionConnectionConfigCatSdkKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiPassword() *string
 	SetApiPassword(val *string)
+	ApiPasswordAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ApiPasswordAwsSecretsManagerInput() interface{}
 	ApiPasswordInput() *string
 	ApiUsername() *string
 	SetApiUsername(val *string)
+	ApiUsernameAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ApiUsernameAwsSecretsManagerInput() interface{}
 	ApiUsernameInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -40,6 +44,8 @@ type ActionConnectionConfigCatSdkKeyOutputReference interface {
 	SetInternalValue(val interface{})
 	SdkKey() *string
 	SetSdkKey(val *string)
+	SdkKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	SdkKeyAwsSecretsManagerInput() interface{}
 	SdkKeyInput() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -73,9 +79,15 @@ type ActionConnectionConfigCatSdkKeyOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutApiPasswordAwsSecretsManager(value *ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager)
+	PutApiUsernameAwsSecretsManager(value *ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager)
+	PutSdkKeyAwsSecretsManager(value *ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager)
 	ResetApiPassword()
+	ResetApiPasswordAwsSecretsManager()
 	ResetApiUsername()
+	ResetApiUsernameAwsSecretsManager()
 	ResetSdkKey()
+	ResetSdkKeyAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -101,6 +113,26 @@ func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiPassword()
 	return returns
 }
 
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiPasswordAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiPasswordAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiPasswordAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"apiPasswordAwsSecretsManagerInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiPasswordInput() *string {
 	var returns *string
 	_jsii_.Get(
@@ -116,6 +148,26 @@ func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiUsername()
 	_jsii_.Get(
 		j,
 		"apiUsername",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiUsernameAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiUsernameAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ApiUsernameAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"apiUsernameAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -186,6 +238,26 @@ func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) SdkKey() *str
 	_jsii_.Get(
 		j,
 		"sdkKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) SdkKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"sdkKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) SdkKeyAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"sdkKeyAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -523,10 +595,51 @@ func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) Interpolation
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) PutApiPasswordAwsSecretsManager(value *ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager) {
+	if err := a.validatePutApiPasswordAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putApiPasswordAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) PutApiUsernameAwsSecretsManager(value *ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager) {
+	if err := a.validatePutApiUsernameAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putApiUsernameAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) PutSdkKeyAwsSecretsManager(value *ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager) {
+	if err := a.validatePutSdkKeyAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putSdkKeyAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetApiPassword() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetApiPassword",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetApiPasswordAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetApiPasswordAwsSecretsManager",
 		nil, // no parameters
 	)
 }
@@ -539,10 +652,26 @@ func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetApiUsern
 	)
 }
 
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetApiUsernameAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetApiUsernameAwsSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetSdkKey() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetSdkKey",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) ResetSdkKeyAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetSdkKeyAwsSecretsManager",
 		nil, // no parameters
 	)
 }

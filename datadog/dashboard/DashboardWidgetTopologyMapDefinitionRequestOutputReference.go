@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,8 +32,8 @@ type DashboardWidgetTopologyMapDefinitionRequestOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() DashboardWidgetTopologyMapDefinitionRequestQueryList
-	QueryInput() interface{}
+	Query() DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference
+	QueryInput() *DashboardWidgetTopologyMapDefinitionRequestQuery
 	RequestType() *string
 	SetRequestType(val *string)
 	RequestTypeInput() *string
@@ -69,7 +69,8 @@ type DashboardWidgetTopologyMapDefinitionRequestOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	PutQuery(value interface{})
+	PutQuery(value *DashboardWidgetTopologyMapDefinitionRequestQuery)
+	ResetQuery()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -135,8 +136,8 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) I
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) Query() DashboardWidgetTopologyMapDefinitionRequestQueryList {
-	var returns DashboardWidgetTopologyMapDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) Query() DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference {
+	var returns DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",
@@ -145,8 +146,8 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) Q
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) QueryInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) QueryInput() *DashboardWidgetTopologyMapDefinitionRequestQuery {
+	var returns *DashboardWidgetTopologyMapDefinitionRequestQuery
 	_jsii_.Get(
 		j,
 		"queryInput",
@@ -475,7 +476,7 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) I
 	return returns
 }
 
-func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) PutQuery(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) PutQuery(value *DashboardWidgetTopologyMapDefinitionRequestQuery) {
 	if err := d.validatePutQueryParameters(value); err != nil {
 		panic(err)
 	}
@@ -483,6 +484,14 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) P
 		d,
 		"putQuery",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestOutputReference) ResetQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetQuery",
+		nil, // no parameters
 	)
 }
 

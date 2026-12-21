@@ -7,6 +7,10 @@ package integrationawsaccountccmconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) validateGetStringMapAttribute
 }
 
 func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -116,6 +124,10 @@ func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) validateSetCountParameters(va
 }
 
 func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) validateSetLifecycleParameters(val *cdktn.TerraformResourceLifecycle) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) validateSetMigrateFromCloudAccountIdParameters(val *float64) error {
 	return nil
 }
 

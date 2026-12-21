@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateI
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetAlertGraphDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -60,6 +64,10 @@ func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateS
 }
 
 func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
 

@@ -5,15 +5,15 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationSyslogNgOutputReference interface {
 	cdktn.ComplexObject
-	Buffer() ObservabilityPipelineConfigDestinationSyslogNgBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -48,7 +48,7 @@ type ObservabilityPipelineConfigDestinationSyslogNgOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationSyslogNgTlsList
+	Tls() ObservabilityPipelineConfigSourceHttpClientTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -95,8 +95,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference str
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference) Buffer() ObservabilityPipelineConfigDestinationSyslogNgBufferList {
-	var returns ObservabilityPipelineConfigDestinationSyslogNgBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -225,8 +225,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference) Tls() ObservabilityPipelineConfigDestinationSyslogNgTlsList {
-	var returns ObservabilityPipelineConfigDestinationSyslogNgTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSyslogNgOutputReference) Tls() ObservabilityPipelineConfigSourceHttpClientTlsList {
+	var returns ObservabilityPipelineConfigSourceHttpClientTlsList
 	_jsii_.Get(
 		j,
 		"tls",

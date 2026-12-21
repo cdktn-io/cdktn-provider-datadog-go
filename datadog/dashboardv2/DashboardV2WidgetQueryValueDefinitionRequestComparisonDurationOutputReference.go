@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReferen
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomTimeframe() DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationCustomTimeframeOutputReference
+	CustomTimeframe() DashboardV2DefaultTimeframeFixedOutputReference
 	CustomTimeframeInput() *DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationCustomTimeframe
 	// Experimental.
 	Fqn() *string
@@ -116,8 +116,8 @@ func (j *jsiiProxy_DashboardV2WidgetQueryValueDefinitionRequestComparisonDuratio
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference) CustomTimeframe() DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationCustomTimeframeOutputReference {
-	var returns DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationCustomTimeframeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference) CustomTimeframe() DashboardV2DefaultTimeframeFixedOutputReference {
+	var returns DashboardV2DefaultTimeframeFixedOutputReference
 	_jsii_.Get(
 		j,
 		"customTimeframe",

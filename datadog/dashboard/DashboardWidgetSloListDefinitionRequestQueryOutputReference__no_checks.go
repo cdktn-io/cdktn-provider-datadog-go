@@ -47,7 +47,7 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) 
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) validatePutSortParameters(value *DashboardWidgetSloListDefinitionRequestQuerySort) error {
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) validatePutSortParameters(value interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datastoreitem
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatastoreItem) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatastoreItem) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatastoreItem) validateGetStringMapAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DatastoreItem) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatastoreItem) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

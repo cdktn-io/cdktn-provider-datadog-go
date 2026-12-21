@@ -7,6 +7,10 @@ package teamsync
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TeamSync) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TeamSync) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TeamSync) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (t *jsiiProxy_TeamSync) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TeamSync) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

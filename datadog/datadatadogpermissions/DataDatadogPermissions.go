@@ -5,14 +5,14 @@ package datadatadogpermissions
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogpermissions/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogpermissions/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/permissions datadog_permissions}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/permissions datadog_permissions}.
 type DataDatadogPermissions interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -60,6 +60,9 @@ type DataDatadogPermissions interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -80,6 +83,9 @@ type DataDatadogPermissions interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -322,7 +328,7 @@ func (j *jsiiProxy_DataDatadogPermissions) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/permissions datadog_permissions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/permissions datadog_permissions} Data Source.
 func NewDataDatadogPermissions(scope constructs.Construct, id *string, config *DataDatadogPermissionsConfig) DataDatadogPermissions {
 	_init_.Initialize()
 
@@ -340,7 +346,7 @@ func NewDataDatadogPermissions(scope constructs.Construct, id *string, config *D
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/permissions datadog_permissions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/permissions datadog_permissions} Data Source.
 func NewDataDatadogPermissions_Override(d DataDatadogPermissions, scope constructs.Construct, id *string, config *DataDatadogPermissionsConfig) {
 	_init_.Initialize()
 
@@ -522,6 +528,17 @@ func DataDatadogPermissions_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataDatadogPermissions) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataDatadogPermissions) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -671,6 +688,22 @@ func (d *jsiiProxy_DataDatadogPermissions) GetStringMapAttribute(terraformAttrib
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataDatadogPermissions) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

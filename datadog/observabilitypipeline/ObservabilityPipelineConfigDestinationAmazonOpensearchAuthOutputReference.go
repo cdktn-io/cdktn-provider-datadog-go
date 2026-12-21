@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,6 +41,9 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference i
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	PasswordKey() *string
+	SetPasswordKey(val *string)
+	PasswordKeyInput() *string
 	SessionName() *string
 	SetSessionName(val *string)
 	SessionNameInput() *string
@@ -55,6 +58,9 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference i
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	UsernameKey() *string
+	SetUsernameKey(val *string)
+	UsernameKeyInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -82,7 +88,9 @@ type ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference i
 	ResetAssumeRole()
 	ResetAwsRegion()
 	ResetExternalId()
+	ResetPasswordKey()
 	ResetSessionName()
+	ResetUsernameKey()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -208,6 +216,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	return returns
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) PasswordKey() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) PasswordKeyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordKeyInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) SessionName() *string {
 	var returns *string
 	_jsii_.Get(
@@ -263,6 +291,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) UsernameKey() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"usernameKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) UsernameKeyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"usernameKeyInput",
 		&returns,
 	)
 	return returns
@@ -362,6 +410,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	)
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference)SetPasswordKey(val *string) {
+	if err := j.validateSetPasswordKeyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"passwordKey",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference)SetSessionName(val *string) {
 	if err := j.validateSetSessionNameParameters(val); err != nil {
 		panic(err)
@@ -402,6 +461,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference)SetUsernameKey(val *string) {
+	if err := j.validateSetUsernameKeyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"usernameKey",
 		val,
 	)
 }
@@ -616,10 +686,26 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) ResetPasswordKey() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetPasswordKey",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) ResetSessionName() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetSessionName",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) ResetUsernameKey() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetUsernameKey",
 		nil, // no parameters
 	)
 }

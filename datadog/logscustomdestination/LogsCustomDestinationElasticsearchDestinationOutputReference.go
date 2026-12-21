@@ -5,15 +5,15 @@ package logscustomdestination
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustomdestination/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustomdestination/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type LogsCustomDestinationElasticsearchDestinationOutputReference interface {
 	cdktn.ComplexObject
-	BasicAuth() LogsCustomDestinationElasticsearchDestinationBasicAuthList
+	BasicAuth() LogsCustomDestinationHttpDestinationBasicAuthList
 	BasicAuthInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -93,8 +93,8 @@ type jsiiProxy_LogsCustomDestinationElasticsearchDestinationOutputReference stru
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_LogsCustomDestinationElasticsearchDestinationOutputReference) BasicAuth() LogsCustomDestinationElasticsearchDestinationBasicAuthList {
-	var returns LogsCustomDestinationElasticsearchDestinationBasicAuthList
+func (j *jsiiProxy_LogsCustomDestinationElasticsearchDestinationOutputReference) BasicAuth() LogsCustomDestinationHttpDestinationBasicAuthList {
+	var returns LogsCustomDestinationHttpDestinationBasicAuthList
 	_jsii_.Get(
 		j,
 		"basicAuth",

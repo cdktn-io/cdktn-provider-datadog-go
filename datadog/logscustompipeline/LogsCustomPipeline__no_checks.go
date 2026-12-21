@@ -7,6 +7,10 @@ package logscustompipeline
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsCustomPipeline) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsCustomPipeline) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsCustomPipeline) validateGetStringMapAttributeParameters(t
 }
 
 func (l *jsiiProxy_LogsCustomPipeline) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsCustomPipeline) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

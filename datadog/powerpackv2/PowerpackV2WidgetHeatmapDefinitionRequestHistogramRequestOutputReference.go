@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference in
 	HistogramQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery
 	InternalValue() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequest
 	SetInternalValue(val *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequest)
-	Style() PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -156,8 +156,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestOutp
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

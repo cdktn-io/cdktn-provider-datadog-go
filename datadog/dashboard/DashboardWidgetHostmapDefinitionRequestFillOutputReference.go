@@ -5,15 +5,15 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetHostmapDefinitionRequestFillOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardWidgetHostmapDefinitionRequestFillApmQueryOutputReference
+	ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardWidgetHostmapDefinitionRequestFillApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,20 +30,24 @@ type DashboardWidgetHostmapDefinitionRequestFillOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
+	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
-	InternalValue() interface{}
-	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetHostmapDefinitionRequestFillLogQueryOutputReference
+	InternalValue() *DashboardWidgetHostmapDefinitionRequestFill
+	SetInternalValue(val *DashboardWidgetHostmapDefinitionRequestFill)
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetHostmapDefinitionRequestFillLogQuery
-	ProcessQuery() DashboardWidgetHostmapDefinitionRequestFillProcessQueryOutputReference
+	ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetHostmapDefinitionRequestFillProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	RumQuery() DashboardWidgetHostmapDefinitionRequestFillRumQueryOutputReference
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
+	QueryInput() interface{}
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetHostmapDefinitionRequestFillRumQuery
-	SecurityQuery() DashboardWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference
+	SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardWidgetHostmapDefinitionRequestFillSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -78,14 +82,18 @@ type DashboardWidgetHostmapDefinitionRequestFillOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmQuery(value *DashboardWidgetHostmapDefinitionRequestFillApmQuery)
+	PutFormula(value interface{})
 	PutLogQuery(value *DashboardWidgetHostmapDefinitionRequestFillLogQuery)
 	PutProcessQuery(value *DashboardWidgetHostmapDefinitionRequestFillProcessQuery)
+	PutQuery(value interface{})
 	PutRumQuery(value *DashboardWidgetHostmapDefinitionRequestFillRumQuery)
 	PutSecurityQuery(value *DashboardWidgetHostmapDefinitionRequestFillSecurityQuery)
 	ResetApmQuery()
+	ResetFormula()
 	ResetLogQuery()
 	ResetProcessQuery()
 	ResetQ()
+	ResetQuery()
 	ResetRumQuery()
 	ResetSecurityQuery()
 	// Produce the Token's value at resolution time.
@@ -103,8 +111,8 @@ type jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference struct
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ApmQuery() DashboardWidgetHostmapDefinitionRequestFillApmQueryOutputReference {
-	var returns DashboardWidgetHostmapDefinitionRequestFillApmQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -153,6 +161,26 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) C
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
+	_jsii_.Get(
+		j,
+		"formula",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) FormulaInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"formulaInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -163,8 +191,8 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) F
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) InternalValue() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) InternalValue() *DashboardWidgetHostmapDefinitionRequestFill {
+	var returns *DashboardWidgetHostmapDefinitionRequestFill
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -173,8 +201,8 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) I
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) LogQuery() DashboardWidgetHostmapDefinitionRequestFillLogQueryOutputReference {
-	var returns DashboardWidgetHostmapDefinitionRequestFillLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -193,8 +221,8 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) L
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ProcessQuery() DashboardWidgetHostmapDefinitionRequestFillProcessQueryOutputReference {
-	var returns DashboardWidgetHostmapDefinitionRequestFillProcessQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -233,8 +261,28 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) Q
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) RumQuery() DashboardWidgetHostmapDefinitionRequestFillRumQueryOutputReference {
-	var returns DashboardWidgetHostmapDefinitionRequestFillRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
+	_jsii_.Get(
+		j,
+		"query",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) QueryInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"queryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -253,8 +301,8 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) R
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) SecurityQuery() DashboardWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference {
-	var returns DashboardWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -294,29 +342,29 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) T
 }
 
 
-func NewDashboardWidgetHostmapDefinitionRequestFillOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetHostmapDefinitionRequestFillOutputReference {
+func NewDashboardWidgetHostmapDefinitionRequestFillOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetHostmapDefinitionRequestFillOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
+	if err := validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetHostmapDefinitionRequestFillOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetHostmapDefinitionRequestFillOutputReference_Override(d DashboardWidgetHostmapDefinitionRequestFillOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
+func NewDashboardWidgetHostmapDefinitionRequestFillOutputReference_Override(d DashboardWidgetHostmapDefinitionRequestFillOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetHostmapDefinitionRequestFillOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		d,
 	)
 }
@@ -343,7 +391,7 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference)Se
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference)SetInternalValue(val interface{}) {
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference)SetInternalValue(val *DashboardWidgetHostmapDefinitionRequestFill) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
@@ -584,6 +632,17 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) P
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) PutFormula(value interface{}) {
+	if err := d.validatePutFormulaParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putFormula",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) PutLogQuery(value *DashboardWidgetHostmapDefinitionRequestFillLogQuery) {
 	if err := d.validatePutLogQueryParameters(value); err != nil {
 		panic(err)
@@ -602,6 +661,17 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) P
 	_jsii_.InvokeVoid(
 		d,
 		"putProcessQuery",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) PutQuery(value interface{}) {
+	if err := d.validatePutQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putQuery",
 		[]interface{}{value},
 	)
 }
@@ -636,6 +706,14 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) R
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ResetFormula() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFormula",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ResetLogQuery() {
 	_jsii_.InvokeVoid(
 		d,
@@ -656,6 +734,14 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) R
 	_jsii_.InvokeVoid(
 		d,
 		"resetQ",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) ResetQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetQuery",
 		nil, // no parameters
 	)
 }

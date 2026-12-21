@@ -5,16 +5,19 @@ package referencetable
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/referencetable/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/referencetable/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/reference_table datadog_reference_table}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table datadog_reference_table}.
 type ReferenceTable interface {
 	cdktn.TerraformResource
+	AdditionalProperties() *map[string]*string
+	SetAdditionalProperties(val *map[string]*string)
+	AdditionalPropertiesInput() *map[string]*string
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
 	// Experimental.
@@ -83,6 +86,9 @@ type ReferenceTable interface {
 	// Experimental.
 	TerraformResourceType() *string
 	UpdatedAt() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -110,6 +116,9 @@ type ReferenceTable interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -177,6 +186,7 @@ type ReferenceTable interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetAdditionalProperties()
 	ResetDescription()
 	ResetFileMetadata()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -209,6 +219,26 @@ type ReferenceTable interface {
 // The jsii proxy struct for ReferenceTable
 type jsiiProxy_ReferenceTable struct {
 	internal.Type__cdktnTerraformResource
+}
+
+func (j *jsiiProxy_ReferenceTable) AdditionalProperties() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"additionalProperties",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ReferenceTable) AdditionalPropertiesInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"additionalPropertiesInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ReferenceTable) CdktfStack() cdktn.TerraformStack {
@@ -552,7 +582,7 @@ func (j *jsiiProxy_ReferenceTable) UpdatedAt() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/reference_table datadog_reference_table} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table datadog_reference_table} Resource.
 func NewReferenceTable(scope constructs.Construct, id *string, config *ReferenceTableConfig) ReferenceTable {
 	_init_.Initialize()
 
@@ -570,7 +600,7 @@ func NewReferenceTable(scope constructs.Construct, id *string, config *Reference
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/reference_table datadog_reference_table} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table datadog_reference_table} Resource.
 func NewReferenceTable_Override(r ReferenceTable, scope constructs.Construct, id *string, config *ReferenceTableConfig) {
 	_init_.Initialize()
 
@@ -578,6 +608,17 @@ func NewReferenceTable_Override(r ReferenceTable, scope constructs.Construct, id
 		"@cdktn/provider-datadog.referenceTable.ReferenceTable",
 		[]interface{}{scope, id, config},
 		r,
+	)
+}
+
+func (j *jsiiProxy_ReferenceTable)SetAdditionalProperties(val *map[string]*string) {
+	if err := j.validateSetAdditionalPropertiesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"additionalProperties",
+		val,
 	)
 }
 
@@ -796,6 +837,17 @@ func ReferenceTable_TfResourceType() *string {
 	return returns
 }
 
+func (r *jsiiProxy_ReferenceTable) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := r.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (r *jsiiProxy_ReferenceTable) AddMoveTarget(moveTarget *string) {
 	if err := r.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -986,6 +1038,22 @@ func (r *jsiiProxy_ReferenceTable) ImportFrom(id *string, provider cdktn.Terrafo
 	)
 }
 
+func (r *jsiiProxy_ReferenceTable) InstanceFqn(key interface{}) *string {
+	if err := r.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		r,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (r *jsiiProxy_ReferenceTable) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := r.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1092,6 +1160,14 @@ func (r *jsiiProxy_ReferenceTable) RegisterProviderFeatureUsage(feature cdktn.Pr
 		r,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (r *jsiiProxy_ReferenceTable) ResetAdditionalProperties() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetAdditionalProperties",
+		nil, // no parameters
 	)
 }
 

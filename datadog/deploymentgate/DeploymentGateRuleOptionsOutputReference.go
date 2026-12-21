@@ -5,14 +5,17 @@ package deploymentgate
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/deploymentgate/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/deploymentgate/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DeploymentGateRuleOptionsOutputReference interface {
 	cdktn.ComplexObject
+	AllowedResources() *[]*string
+	SetAllowedResources(val *[]*string)
+	AllowedResourcesInput() *[]*string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -34,10 +37,18 @@ type DeploymentGateRuleOptionsOutputReference interface {
 	ExcludedResources() *[]*string
 	SetExcludedResources(val *[]*string)
 	ExcludedResourcesInput() *[]*string
+	FailOnNoData() interface{}
+	SetFailOnNoData(val interface{})
+	FailOnNoDataInput() interface{}
+	FailOnNoGroupsFound() interface{}
+	SetFailOnNoGroupsFound(val interface{})
+	FailOnNoGroupsFoundInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MonitorIds() DeploymentGateRuleOptionsMonitorIdsList
+	MonitorIdsInput() interface{}
 	Query() *string
 	SetQuery(val *string)
 	QueryInput() *string
@@ -49,6 +60,9 @@ type DeploymentGateRuleOptionsOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Warmup() *float64
+	SetWarmup(val *float64)
+	WarmupInput() *float64
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -73,9 +87,15 @@ type DeploymentGateRuleOptionsOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutMonitorIds(value interface{})
+	ResetAllowedResources()
 	ResetDuration()
 	ResetExcludedResources()
+	ResetFailOnNoData()
+	ResetFailOnNoGroupsFound()
+	ResetMonitorIds()
 	ResetQuery()
+	ResetWarmup()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -89,6 +109,26 @@ type DeploymentGateRuleOptionsOutputReference interface {
 // The jsii proxy struct for DeploymentGateRuleOptionsOutputReference
 type jsiiProxy_DeploymentGateRuleOptionsOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) AllowedResources() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedResources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) AllowedResourcesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedResourcesInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ComplexObjectIndex() interface{} {
@@ -161,6 +201,46 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ExcludedResourcesIn
 	return returns
 }
 
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) FailOnNoData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"failOnNoData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) FailOnNoDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"failOnNoDataInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) FailOnNoGroupsFound() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"failOnNoGroupsFound",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) FailOnNoGroupsFoundInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"failOnNoGroupsFoundInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -176,6 +256,26 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) InternalValue() int
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) MonitorIds() DeploymentGateRuleOptionsMonitorIdsList {
+	var returns DeploymentGateRuleOptionsMonitorIdsList
+	_jsii_.Get(
+		j,
+		"monitorIds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) MonitorIdsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"monitorIdsInput",
 		&returns,
 	)
 	return returns
@@ -221,6 +321,26 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) TerraformResource()
 	return returns
 }
 
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) Warmup() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"warmup",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference) WarmupInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"warmupInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewDeploymentGateRuleOptionsOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DeploymentGateRuleOptionsOutputReference {
 	_init_.Initialize()
@@ -246,6 +366,17 @@ func NewDeploymentGateRuleOptionsOutputReference_Override(d DeploymentGateRuleOp
 		"@cdktn/provider-datadog.deploymentGate.DeploymentGateRuleOptionsOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		d,
+	)
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetAllowedResources(val *[]*string) {
+	if err := j.validateSetAllowedResourcesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"allowedResources",
+		val,
 	)
 }
 
@@ -293,6 +424,28 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetExcludedResources
 	)
 }
 
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetFailOnNoData(val interface{}) {
+	if err := j.validateSetFailOnNoDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"failOnNoData",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetFailOnNoGroupsFound(val interface{}) {
+	if err := j.validateSetFailOnNoGroupsFoundParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"failOnNoGroupsFound",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetInternalValue(val interface{}) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -333,6 +486,17 @@ func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetTerraformResource
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DeploymentGateRuleOptionsOutputReference)SetWarmup(val *float64) {
+	if err := j.validateSetWarmupParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"warmup",
 		val,
 	)
 }
@@ -523,6 +687,25 @@ func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) InterpolationForAtt
 	return returns
 }
 
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) PutMonitorIds(value interface{}) {
+	if err := d.validatePutMonitorIdsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putMonitorIds",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetAllowedResources() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetAllowedResources",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetDuration() {
 	_jsii_.InvokeVoid(
 		d,
@@ -539,10 +722,42 @@ func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetExcludedResour
 	)
 }
 
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetFailOnNoData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFailOnNoData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetFailOnNoGroupsFound() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFailOnNoGroupsFound",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetMonitorIds() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetMonitorIds",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetQuery() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DeploymentGateRuleOptionsOutputReference) ResetWarmup() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetWarmup",
 		nil, // no parameters
 	)
 }

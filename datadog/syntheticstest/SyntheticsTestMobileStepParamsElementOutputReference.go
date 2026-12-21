@@ -5,9 +5,9 @@ package syntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/syntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/syntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type SyntheticsTestMobileStepParamsElementOutputReference interface {
 	MultiLocator() *map[string]*string
 	SetMultiLocator(val *map[string]*string)
 	MultiLocatorInput() *map[string]*string
-	RelativePosition() SyntheticsTestMobileStepParamsElementRelativePositionOutputReference
+	RelativePosition() SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference
 	RelativePositionInput() *SyntheticsTestMobileStepParamsElementRelativePosition
 	// Experimental.
 	TerraformAttribute() *string
@@ -241,8 +241,8 @@ func (j *jsiiProxy_SyntheticsTestMobileStepParamsElementOutputReference) MultiLo
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestMobileStepParamsElementOutputReference) RelativePosition() SyntheticsTestMobileStepParamsElementRelativePositionOutputReference {
-	var returns SyntheticsTestMobileStepParamsElementRelativePositionOutputReference
+func (j *jsiiProxy_SyntheticsTestMobileStepParamsElementOutputReference) RelativePosition() SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference {
+	var returns SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference
 	_jsii_.Get(
 		j,
 		"relativePosition",

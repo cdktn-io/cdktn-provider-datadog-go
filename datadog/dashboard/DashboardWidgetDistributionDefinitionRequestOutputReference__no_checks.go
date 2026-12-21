@@ -55,11 +55,23 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutFormulaParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutHistogramQueryParameters(value *DashboardWidgetDistributionDefinitionRequestHistogramQuery) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutLogQueryParameters(value *DashboardWidgetDistributionDefinitionRequestLogQuery) error {
 	return nil
 }
 
 func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutProcessQueryParameters(value *DashboardWidgetDistributionDefinitionRequestProcessQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validatePutQueryParameters(value interface{}) error {
 	return nil
 }
 
@@ -92,6 +104,10 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) 
 }
 
 func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validateSetQParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionRequestOutputReference) validateSetRequestTypeParameters(val *string) error {
 	return nil
 }
 

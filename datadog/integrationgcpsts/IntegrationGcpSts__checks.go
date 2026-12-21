@@ -14,6 +14,14 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
+func (i *jsiiProxy_IntegrationGcpSts) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	if dependency == nil {
+		return fmt.Errorf("parameter dependency is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) validateAddMoveTargetParameters(moveTarget *string) error {
 	if moveTarget == nil {
 		return fmt.Errorf("parameter moveTarget is required, but nil was provided")
@@ -109,6 +117,66 @@ func (i *jsiiProxy_IntegrationGcpSts) validateGetStringMapAttributeParameters(te
 func (i *jsiiProxy_IntegrationGcpSts) validateImportFromParameters(id *string) error {
 	if id == nil {
 		return fmt.Errorf("parameter id is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationGcpSts) validateInstanceFqnParameters(key interface{}) error {
+	if key == nil {
+		return fmt.Errorf("parameter key is required, but nil was provided")
+	}
+	switch key.(type) {
+	case *string:
+		// ok
+	case string:
+		// ok
+	case *float64:
+		// ok
+	case float64:
+		// ok
+	case *int:
+		// ok
+	case int:
+		// ok
+	case *uint:
+		// ok
+	case uint:
+		// ok
+	case *int8:
+		// ok
+	case int8:
+		// ok
+	case *int16:
+		// ok
+	case int16:
+		// ok
+	case *int32:
+		// ok
+	case int32:
+		// ok
+	case *int64:
+		// ok
+	case int64:
+		// ok
+	case *uint8:
+		// ok
+	case uint8:
+		// ok
+	case *uint16:
+		// ok
+	case uint16:
+		// ok
+	case *uint32:
+		// ok
+	case uint32:
+		// ok
+	case *uint64:
+		// ok
+	case uint64:
+		// ok
+	default:
+		return fmt.Errorf("parameter key must be one of the allowed types: *string, *float64; received %#v (a %T)", key, key)
 	}
 
 	return nil
@@ -271,6 +339,37 @@ func (i *jsiiProxy_IntegrationGcpSts) validatePutMonitoredResourceConfigsParamet
 	default:
 		if !_jsii_.IsAnonymousProxy(value) {
 			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*IntegrationGcpStsMonitoredResourceConfigs; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationGcpSts) validatePutProjectFilterConfigsParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*IntegrationGcpStsProjectFilterConfigs:
+		value := value.(*[]*IntegrationGcpStsProjectFilterConfigs)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*IntegrationGcpStsProjectFilterConfigs:
+		value_ := value.([]*IntegrationGcpStsProjectFilterConfigs)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*IntegrationGcpStsProjectFilterConfigs; received %#v (a %T)", value, value)
 		}
 	}
 
@@ -488,6 +587,26 @@ func (j *jsiiProxy_IntegrationGcpSts) validateSetIsCspmEnabledParameters(val int
 }
 
 func (j *jsiiProxy_IntegrationGcpSts) validateSetIsGlobalLocationEnabledParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationGcpSts) validateSetIsOrgFolderResourceCollectionEnabledParameters(val interface{}) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

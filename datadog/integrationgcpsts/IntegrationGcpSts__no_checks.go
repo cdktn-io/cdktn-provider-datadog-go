@@ -7,6 +7,10 @@ package integrationgcpsts
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationGcpSts) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (i *jsiiProxy_IntegrationGcpSts) validateImportFromParameters(id *string) e
 	return nil
 }
 
+func (i *jsiiProxy_IntegrationGcpSts) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationGcpSts) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -84,6 +92,10 @@ func (i *jsiiProxy_IntegrationGcpSts) validatePutMetricNamespaceConfigsParameter
 }
 
 func (i *jsiiProxy_IntegrationGcpSts) validatePutMonitoredResourceConfigsParameters(value interface{}) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationGcpSts) validatePutProjectFilterConfigsParameters(value interface{}) error {
 	return nil
 }
 
@@ -140,6 +152,10 @@ func (j *jsiiProxy_IntegrationGcpSts) validateSetIsCspmEnabledParameters(val int
 }
 
 func (j *jsiiProxy_IntegrationGcpSts) validateSetIsGlobalLocationEnabledParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationGcpSts) validateSetIsOrgFolderResourceCollectionEnabledParameters(val interface{}) error {
 	return nil
 }
 

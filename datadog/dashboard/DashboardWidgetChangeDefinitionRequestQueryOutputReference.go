@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type DashboardWidgetChangeDefinitionRequestQueryOutputReference interface {
 	cdktn.ComplexObject
 	ApmDependencyStatsQuery() DashboardWidgetChangeDefinitionRequestQueryApmDependencyStatsQueryOutputReference
 	ApmDependencyStatsQueryInput() *DashboardWidgetChangeDefinitionRequestQueryApmDependencyStatsQuery
+	ApmMetricsQuery() DashboardWidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
+	ApmMetricsQueryInput() *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery
 	ApmResourceStatsQuery() DashboardWidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference
 	ApmResourceStatsQueryInput() *DashboardWidgetChangeDefinitionRequestQueryApmResourceStatsQuery
 	CloudCostQuery() DashboardWidgetChangeDefinitionRequestQueryCloudCostQueryOutputReference
@@ -44,6 +46,10 @@ type DashboardWidgetChangeDefinitionRequestQueryOutputReference interface {
 	MetricQueryInput() *DashboardWidgetChangeDefinitionRequestQueryMetricQuery
 	ProcessQuery() DashboardWidgetChangeDefinitionRequestQueryProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetChangeDefinitionRequestQueryProcessQuery
+	ProductAnalyticsExtendedQuery() DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference
+	ProductAnalyticsExtendedQueryInput() *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery
+	RetentionQuery() DashboardWidgetChangeDefinitionRequestQueryRetentionQueryOutputReference
+	RetentionQueryInput() *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery
 	SloQuery() DashboardWidgetChangeDefinitionRequestQuerySloQueryOutputReference
 	SloQueryInput() *DashboardWidgetChangeDefinitionRequestQuerySloQuery
 	// Experimental.
@@ -54,6 +60,8 @@ type DashboardWidgetChangeDefinitionRequestQueryOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	UserJourneyQuery() DashboardWidgetChangeDefinitionRequestQueryUserJourneyQueryOutputReference
+	UserJourneyQueryInput() *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -79,19 +87,27 @@ type DashboardWidgetChangeDefinitionRequestQueryOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmDependencyStatsQuery(value *DashboardWidgetChangeDefinitionRequestQueryApmDependencyStatsQuery)
+	PutApmMetricsQuery(value *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery)
 	PutApmResourceStatsQuery(value *DashboardWidgetChangeDefinitionRequestQueryApmResourceStatsQuery)
 	PutCloudCostQuery(value *DashboardWidgetChangeDefinitionRequestQueryCloudCostQuery)
 	PutEventQuery(value *DashboardWidgetChangeDefinitionRequestQueryEventQuery)
 	PutMetricQuery(value *DashboardWidgetChangeDefinitionRequestQueryMetricQuery)
 	PutProcessQuery(value *DashboardWidgetChangeDefinitionRequestQueryProcessQuery)
+	PutProductAnalyticsExtendedQuery(value *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery)
+	PutRetentionQuery(value *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery)
 	PutSloQuery(value *DashboardWidgetChangeDefinitionRequestQuerySloQuery)
+	PutUserJourneyQuery(value *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery)
 	ResetApmDependencyStatsQuery()
+	ResetApmMetricsQuery()
 	ResetApmResourceStatsQuery()
 	ResetCloudCostQuery()
 	ResetEventQuery()
 	ResetMetricQuery()
 	ResetProcessQuery()
+	ResetProductAnalyticsExtendedQuery()
+	ResetRetentionQuery()
 	ResetSloQuery()
+	ResetUserJourneyQuery()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -122,6 +138,26 @@ func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) A
 	_jsii_.Get(
 		j,
 		"apmDependencyStatsQueryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ApmMetricsQuery() DashboardWidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
+	_jsii_.Get(
+		j,
+		"apmMetricsQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ApmMetricsQueryInput() *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery {
+	var returns *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery
+	_jsii_.Get(
+		j,
+		"apmMetricsQueryInput",
 		&returns,
 	)
 	return returns
@@ -277,6 +313,46 @@ func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) P
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ProductAnalyticsExtendedQuery() DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryOutputReference
+	_jsii_.Get(
+		j,
+		"productAnalyticsExtendedQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ProductAnalyticsExtendedQueryInput() *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery {
+	var returns *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery
+	_jsii_.Get(
+		j,
+		"productAnalyticsExtendedQueryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) RetentionQuery() DashboardWidgetChangeDefinitionRequestQueryRetentionQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestQueryRetentionQueryOutputReference
+	_jsii_.Get(
+		j,
+		"retentionQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) RetentionQueryInput() *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery {
+	var returns *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery
+	_jsii_.Get(
+		j,
+		"retentionQueryInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) SloQuery() DashboardWidgetChangeDefinitionRequestQuerySloQueryOutputReference {
 	var returns DashboardWidgetChangeDefinitionRequestQuerySloQueryOutputReference
 	_jsii_.Get(
@@ -312,6 +388,26 @@ func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) T
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) UserJourneyQuery() DashboardWidgetChangeDefinitionRequestQueryUserJourneyQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestQueryUserJourneyQueryOutputReference
+	_jsii_.Get(
+		j,
+		"userJourneyQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) UserJourneyQueryInput() *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery {
+	var returns *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery
+	_jsii_.Get(
+		j,
+		"userJourneyQueryInput",
 		&returns,
 	)
 	return returns
@@ -597,6 +693,17 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) P
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutApmMetricsQuery(value *DashboardWidgetChangeDefinitionRequestQueryApmMetricsQuery) {
+	if err := d.validatePutApmMetricsQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putApmMetricsQuery",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutApmResourceStatsQuery(value *DashboardWidgetChangeDefinitionRequestQueryApmResourceStatsQuery) {
 	if err := d.validatePutApmResourceStatsQueryParameters(value); err != nil {
 		panic(err)
@@ -652,6 +759,28 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) P
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutProductAnalyticsExtendedQuery(value *DashboardWidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQuery) {
+	if err := d.validatePutProductAnalyticsExtendedQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putProductAnalyticsExtendedQuery",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutRetentionQuery(value *DashboardWidgetChangeDefinitionRequestQueryRetentionQuery) {
+	if err := d.validatePutRetentionQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putRetentionQuery",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutSloQuery(value *DashboardWidgetChangeDefinitionRequestQuerySloQuery) {
 	if err := d.validatePutSloQueryParameters(value); err != nil {
 		panic(err)
@@ -663,10 +792,29 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) P
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) PutUserJourneyQuery(value *DashboardWidgetChangeDefinitionRequestQueryUserJourneyQuery) {
+	if err := d.validatePutUserJourneyQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putUserJourneyQuery",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetApmDependencyStatsQuery() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetApmDependencyStatsQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetApmMetricsQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetApmMetricsQuery",
 		nil, // no parameters
 	)
 }
@@ -711,10 +859,34 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) R
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetProductAnalyticsExtendedQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProductAnalyticsExtendedQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetRetentionQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetRetentionQuery",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetSloQuery() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetSloQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestQueryOutputReference) ResetUserJourneyQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetUserJourneyQuery",
 		nil, // no parameters
 	)
 }

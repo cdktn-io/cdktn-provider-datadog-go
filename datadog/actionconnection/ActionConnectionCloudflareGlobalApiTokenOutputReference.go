@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type ActionConnectionCloudflareGlobalApiTokenOutputReference interface {
 	cdktn.ComplexObject
 	AuthEmail() *string
 	SetAuthEmail(val *string)
+	AuthEmailAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	AuthEmailAwsSecretsManagerInput() interface{}
 	AuthEmailInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,6 +37,8 @@ type ActionConnectionCloudflareGlobalApiTokenOutputReference interface {
 	Fqn() *string
 	GlobalApiKey() *string
 	SetGlobalApiKey(val *string)
+	GlobalApiKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	GlobalApiKeyAwsSecretsManagerInput() interface{}
 	GlobalApiKeyInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
@@ -70,8 +74,12 @@ type ActionConnectionCloudflareGlobalApiTokenOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAuthEmailAwsSecretsManager(value *ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager)
+	PutGlobalApiKeyAwsSecretsManager(value *ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager)
 	ResetAuthEmail()
+	ResetAuthEmailAwsSecretsManager()
 	ResetGlobalApiKey()
+	ResetGlobalApiKeyAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -92,6 +100,26 @@ func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) Auth
 	_jsii_.Get(
 		j,
 		"authEmail",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) AuthEmailAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"authEmailAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) AuthEmailAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"authEmailAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -152,6 +180,26 @@ func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) Glob
 	_jsii_.Get(
 		j,
 		"globalApiKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) GlobalApiKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"globalApiKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) GlobalApiKeyAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"globalApiKeyAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) Inte
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) PutAuthEmailAwsSecretsManager(value *ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager) {
+	if err := a.validatePutAuthEmailAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putAuthEmailAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) PutGlobalApiKeyAwsSecretsManager(value *ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager) {
+	if err := a.validatePutGlobalApiKeyAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putGlobalApiKeyAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) ResetAuthEmail() {
 	_jsii_.InvokeVoid(
 		a,
@@ -496,10 +566,26 @@ func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) Rese
 	)
 }
 
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) ResetAuthEmailAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetAuthEmailAwsSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) ResetGlobalApiKey() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetGlobalApiKey",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionCloudflareGlobalApiTokenOutputReference) ResetGlobalApiKeyAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetGlobalApiKeyAwsSecretsManager",
 		nil, // no parameters
 	)
 }

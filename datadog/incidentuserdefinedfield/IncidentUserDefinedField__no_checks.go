@@ -7,6 +7,10 @@ package incidentuserdefinedfield
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentUserDefinedField) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentUserDefinedField) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentUserDefinedField) validateGetStringMapAttributeParame
 }
 
 func (i *jsiiProxy_IncidentUserDefinedField) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentUserDefinedField) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

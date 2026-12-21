@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type PowerpackV2WidgetRetentionCurveDefinitionRequestOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() PowerpackV2WidgetRetentionCurveDefinitionRequestQueryOutputReference
+	Query() PowerpackV2WidgetCohortDefinitionRequestQueryOutputReference
 	QueryInput() *PowerpackV2WidgetRetentionCurveDefinitionRequestQuery
 	RequestType() *string
 	SetRequestType(val *string)
@@ -139,8 +139,8 @@ func (j *jsiiProxy_PowerpackV2WidgetRetentionCurveDefinitionRequestOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetRetentionCurveDefinitionRequestOutputReference) Query() PowerpackV2WidgetRetentionCurveDefinitionRequestQueryOutputReference {
-	var returns PowerpackV2WidgetRetentionCurveDefinitionRequestQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetRetentionCurveDefinitionRequestOutputReference) Query() PowerpackV2WidgetCohortDefinitionRequestQueryOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryOutputReference
 	_jsii_.Get(
 		j,
 		"query",

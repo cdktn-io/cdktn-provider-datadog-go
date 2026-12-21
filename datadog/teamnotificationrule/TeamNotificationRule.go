@@ -5,14 +5,14 @@ package teamnotificationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/teamnotificationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_notification_rule datadog_team_notification_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule datadog_team_notification_rule}.
 type TeamNotificationRule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -62,6 +62,8 @@ type TeamNotificationRule interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	Servicenow() TeamNotificationRuleServicenowOutputReference
+	ServicenowInput() interface{}
 	Slack() TeamNotificationRuleSlackOutputReference
 	SlackInput() interface{}
 	TeamId() *string
@@ -73,6 +75,9 @@ type TeamNotificationRule interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -100,6 +105,9 @@ type TeamNotificationRule interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -155,6 +163,7 @@ type TeamNotificationRule interface {
 	PutEmail(value *TeamNotificationRuleEmail)
 	PutMsTeams(value *TeamNotificationRuleMsTeams)
 	PutPagerduty(value *TeamNotificationRulePagerduty)
+	PutServicenow(value *TeamNotificationRuleServicenow)
 	PutSlack(value *TeamNotificationRuleSlack)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
@@ -175,6 +184,7 @@ type TeamNotificationRule interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetPagerduty()
+	ResetServicenow()
 	ResetSlack()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -403,6 +413,26 @@ func (j *jsiiProxy_TeamNotificationRule) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_TeamNotificationRule) Servicenow() TeamNotificationRuleServicenowOutputReference {
+	var returns TeamNotificationRuleServicenowOutputReference
+	_jsii_.Get(
+		j,
+		"servicenow",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TeamNotificationRule) ServicenowInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"servicenowInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_TeamNotificationRule) Slack() TeamNotificationRuleSlackOutputReference {
 	var returns TeamNotificationRuleSlackOutputReference
 	_jsii_.Get(
@@ -474,7 +504,7 @@ func (j *jsiiProxy_TeamNotificationRule) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_notification_rule datadog_team_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule datadog_team_notification_rule} Resource.
 func NewTeamNotificationRule(scope constructs.Construct, id *string, config *TeamNotificationRuleConfig) TeamNotificationRule {
 	_init_.Initialize()
 
@@ -492,7 +522,7 @@ func NewTeamNotificationRule(scope constructs.Construct, id *string, config *Tea
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_notification_rule datadog_team_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule datadog_team_notification_rule} Resource.
 func NewTeamNotificationRule_Override(t TeamNotificationRule, scope constructs.Construct, id *string, config *TeamNotificationRuleConfig) {
 	_init_.Initialize()
 
@@ -685,6 +715,17 @@ func TeamNotificationRule_TfResourceType() *string {
 	return returns
 }
 
+func (t *jsiiProxy_TeamNotificationRule) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := t.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (t *jsiiProxy_TeamNotificationRule) AddMoveTarget(moveTarget *string) {
 	if err := t.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -875,6 +916,22 @@ func (t *jsiiProxy_TeamNotificationRule) ImportFrom(id *string, provider cdktn.T
 	)
 }
 
+func (t *jsiiProxy_TeamNotificationRule) InstanceFqn(key interface{}) *string {
+	if err := t.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		t,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (t *jsiiProxy_TeamNotificationRule) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := t.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -984,6 +1041,17 @@ func (t *jsiiProxy_TeamNotificationRule) PutPagerduty(value *TeamNotificationRul
 	)
 }
 
+func (t *jsiiProxy_TeamNotificationRule) PutServicenow(value *TeamNotificationRuleServicenow) {
+	if err := t.validatePutServicenowParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"putServicenow",
+		[]interface{}{value},
+	)
+}
+
 func (t *jsiiProxy_TeamNotificationRule) PutSlack(value *TeamNotificationRuleSlack) {
 	if err := t.validatePutSlackParameters(value); err != nil {
 		panic(err)
@@ -1034,6 +1102,14 @@ func (t *jsiiProxy_TeamNotificationRule) ResetPagerduty() {
 	_jsii_.InvokeVoid(
 		t,
 		"resetPagerduty",
+		nil, // no parameters
+	)
+}
+
+func (t *jsiiProxy_TeamNotificationRule) ResetServicenow() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetServicenow",
 		nil, // no parameters
 	)
 }

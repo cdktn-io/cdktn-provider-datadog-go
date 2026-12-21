@@ -47,6 +47,14 @@ func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) validateInt
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) validatePutPrivateKeyAwsSecretsManagerParameters(value *ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) validatePutServiceAccountEmailAwsSecretsManagerParameters(value *ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

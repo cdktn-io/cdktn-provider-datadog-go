@@ -5,14 +5,16 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetHostmapDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
+	Child() DashboardWidgetHostmapDefinitionRequestChildOutputReference
+	ChildInput() *DashboardWidgetHostmapDefinitionRequestChild
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -23,19 +25,49 @@ type DashboardWidgetHostmapDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
+	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Fill() DashboardWidgetHostmapDefinitionRequestFillList
-	FillInput() interface{}
+	Enrichment() DashboardWidgetHostmapDefinitionRequestEnrichmentList
+	EnrichmentInput() interface{}
+	Fill() DashboardWidgetHostmapDefinitionRequestFillOutputReference
+	FillInput() *DashboardWidgetHostmapDefinitionRequestFill
+	Filter() *string
+	SetFilter(val *string)
+	FilterInput() *string
 	// Experimental.
 	Fqn() *string
+	GroupBy() DashboardWidgetHostmapDefinitionRequestGroupByList
+	GroupByInput() interface{}
 	InternalValue() *DashboardWidgetHostmapDefinitionRequest
 	SetInternalValue(val *DashboardWidgetHostmapDefinitionRequest)
-	Size() DashboardWidgetHostmapDefinitionRequestSizeList
-	SizeInput() interface{}
+	Limit() *float64
+	SetLimit(val *float64)
+	LimitInput() *float64
+	NodeType() *string
+	SetNodeType(val *string)
+	NodeTypeInput() *string
+	NoGroupHosts() interface{}
+	SetNoGroupHosts(val interface{})
+	NoGroupHostsInput() interface{}
+	NoMetricHosts() interface{}
+	SetNoMetricHosts(val interface{})
+	NoMetricHostsInput() interface{}
+	Projection() DashboardWidgetHostmapDefinitionRequestProjectionOutputReference
+	ProjectionInput() *DashboardWidgetHostmapDefinitionRequestProjection
+	Query() DashboardWidgetHostmapDefinitionRequestQueryOutputReference
+	QueryInput() *DashboardWidgetHostmapDefinitionRequestQuery
+	RequestType() *string
+	SetRequestType(val *string)
+	RequestTypeInput() *string
+	Size() DashboardWidgetHostmapDefinitionRequestFillOutputReference
+	SizeInput() *DashboardWidgetHostmapDefinitionRequestSize
+	Style() DashboardWidgetHostmapDefinitionRequestStyleOutputReference
+	StyleInput() *DashboardWidgetHostmapDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -68,10 +100,30 @@ type DashboardWidgetHostmapDefinitionRequestOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	PutFill(value interface{})
-	PutSize(value interface{})
+	PutChild(value *DashboardWidgetHostmapDefinitionRequestChild)
+	PutConditionalFormats(value interface{})
+	PutEnrichment(value interface{})
+	PutFill(value *DashboardWidgetHostmapDefinitionRequestFill)
+	PutGroupBy(value interface{})
+	PutProjection(value *DashboardWidgetHostmapDefinitionRequestProjection)
+	PutQuery(value *DashboardWidgetHostmapDefinitionRequestQuery)
+	PutSize(value *DashboardWidgetHostmapDefinitionRequestSize)
+	PutStyle(value *DashboardWidgetHostmapDefinitionRequestStyle)
+	ResetChild()
+	ResetConditionalFormats()
+	ResetEnrichment()
 	ResetFill()
+	ResetFilter()
+	ResetGroupBy()
+	ResetLimit()
+	ResetNodeType()
+	ResetNoGroupHosts()
+	ResetNoMetricHosts()
+	ResetProjection()
+	ResetQuery()
+	ResetRequestType()
 	ResetSize()
+	ResetStyle()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -85,6 +137,26 @@ type DashboardWidgetHostmapDefinitionRequestOutputReference interface {
 // The jsii proxy struct for DashboardWidgetHostmapDefinitionRequestOutputReference
 type jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Child() DashboardWidgetHostmapDefinitionRequestChildOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestChildOutputReference
+	_jsii_.Get(
+		j,
+		"child",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ChildInput() *DashboardWidgetHostmapDefinitionRequestChild {
+	var returns *DashboardWidgetHostmapDefinitionRequestChild
+	_jsii_.Get(
+		j,
+		"childInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ComplexObjectIndex() interface{} {
@@ -107,6 +179,26 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Compl
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
+	_jsii_.Get(
+		j,
+		"conditionalFormats",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ConditionalFormatsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"conditionalFormatsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -117,8 +209,28 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Creat
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Fill() DashboardWidgetHostmapDefinitionRequestFillList {
-	var returns DashboardWidgetHostmapDefinitionRequestFillList
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Enrichment() DashboardWidgetHostmapDefinitionRequestEnrichmentList {
+	var returns DashboardWidgetHostmapDefinitionRequestEnrichmentList
+	_jsii_.Get(
+		j,
+		"enrichment",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) EnrichmentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enrichmentInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Fill() DashboardWidgetHostmapDefinitionRequestFillOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestFillOutputReference
 	_jsii_.Get(
 		j,
 		"fill",
@@ -127,11 +239,31 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Fill(
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) FillInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) FillInput() *DashboardWidgetHostmapDefinitionRequestFill {
+	var returns *DashboardWidgetHostmapDefinitionRequestFill
 	_jsii_.Get(
 		j,
 		"fillInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Filter() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"filter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) FilterInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"filterInput",
 		&returns,
 	)
 	return returns
@@ -147,6 +279,26 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Fqn()
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) GroupBy() DashboardWidgetHostmapDefinitionRequestGroupByList {
+	var returns DashboardWidgetHostmapDefinitionRequestGroupByList
+	_jsii_.Get(
+		j,
+		"groupBy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) GroupByInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"groupByInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) InternalValue() *DashboardWidgetHostmapDefinitionRequest {
 	var returns *DashboardWidgetHostmapDefinitionRequest
 	_jsii_.Get(
@@ -157,8 +309,148 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Size() DashboardWidgetHostmapDefinitionRequestSizeList {
-	var returns DashboardWidgetHostmapDefinitionRequestSizeList
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Limit() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"limit",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) LimitInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"limitInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NodeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nodeType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NodeTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nodeTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NoGroupHosts() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noGroupHosts",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NoGroupHostsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noGroupHostsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NoMetricHosts() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noMetricHosts",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) NoMetricHostsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"noMetricHostsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Projection() DashboardWidgetHostmapDefinitionRequestProjectionOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestProjectionOutputReference
+	_jsii_.Get(
+		j,
+		"projection",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ProjectionInput() *DashboardWidgetHostmapDefinitionRequestProjection {
+	var returns *DashboardWidgetHostmapDefinitionRequestProjection
+	_jsii_.Get(
+		j,
+		"projectionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Query() DashboardWidgetHostmapDefinitionRequestQueryOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestQueryOutputReference
+	_jsii_.Get(
+		j,
+		"query",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) QueryInput() *DashboardWidgetHostmapDefinitionRequestQuery {
+	var returns *DashboardWidgetHostmapDefinitionRequestQuery
+	_jsii_.Get(
+		j,
+		"queryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) RequestType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) RequestTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"requestTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Size() DashboardWidgetHostmapDefinitionRequestFillOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestFillOutputReference
 	_jsii_.Get(
 		j,
 		"size",
@@ -167,11 +459,31 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Size(
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) SizeInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) SizeInput() *DashboardWidgetHostmapDefinitionRequestSize {
+	var returns *DashboardWidgetHostmapDefinitionRequestSize
 	_jsii_.Get(
 		j,
 		"sizeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Style() DashboardWidgetHostmapDefinitionRequestStyleOutputReference {
+	var returns DashboardWidgetHostmapDefinitionRequestStyleOutputReference
+	_jsii_.Get(
+		j,
+		"style",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) StyleInput() *DashboardWidgetHostmapDefinitionRequestStyle {
+	var returns *DashboardWidgetHostmapDefinitionRequestStyle
+	_jsii_.Get(
+		j,
+		"styleInput",
 		&returns,
 	)
 	return returns
@@ -247,6 +559,17 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetCom
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetFilter(val *string) {
+	if err := j.validateSetFilterParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"filter",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetInternalValue(val *DashboardWidgetHostmapDefinitionRequest) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -254,6 +577,61 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetInt
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetLimit(val *float64) {
+	if err := j.validateSetLimitParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"limit",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetNodeType(val *string) {
+	if err := j.validateSetNodeTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"nodeType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetNoGroupHosts(val interface{}) {
+	if err := j.validateSetNoGroupHostsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"noGroupHosts",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetNoMetricHosts(val interface{}) {
+	if err := j.validateSetNoMetricHostsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"noMetricHosts",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference)SetRequestType(val *string) {
+	if err := j.validateSetRequestTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"requestType",
 		val,
 	)
 }
@@ -466,7 +844,40 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutFill(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutChild(value *DashboardWidgetHostmapDefinitionRequestChild) {
+	if err := d.validatePutChildParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putChild",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutConditionalFormats(value interface{}) {
+	if err := d.validatePutConditionalFormatsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putConditionalFormats",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutEnrichment(value interface{}) {
+	if err := d.validatePutEnrichmentParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putEnrichment",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutFill(value *DashboardWidgetHostmapDefinitionRequestFill) {
 	if err := d.validatePutFillParameters(value); err != nil {
 		panic(err)
 	}
@@ -477,7 +888,40 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutFi
 	)
 }
 
-func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutSize(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutGroupBy(value interface{}) {
+	if err := d.validatePutGroupByParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putGroupBy",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutProjection(value *DashboardWidgetHostmapDefinitionRequestProjection) {
+	if err := d.validatePutProjectionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putProjection",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutQuery(value *DashboardWidgetHostmapDefinitionRequestQuery) {
+	if err := d.validatePutQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putQuery",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutSize(value *DashboardWidgetHostmapDefinitionRequestSize) {
 	if err := d.validatePutSizeParameters(value); err != nil {
 		panic(err)
 	}
@@ -485,6 +929,41 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutSi
 		d,
 		"putSize",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) PutStyle(value *DashboardWidgetHostmapDefinitionRequestStyle) {
+	if err := d.validatePutStyleParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putStyle",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetChild() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetChild",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetConditionalFormats() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetConditionalFormats",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetEnrichment() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetEnrichment",
+		nil, // no parameters
 	)
 }
 
@@ -496,10 +975,90 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) Reset
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetFilter() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFilter",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetGroupBy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetGroupBy",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetLimit() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLimit",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetNodeType() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetNodeType",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetNoGroupHosts() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetNoGroupHosts",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetNoMetricHosts() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetNoMetricHosts",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetProjection() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProjection",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetRequestType() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetRequestType",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetSize() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetSize",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestOutputReference) ResetStyle() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStyle",
 		nil, // no parameters
 	)
 }

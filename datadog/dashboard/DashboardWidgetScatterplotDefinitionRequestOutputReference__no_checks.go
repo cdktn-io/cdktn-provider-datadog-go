@@ -51,11 +51,11 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) v
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutXParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutXParameters(value *DashboardWidgetScatterplotDefinitionRequestX) error {
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutYParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) validatePutYParameters(value *DashboardWidgetScatterplotDefinitionRequestY) error {
 	return nil
 }
 

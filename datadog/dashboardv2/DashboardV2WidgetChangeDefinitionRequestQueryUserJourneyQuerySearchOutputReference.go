@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -37,7 +37,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputRe
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearch
 	SetInternalValue(val *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearch)
-	JoinKeys() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference
+	JoinKeys() DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference
 	JoinKeysInput() *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeys
 	NodeObjects() *string
 	SetNodeObjects(val *string)
@@ -187,8 +187,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference) JoinKeys() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference) JoinKeys() DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference {
+	var returns DashboardV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference
 	_jsii_.Get(
 		j,
 		"joinKeys",

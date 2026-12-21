@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type PowerpackWidgetHostmapDefinitionRequestOutputReference interface {
 	Fqn() *string
 	InternalValue() *PowerpackWidgetHostmapDefinitionRequest
 	SetInternalValue(val *PowerpackWidgetHostmapDefinitionRequest)
-	Size() PowerpackWidgetHostmapDefinitionRequestSizeList
+	Size() PowerpackWidgetHostmapDefinitionRequestFillList
 	SizeInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -157,8 +157,8 @@ func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestOutputReference) Size() PowerpackWidgetHostmapDefinitionRequestSizeList {
-	var returns PowerpackWidgetHostmapDefinitionRequestSizeList
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestOutputReference) Size() PowerpackWidgetHostmapDefinitionRequestFillList {
+	var returns PowerpackWidgetHostmapDefinitionRequestFillList
 	_jsii_.Get(
 		j,
 		"size",

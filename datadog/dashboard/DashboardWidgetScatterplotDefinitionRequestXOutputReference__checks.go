@@ -104,6 +104,37 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutFormulaParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetScatterplotDefinitionRequestXFormula:
+		value := value.(*[]*DashboardWidgetScatterplotDefinitionRequestXFormula)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetScatterplotDefinitionRequestXFormula:
+		value_ := value.([]*DashboardWidgetScatterplotDefinitionRequestXFormula)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetScatterplotDefinitionRequestXFormula; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutLogQueryParameters(value *DashboardWidgetScatterplotDefinitionRequestXLogQuery) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -121,6 +152,37 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	}
 	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutQueryParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetScatterplotDefinitionRequestXQuery:
+		value := value.(*[]*DashboardWidgetScatterplotDefinitionRequestXQuery)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetScatterplotDefinitionRequestXQuery:
+		value_ := value.([]*DashboardWidgetScatterplotDefinitionRequestXQuery)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetScatterplotDefinitionRequestXQuery; received %#v (a %T)", value, value)
+		}
 	}
 
 	return nil
@@ -229,25 +291,9 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validateSetInternalValueParameters(val interface{}) error {
-	switch val.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *DashboardWidgetScatterplotDefinitionRequestX:
-		val := val.(*DashboardWidgetScatterplotDefinitionRequestX)
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	case DashboardWidgetScatterplotDefinitionRequestX:
-		val_ := val.(DashboardWidgetScatterplotDefinitionRequestX)
-		val := &val_
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: cdktn.IResolvable, *DashboardWidgetScatterplotDefinitionRequestX; received %#v (a %T)", val, val)
-		}
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validateSetInternalValueParameters(val *DashboardWidgetScatterplotDefinitionRequestX) error {
+	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+		return err
 	}
 
 	return nil
@@ -277,21 +323,13 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
-func validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")
 	}
 
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
-	}
-
-	if complexObjectIndex == nil {
-		return fmt.Errorf("parameter complexObjectIndex is required, but nil was provided")
-	}
-
-	if complexObjectIsFromSet == nil {
-		return fmt.Errorf("parameter complexObjectIsFromSet is required, but nil was provided")
 	}
 
 	return nil

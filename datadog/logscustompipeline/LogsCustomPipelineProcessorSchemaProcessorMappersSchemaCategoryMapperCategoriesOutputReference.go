@@ -5,9 +5,9 @@ package logscustompipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustompipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustompipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCatego
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Filter() LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference
+	Filter() LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference
 	FilterInput() *LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter
 	// Experimental.
 	Fqn() *string
@@ -118,8 +118,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCatego
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesOutputReference) Filter() LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference {
-	var returns LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesOutputReference) Filter() LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference {
+	var returns LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference
 	_jsii_.Get(
 		j,
 		"filter",

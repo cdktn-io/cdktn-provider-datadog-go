@@ -182,25 +182,17 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetInternalValueParameters(val interface{}) error {
-	switch val.(type) {
-	case cdktn.IResolvable:
-		// ok
-	case *DashboardWidgetTopologyMapDefinitionRequestQuery:
-		val := val.(*DashboardWidgetTopologyMapDefinitionRequestQuery)
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	case DashboardWidgetTopologyMapDefinitionRequestQuery:
-		val_ := val.(DashboardWidgetTopologyMapDefinitionRequestQuery)
-		val := &val_
-		if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
-			return err
-		}
-	default:
-		if !_jsii_.IsAnonymousProxy(val) {
-			return fmt.Errorf("parameter val must be one of the allowed types: cdktn.IResolvable, *DashboardWidgetTopologyMapDefinitionRequestQuery; received %#v (a %T)", val, val)
-		}
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetInternalValueParameters(val *DashboardWidgetTopologyMapDefinitionRequestQuery) error {
+	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetQueryStringParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil
@@ -230,21 +222,13 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	return nil
 }
 
-func validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")
 	}
 
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
-	}
-
-	if complexObjectIndex == nil {
-		return fmt.Errorf("parameter complexObjectIndex is required, but nil was provided")
-	}
-
-	if complexObjectIsFromSet == nil {
-		return fmt.Errorf("parameter complexObjectIsFromSet is required, but nil was provided")
 	}
 
 	return nil

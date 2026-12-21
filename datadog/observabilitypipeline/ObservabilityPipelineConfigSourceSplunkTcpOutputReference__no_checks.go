@@ -71,6 +71,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) va
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) validateSetMaxConnectionDurationSecsParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

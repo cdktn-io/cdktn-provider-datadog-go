@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetRunWorkflowDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetRunWorkflowDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

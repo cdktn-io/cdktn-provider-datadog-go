@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type DashboardWidgetScatterplotDefinitionRequestXOutputReference interface {
 	Aggregator() *string
 	SetAggregator(val *string)
 	AggregatorInput() *string
-	ApmQuery() DashboardWidgetScatterplotDefinitionRequestXApmQueryOutputReference
+	ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardWidgetScatterplotDefinitionRequestXApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -33,20 +33,24 @@ type DashboardWidgetScatterplotDefinitionRequestXOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
+	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
-	InternalValue() interface{}
-	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetScatterplotDefinitionRequestXLogQueryOutputReference
+	InternalValue() *DashboardWidgetScatterplotDefinitionRequestX
+	SetInternalValue(val *DashboardWidgetScatterplotDefinitionRequestX)
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetScatterplotDefinitionRequestXLogQuery
-	ProcessQuery() DashboardWidgetScatterplotDefinitionRequestXProcessQueryOutputReference
+	ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardWidgetScatterplotDefinitionRequestXProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	RumQuery() DashboardWidgetScatterplotDefinitionRequestXRumQueryOutputReference
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
+	QueryInput() interface{}
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetScatterplotDefinitionRequestXRumQuery
-	SecurityQuery() DashboardWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference
+	SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardWidgetScatterplotDefinitionRequestXSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -81,15 +85,19 @@ type DashboardWidgetScatterplotDefinitionRequestXOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApmQuery(value *DashboardWidgetScatterplotDefinitionRequestXApmQuery)
+	PutFormula(value interface{})
 	PutLogQuery(value *DashboardWidgetScatterplotDefinitionRequestXLogQuery)
 	PutProcessQuery(value *DashboardWidgetScatterplotDefinitionRequestXProcessQuery)
+	PutQuery(value interface{})
 	PutRumQuery(value *DashboardWidgetScatterplotDefinitionRequestXRumQuery)
 	PutSecurityQuery(value *DashboardWidgetScatterplotDefinitionRequestXSecurityQuery)
 	ResetAggregator()
 	ResetApmQuery()
+	ResetFormula()
 	ResetLogQuery()
 	ResetProcessQuery()
 	ResetQ()
+	ResetQuery()
 	ResetRumQuery()
 	ResetSecurityQuery()
 	// Produce the Token's value at resolution time.
@@ -127,8 +135,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ApmQuery() DashboardWidgetScatterplotDefinitionRequestXApmQueryOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionRequestXApmQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ApmQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -177,6 +185,26 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
+	_jsii_.Get(
+		j,
+		"formula",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) FormulaInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"formulaInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -187,8 +215,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) InternalValue() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) InternalValue() *DashboardWidgetScatterplotDefinitionRequestX {
+	var returns *DashboardWidgetScatterplotDefinitionRequestX
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -197,8 +225,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) LogQuery() DashboardWidgetScatterplotDefinitionRequestXLogQueryOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionRequestXLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -217,8 +245,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ProcessQuery() DashboardWidgetScatterplotDefinitionRequestXProcessQueryOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionRequestXProcessQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ProcessQuery() DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -257,8 +285,28 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) RumQuery() DashboardWidgetScatterplotDefinitionRequestXRumQueryOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionRequestXRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
+	_jsii_.Get(
+		j,
+		"query",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) QueryInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"queryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -277,8 +325,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) SecurityQuery() DashboardWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) SecurityQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -318,29 +366,29 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 }
 
 
-func NewDashboardWidgetScatterplotDefinitionRequestXOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetScatterplotDefinitionRequestXOutputReference {
+func NewDashboardWidgetScatterplotDefinitionRequestXOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetScatterplotDefinitionRequestXOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
+	if err := validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetScatterplotDefinitionRequestXOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetScatterplotDefinitionRequestXOutputReference_Override(d DashboardWidgetScatterplotDefinitionRequestXOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
+func NewDashboardWidgetScatterplotDefinitionRequestXOutputReference_Override(d DashboardWidgetScatterplotDefinitionRequestXOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetScatterplotDefinitionRequestXOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		d,
 	)
 }
@@ -378,7 +426,7 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference)S
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference)SetInternalValue(val interface{}) {
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference)SetInternalValue(val *DashboardWidgetScatterplotDefinitionRequestX) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
@@ -619,6 +667,17 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) PutFormula(value interface{}) {
+	if err := d.validatePutFormulaParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putFormula",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) PutLogQuery(value *DashboardWidgetScatterplotDefinitionRequestXLogQuery) {
 	if err := d.validatePutLogQueryParameters(value); err != nil {
 		panic(err)
@@ -637,6 +696,17 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	_jsii_.InvokeVoid(
 		d,
 		"putProcessQuery",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) PutQuery(value interface{}) {
+	if err := d.validatePutQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putQuery",
 		[]interface{}{value},
 	)
 }
@@ -679,6 +749,14 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ResetFormula() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFormula",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ResetLogQuery() {
 	_jsii_.InvokeVoid(
 		d,
@@ -699,6 +777,14 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	_jsii_.InvokeVoid(
 		d,
 		"resetQ",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) ResetQuery() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetQuery",
 		nil, // no parameters
 	)
 }

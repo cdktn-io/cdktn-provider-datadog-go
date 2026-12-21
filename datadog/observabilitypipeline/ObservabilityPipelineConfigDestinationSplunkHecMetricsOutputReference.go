@@ -5,15 +5,15 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference interface {
 	cdktn.ComplexObject
-	Buffer() ObservabilityPipelineConfigDestinationSplunkHecMetricsBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -60,7 +60,7 @@ type ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference inter
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationSplunkHecMetricsTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	TokenKey() *string
 	SetTokenKey(val *string)
@@ -115,8 +115,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputRefer
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference) Buffer() ObservabilityPipelineConfigDestinationSplunkHecMetricsBufferList {
-	var returns ObservabilityPipelineConfigDestinationSplunkHecMetricsBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -325,8 +325,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputR
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference) Tls() ObservabilityPipelineConfigDestinationSplunkHecMetricsTlsList {
-	var returns ObservabilityPipelineConfigDestinationSplunkHecMetricsTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

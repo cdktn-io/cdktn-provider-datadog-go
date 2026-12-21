@@ -5,15 +5,15 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogActionConnectionCloudflareOutputReference interface {
 	cdktn.ComplexObject
-	ApiToken() DataDatadogActionConnectionCloudflareApiTokenOutputReference
+	ApiToken() DataDatadogActionConnectionGitlabApiKeyOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -81,8 +81,8 @@ type jsiiProxy_DataDatadogActionConnectionCloudflareOutputReference struct {
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DataDatadogActionConnectionCloudflareOutputReference) ApiToken() DataDatadogActionConnectionCloudflareApiTokenOutputReference {
-	var returns DataDatadogActionConnectionCloudflareApiTokenOutputReference
+func (j *jsiiProxy_DataDatadogActionConnectionCloudflareOutputReference) ApiToken() DataDatadogActionConnectionGitlabApiKeyOutputReference {
+	var returns DataDatadogActionConnectionGitlabApiKeyOutputReference
 	_jsii_.Get(
 		j,
 		"apiToken",

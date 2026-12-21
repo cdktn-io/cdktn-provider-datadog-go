@@ -63,6 +63,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) valida
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutAzureDataExplorerParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutAzureStorageParameters(value interface{}) error {
 	return nil
 }
@@ -88,6 +92,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) valida
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutDatadogMetricsParameters(value interface{}) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutDatadogTracesParameters(value interface{}) error {
 	return nil
 }
 
@@ -124,6 +132,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) valida
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutOpensearchParameters(value interface{}) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutOpentelemetryParameters(value interface{}) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationOutputReference) validatePutPrometheusRemoteWriteParameters(value interface{}) error {
 	return nil
 }
 

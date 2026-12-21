@@ -7,6 +7,10 @@ package oncallescalationpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OnCallEscalationPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnCallEscalationPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OnCallEscalationPolicy) validateGetStringMapAttributeParamete
 }
 
 func (o *jsiiProxy_OnCallEscalationPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OnCallEscalationPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

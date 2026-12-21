@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -37,7 +37,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputRe
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearch
 	SetInternalValue(val *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearch)
-	JoinKeys() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference
+	JoinKeys() PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference
 	JoinKeysInput() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeys
 	NodeObjects() *string
 	SetNodeObjects(val *string)
@@ -187,8 +187,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference) JoinKeys() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchJoinKeysOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference) JoinKeys() PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference {
+	var returns PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryJoinKeysOutputReference
 	_jsii_.Get(
 		j,
 		"joinKeys",

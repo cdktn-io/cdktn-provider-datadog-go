@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutp
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery
 	SetInternalValue(val *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery)
-	MetricQuery() PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference
+	MetricQuery() PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	MetricQueryInput() *PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -132,8 +132,8 @@ func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHist
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutputReference) MetricQuery() PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference {
-	var returns PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutputReference) MetricQuery() PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	_jsii_.Get(
 		j,
 		"metricQuery",

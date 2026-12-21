@@ -5,14 +5,16 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference interface {
 	cdktn.ComplexObject
+	AggregationTiming() ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList
+	AggregationTimingInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -70,6 +72,8 @@ type ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference 
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAggregationTiming(value interface{})
+	ResetAggregationTiming()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -83,6 +87,26 @@ type ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference 
 // The jsii proxy struct for ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference
 type jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) AggregationTiming() ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList
+	_jsii_.Get(
+		j,
+		"aggregationTiming",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) AggregationTimingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"aggregationTimingInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) ComplexObjectIndex() interface{} {
@@ -484,6 +508,25 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOu
 	)
 
 	return returns
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) PutAggregationTiming(value interface{}) {
+	if err := o.validatePutAggregationTimingParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putAggregationTiming",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) ResetAggregationTiming() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetAggregationTiming",
+		nil, // no parameters
+	)
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

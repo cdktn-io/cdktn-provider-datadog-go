@@ -75,6 +75,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) validateSetPasswordKeyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) validateSetSessionNameParameters(val *string) error {
 	return nil
 }
@@ -88,6 +92,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOut
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference) validateSetUsernameKeyParameters(val *string) error {
 	return nil
 }
 

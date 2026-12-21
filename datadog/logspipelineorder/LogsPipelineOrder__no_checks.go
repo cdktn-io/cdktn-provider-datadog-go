@@ -7,6 +7,10 @@ package logspipelineorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsPipelineOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsPipelineOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsPipelineOrder) validateGetStringMapAttributeParameters(te
 }
 
 func (l *jsiiProxy_LogsPipelineOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsPipelineOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -108,6 +116,10 @@ func (j *jsiiProxy_LogsPipelineOrder) validateSetCountParameters(val interface{}
 }
 
 func (j *jsiiProxy_LogsPipelineOrder) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_LogsPipelineOrder) validateSetIgnoreUnlistedPipelinesParameters(val interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package authnmapping
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AuthnMapping) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AuthnMapping) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AuthnMapping) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (a *jsiiProxy_AuthnMapping) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AuthnMapping) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

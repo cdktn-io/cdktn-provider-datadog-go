@@ -24,11 +24,15 @@ type IntegrationAwsAccountCcmConfigConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Unique Datadog ID of the AWS Account Integration Config.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
 	AwsAccountConfigId *string `field:"required" json:"awsAccountConfigId" yaml:"awsAccountConfigId"`
 	// ccm_config block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
 	CcmConfig *IntegrationAwsAccountCcmConfigCcmConfig `field:"optional" json:"ccmConfig" yaml:"ccmConfig"`
+	// ID of the Legacy CUR cloud account (the `id` of its `datadog_aws_cur_config` resource) to migrate to this CUR 2.0 configuration. Only used when the resource is created: Datadog copies the account's history and archives the Legacy CUR account when the migration completes. Changing it later has no effect. Value must be at least 1.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#migrate_from_cloud_account_id IntegrationAwsAccountCcmConfig#migrate_from_cloud_account_id}
+	MigrateFromCloudAccountId *float64 `field:"optional" json:"migrateFromCloudAccountId" yaml:"migrateFromCloudAccountId"`
 }
 

@@ -7,6 +7,10 @@ package agentlessscanningazurescanoptions
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AgentlessScanningAzureScanOptions) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentlessScanningAzureScanOptions) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AgentlessScanningAzureScanOptions) validateGetStringMapAttrib
 }
 
 func (a *jsiiProxy_AgentlessScanningAzureScanOptions) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentlessScanningAzureScanOptions) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

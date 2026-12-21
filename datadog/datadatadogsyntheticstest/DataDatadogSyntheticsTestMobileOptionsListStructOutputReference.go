@@ -5,9 +5,9 @@ package datadatadogsyntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogsyntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogsyntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,7 +15,7 @@ type DataDatadogSyntheticsTestMobileOptionsListStructOutputReference interface {
 	cdktn.ComplexObject
 	AllowApplicationCrash() cdktn.IResolvable
 	Bindings() DataDatadogSyntheticsTestMobileOptionsListBindingsList
-	Ci() DataDatadogSyntheticsTestMobileOptionsListCiList
+	Ci() DataDatadogSyntheticsTestOptionsListCiList
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -41,12 +41,12 @@ type DataDatadogSyntheticsTestMobileOptionsListStructOutputReference interface {
 	MinFailureDuration() *float64
 	MobileApplication() DataDatadogSyntheticsTestMobileOptionsListMobileApplicationList
 	MonitorName() *string
-	MonitorOptions() DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsList
+	MonitorOptions() DataDatadogSyntheticsTestOptionsListMonitorOptionsList
 	MonitorPriority() *float64
 	NoScreenshot() cdktn.IResolvable
 	RestrictedRoles() *[]*string
-	Retry() DataDatadogSyntheticsTestMobileOptionsListRetryList
-	Scheduling() DataDatadogSyntheticsTestMobileOptionsListSchedulingList
+	Retry() DataDatadogSyntheticsTestOptionsListRetryList
+	Scheduling() DataDatadogSyntheticsTestOptionsListSchedulingList
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -115,8 +115,8 @@ func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Ci() DataDatadogSyntheticsTestMobileOptionsListCiList {
-	var returns DataDatadogSyntheticsTestMobileOptionsListCiList
+func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Ci() DataDatadogSyntheticsTestOptionsListCiList {
+	var returns DataDatadogSyntheticsTestOptionsListCiList
 	_jsii_.Get(
 		j,
 		"ci",
@@ -235,8 +235,8 @@ func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) MonitorOptions() DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsList {
-	var returns DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsList
+func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) MonitorOptions() DataDatadogSyntheticsTestOptionsListMonitorOptionsList {
+	var returns DataDatadogSyntheticsTestOptionsListMonitorOptionsList
 	_jsii_.Get(
 		j,
 		"monitorOptions",
@@ -275,8 +275,8 @@ func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Retry() DataDatadogSyntheticsTestMobileOptionsListRetryList {
-	var returns DataDatadogSyntheticsTestMobileOptionsListRetryList
+func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Retry() DataDatadogSyntheticsTestOptionsListRetryList {
+	var returns DataDatadogSyntheticsTestOptionsListRetryList
 	_jsii_.Get(
 		j,
 		"retry",
@@ -285,8 +285,8 @@ func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Scheduling() DataDatadogSyntheticsTestMobileOptionsListSchedulingList {
-	var returns DataDatadogSyntheticsTestMobileOptionsListSchedulingList
+func (j *jsiiProxy_DataDatadogSyntheticsTestMobileOptionsListStructOutputReference) Scheduling() DataDatadogSyntheticsTestOptionsListSchedulingList {
+	var returns DataDatadogSyntheticsTestOptionsListSchedulingList
 	_jsii_.Get(
 		j,
 		"scheduling",

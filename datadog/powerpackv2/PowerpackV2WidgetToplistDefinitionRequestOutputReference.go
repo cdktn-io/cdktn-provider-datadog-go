@@ -5,17 +5,17 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetToplistDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetToplistDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetToplistDefinitionRequestApmQuery
-	AuditQuery() PowerpackV2WidgetToplistDefinitionRequestAuditQueryOutputReference
+	AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *PowerpackV2WidgetToplistDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -27,35 +27,35 @@ type PowerpackV2WidgetToplistDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() PowerpackV2WidgetToplistDefinitionRequestConditionalFormatsList
+	ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetToplistDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackV2WidgetToplistDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetToplistDefinitionRequestLogQuery
-	ProcessQuery() PowerpackV2WidgetToplistDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetToplistDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetToplistDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetToplistDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetToplistDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetToplistDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetToplistDefinitionRequestSecurityQuery
 	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetToplistDefinitionRequestSort
-	Style() PowerpackV2WidgetToplistDefinitionRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetToplistDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -127,8 +127,8 @@ type jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference struct {
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetToplistDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -147,8 +147,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Apm
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetToplistDefinitionRequestAuditQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) AuditQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -187,8 +187,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Com
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ConditionalFormats() PowerpackV2WidgetToplistDefinitionRequestConditionalFormatsList {
-	var returns PowerpackV2WidgetToplistDefinitionRequestConditionalFormatsList
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -217,8 +217,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Cre
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Formula() PowerpackV2WidgetToplistDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetToplistDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -257,8 +257,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Int
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetToplistDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Log
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetToplistDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -317,8 +317,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) QIn
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Query() PowerpackV2WidgetToplistDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetToplistDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -337,8 +337,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Que
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetToplistDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -357,8 +357,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Rum
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetToplistDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -397,8 +397,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Sor
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Style() PowerpackV2WidgetToplistDefinitionRequestStyleOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

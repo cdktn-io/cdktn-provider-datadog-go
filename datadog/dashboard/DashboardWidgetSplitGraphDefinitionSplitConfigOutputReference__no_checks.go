@@ -51,7 +51,7 @@ func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) validatePutSplitDimensionsParameters(value *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions) error {
+func (d *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigOutputReference) validatePutSplitDimensionsParameters(value interface{}) error {
 	return nil
 }
 

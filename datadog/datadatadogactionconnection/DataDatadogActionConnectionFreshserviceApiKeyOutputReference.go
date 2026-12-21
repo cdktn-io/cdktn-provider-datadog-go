@@ -5,15 +5,16 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogActionConnectionFreshserviceApiKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiKey() *string
+	ApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -30,6 +31,7 @@ type DataDatadogActionConnectionFreshserviceApiKeyOutputReference interface {
 	// Experimental.
 	CreationStack() *[]*string
 	Domain() *string
+	DomainAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
@@ -91,6 +93,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionFreshserviceApiKeyOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogActionConnectionFreshserviceApiKeyOutputReference) ApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatadogActionConnectionFreshserviceApiKeyOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -126,6 +138,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionFreshserviceApiKeyOutputReference)
 	_jsii_.Get(
 		j,
 		"domain",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionFreshserviceApiKeyOutputReference) DomainAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"domainAwsSecretsManager",
 		&returns,
 	)
 	return returns

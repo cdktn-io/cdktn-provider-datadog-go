@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference
+	ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,28 +30,28 @@ type DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference int
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList
+	Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequest
 	SetInternalValue(val *DashboardV2WidgetWildcardDefinitionRequestTreemapRequest)
-	LogQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference
+	LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestLogQuery
-	ProcessQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference
+	ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestQueryList
+	Query() DashboardV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference
+	RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestRumQuery
-	SecurityQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQuery
-	Sort() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference
+	Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSort
-	Style() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference
+	Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardV2WidgetWildcardDefinitionRequestTreemapRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -119,8 +119,8 @@ type jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputRef
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ApmQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -169,8 +169,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Formula() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -209,8 +209,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) LogQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ProcessQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -269,8 +269,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Query() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestQueryList {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestQueryList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Query() DashboardV2WidgetChangeDefinitionRequestQueryList {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -289,8 +289,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) RumQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) SecurityQuery() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -329,8 +329,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Sort() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -349,8 +349,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Style() DashboardV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

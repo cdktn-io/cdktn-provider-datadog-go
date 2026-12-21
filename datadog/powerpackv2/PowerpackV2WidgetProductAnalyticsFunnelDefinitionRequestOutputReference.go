@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference int
 	ComparisonSegments() *[]*string
 	SetComparisonSegments(val *[]*string)
 	ComparisonSegmentsInput() *[]*string
-	ComparisonTime() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference
+	ComparisonTime() PowerpackV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference
 	ComparisonTimeInput() *PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTime
 	// the index of the complex object in a list.
 	// Experimental.
@@ -113,8 +113,8 @@ func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference) ComparisonTime() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference {
-	var returns PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference) ComparisonTime() PowerpackV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference {
+	var returns PowerpackV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference
 	_jsii_.Get(
 		j,
 		"comparisonTime",

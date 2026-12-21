@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference inte
 	ApiKeyKey() *string
 	SetApiKeyKey(val *string)
 	ApiKeyKeyInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationDatadogLogsRoutesBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -40,6 +40,9 @@ type ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference inte
 	IncludeInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	Name() *string
+	SetName(val *string)
+	NameInput() *string
 	RouteId() *string
 	SetRouteId(val *string)
 	RouteIdInput() *string
@@ -80,6 +83,7 @@ type ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference inte
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutBuffer(value interface{})
 	ResetBuffer()
+	ResetName()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -115,8 +119,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutput
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference) Buffer() ObservabilityPipelineConfigDestinationDatadogLogsRoutesBufferList {
-	var returns ObservabilityPipelineConfigDestinationDatadogLogsRoutesBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -200,6 +204,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutput
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference) Name() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"name",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference) NameInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"nameInput",
 		&returns,
 	)
 	return returns
@@ -344,6 +368,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutput
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference)SetName(val *string) {
+	if err := j.validateSetNameParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"name",
 		val,
 	)
 }
@@ -593,6 +628,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutput
 	_jsii_.InvokeVoid(
 		o,
 		"resetBuffer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference) ResetName() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetName",
 		nil, // no parameters
 	)
 }

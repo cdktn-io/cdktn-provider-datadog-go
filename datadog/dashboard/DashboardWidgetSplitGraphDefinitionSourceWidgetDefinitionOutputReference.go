@@ -5,15 +5,15 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference interface {
 	cdktn.ComplexObject
-	ChangeDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionChangeDefinitionOutputReference
+	ChangeDefinition() DashboardWidgetChangeDefinitionOutputReference
 	ChangeDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionChangeDefinition
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,17 +32,17 @@ type DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference in
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
-	GeomapDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionGeomapDefinitionOutputReference
+	GeomapDefinition() DashboardWidgetGeomapDefinitionOutputReference
 	GeomapDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionGeomapDefinition
 	InternalValue() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinition
 	SetInternalValue(val *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinition)
-	QueryTableDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryTableDefinitionOutputReference
+	QueryTableDefinition() DashboardWidgetQueryTableDefinitionOutputReference
 	QueryTableDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryTableDefinition
-	QueryValueDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryValueDefinitionOutputReference
+	QueryValueDefinition() DashboardWidgetQueryValueDefinitionOutputReference
 	QueryValueDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryValueDefinition
-	ScatterplotDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionScatterplotDefinitionOutputReference
+	ScatterplotDefinition() DashboardWidgetScatterplotDefinitionOutputReference
 	ScatterplotDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionScatterplotDefinition
-	SunburstDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionSunburstDefinitionOutputReference
+	SunburstDefinition() DashboardWidgetSunburstDefinitionOutputReference
 	SunburstDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionSunburstDefinition
 	// Experimental.
 	TerraformAttribute() *string
@@ -52,11 +52,11 @@ type DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference in
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TimeseriesDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTimeseriesDefinitionOutputReference
+	TimeseriesDefinition() DashboardWidgetTimeseriesDefinitionOutputReference
 	TimeseriesDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTimeseriesDefinition
-	ToplistDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionToplistDefinitionOutputReference
+	ToplistDefinition() DashboardWidgetToplistDefinitionOutputReference
 	ToplistDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionToplistDefinition
-	TreemapDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTreemapDefinitionOutputReference
+	TreemapDefinition() DashboardWidgetTreemapDefinitionOutputReference
 	TreemapDefinitionInput() *DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTreemapDefinition
 	// Experimental.
 	ComputeFqn() *string
@@ -115,8 +115,8 @@ type jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputRe
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ChangeDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionChangeDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionChangeDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ChangeDefinition() DashboardWidgetChangeDefinitionOutputReference {
+	var returns DashboardWidgetChangeDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"changeDefinition",
@@ -175,8 +175,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) GeomapDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionGeomapDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionGeomapDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) GeomapDefinition() DashboardWidgetGeomapDefinitionOutputReference {
+	var returns DashboardWidgetGeomapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"geomapDefinition",
@@ -205,8 +205,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) QueryTableDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryTableDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryTableDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) QueryTableDefinition() DashboardWidgetQueryTableDefinitionOutputReference {
+	var returns DashboardWidgetQueryTableDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"queryTableDefinition",
@@ -225,8 +225,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) QueryValueDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryValueDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionQueryValueDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) QueryValueDefinition() DashboardWidgetQueryValueDefinitionOutputReference {
+	var returns DashboardWidgetQueryValueDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"queryValueDefinition",
@@ -245,8 +245,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ScatterplotDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionScatterplotDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionScatterplotDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ScatterplotDefinition() DashboardWidgetScatterplotDefinitionOutputReference {
+	var returns DashboardWidgetScatterplotDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"scatterplotDefinition",
@@ -265,8 +265,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) SunburstDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionSunburstDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionSunburstDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) SunburstDefinition() DashboardWidgetSunburstDefinitionOutputReference {
+	var returns DashboardWidgetSunburstDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"sunburstDefinition",
@@ -305,8 +305,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) TimeseriesDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTimeseriesDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTimeseriesDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) TimeseriesDefinition() DashboardWidgetTimeseriesDefinitionOutputReference {
+	var returns DashboardWidgetTimeseriesDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"timeseriesDefinition",
@@ -325,8 +325,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ToplistDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionToplistDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionToplistDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) ToplistDefinition() DashboardWidgetToplistDefinitionOutputReference {
+	var returns DashboardWidgetToplistDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"toplistDefinition",
@@ -345,8 +345,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) TreemapDefinition() DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTreemapDefinitionOutputReference {
-	var returns DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTreemapDefinitionOutputReference
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionOutputReference) TreemapDefinition() DashboardWidgetTreemapDefinitionOutputReference {
+	var returns DashboardWidgetTreemapDefinitionOutputReference
 	_jsii_.Get(
 		j,
 		"treemapDefinition",

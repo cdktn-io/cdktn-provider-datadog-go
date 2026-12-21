@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -36,8 +36,11 @@ type DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference interface {
 	FiltersInput() *[]*string
 	// Experimental.
 	Fqn() *string
-	InternalValue() interface{}
-	SetInternalValue(val interface{})
+	InternalValue() *DashboardWidgetTopologyMapDefinitionRequestQuery
+	SetInternalValue(val *DashboardWidgetTopologyMapDefinitionRequestQuery)
+	QueryString() *string
+	SetQueryString(val *string)
+	QueryStringInput() *string
 	Service() *string
 	SetService(val *string)
 	ServiceInput() *string
@@ -73,6 +76,7 @@ type DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetQueryString()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -168,11 +172,31 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) InternalValue() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) InternalValue() *DashboardWidgetTopologyMapDefinitionRequestQuery {
+	var returns *DashboardWidgetTopologyMapDefinitionRequestQuery
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) QueryString() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"queryString",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) QueryStringInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"queryStringInput",
 		&returns,
 	)
 	return returns
@@ -219,29 +243,29 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 }
 
 
-func NewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference {
+func NewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
+	if err := validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReference_Override(d DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
+func NewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReference_Override(d DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		d,
 	)
 }
@@ -290,13 +314,24 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference)SetInternalValue(val interface{}) {
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference)SetInternalValue(val *DashboardWidgetTopologyMapDefinitionRequestQuery) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference)SetQueryString(val *string) {
+	if err := j.validateSetQueryStringParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"queryString",
 		val,
 	)
 }
@@ -518,6 +553,14 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	)
 
 	return returns
+}
+
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) ResetQueryString() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetQueryString",
+		nil, // no parameters
+	)
 }
 
 func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

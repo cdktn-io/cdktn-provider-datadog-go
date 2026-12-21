@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,12 +38,17 @@ type MonitorVariablesDataJobsQueryOutputReference interface {
 	JobType() *string
 	SetJobType(val *string)
 	JobTypeInput() *string
+	MonitorOptions() MonitorVariablesDataJobsQueryMonitorOptionsOutputReference
+	MonitorOptionsInput() *MonitorVariablesDataJobsQueryMonitorOptions
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
 	QueryDialect() *string
 	SetQueryDialect(val *string)
 	QueryDialectInput() *string
+	RunFilter() *string
+	SetRunFilter(val *string)
+	RunFilterInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -76,6 +81,9 @@ type MonitorVariablesDataJobsQueryOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutMonitorOptions(value *MonitorVariablesDataJobsQueryMonitorOptions)
+	ResetMonitorOptions()
+	ResetRunFilter()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -181,6 +189,26 @@ func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) JobTypeInput() 
 	return returns
 }
 
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) MonitorOptions() MonitorVariablesDataJobsQueryMonitorOptionsOutputReference {
+	var returns MonitorVariablesDataJobsQueryMonitorOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"monitorOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) MonitorOptionsInput() *MonitorVariablesDataJobsQueryMonitorOptions {
+	var returns *MonitorVariablesDataJobsQueryMonitorOptions
+	_jsii_.Get(
+		j,
+		"monitorOptionsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -216,6 +244,26 @@ func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) QueryDialectInp
 	_jsii_.Get(
 		j,
 		"queryDialectInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) RunFilter() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runFilter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) RunFilterInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runFilterInput",
 		&returns,
 	)
 	return returns
@@ -342,6 +390,17 @@ func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference)SetQueryDialect(
 	_jsii_.Set(
 		j,
 		"queryDialect",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference)SetRunFilter(val *string) {
+	if err := j.validateSetRunFilterParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"runFilter",
 		val,
 	)
 }
@@ -552,6 +611,33 @@ func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) InterpolationFo
 	)
 
 	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) PutMonitorOptions(value *MonitorVariablesDataJobsQueryMonitorOptions) {
+	if err := m.validatePutMonitorOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putMonitorOptions",
+		[]interface{}{value},
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) ResetMonitorOptions() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetMonitorOptions",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) ResetRunFilter() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetRunFilter",
+		nil, // no parameters
+	)
 }
 
 func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

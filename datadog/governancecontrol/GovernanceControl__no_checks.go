@@ -7,6 +7,10 @@ package governancecontrol
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GovernanceControl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GovernanceControl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GovernanceControl) validateGetStringMapAttributeParameters(te
 }
 
 func (g *jsiiProxy_GovernanceControl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GovernanceControl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

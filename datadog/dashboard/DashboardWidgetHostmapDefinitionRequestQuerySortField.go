@@ -1,0 +1,17 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package dashboard
+
+
+type DashboardWidgetHostmapDefinitionRequestQuerySortField struct {
+	// Name of the field to sort on.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#name Dashboard#name}
+	Name *string `field:"required" json:"name" yaml:"name"`
+	// Sort direction for the field. Valid values are `asc`, `desc`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#order Dashboard#order}
+	Order *string `field:"required" json:"order" yaml:"order"`
+}
+

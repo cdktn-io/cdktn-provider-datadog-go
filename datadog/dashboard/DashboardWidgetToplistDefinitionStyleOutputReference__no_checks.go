@@ -47,7 +47,7 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validat
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validatePutDisplayParameters(value interface{}) error {
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validatePutDisplayParameters(value *DashboardWidgetToplistDefinitionStyleDisplay) error {
 	return nil
 }
 
@@ -63,7 +63,7 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validat
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validateSetInternalValueParameters(val interface{}) error {
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validateSetInternalValueParameters(val *DashboardWidgetToplistDefinitionStyle) error {
 	return nil
 }
 
@@ -83,7 +83,7 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleOutputReference) validat
 	return nil
 }
 
-func validateNewDashboardWidgetToplistDefinitionStyleOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetToplistDefinitionStyleOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }
 

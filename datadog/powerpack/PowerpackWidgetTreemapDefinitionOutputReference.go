@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type PowerpackWidgetTreemapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLinks() PowerpackWidgetTreemapDefinitionCustomLinksList
+	CustomLinks() PowerpackWidgetChangeDefinitionCustomLinkList
 	CustomLinksInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -125,8 +125,8 @@ func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionOutputReference) CreationStac
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionOutputReference) CustomLinks() PowerpackWidgetTreemapDefinitionCustomLinksList {
-	var returns PowerpackWidgetTreemapDefinitionCustomLinksList
+func (j *jsiiProxy_PowerpackWidgetTreemapDefinitionOutputReference) CustomLinks() PowerpackWidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLinks",

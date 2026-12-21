@@ -5,17 +5,17 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetSunburstDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardV2WidgetSunburstDefinitionRequestApmQueryOutputReference
+	ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardV2WidgetSunburstDefinitionRequestApmQuery
-	AuditQuery() DashboardV2WidgetSunburstDefinitionRequestAuditQueryOutputReference
+	AuditQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *DashboardV2WidgetSunburstDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,30 +32,30 @@ type DashboardV2WidgetSunburstDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardV2WidgetSunburstDefinitionRequestFormulaList
+	Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardV2WidgetSunburstDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardV2WidgetSunburstDefinitionRequestLogQuery
-	NetworkQuery() DashboardV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference
+	NetworkQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	NetworkQueryInput() *DashboardV2WidgetSunburstDefinitionRequestNetworkQuery
-	ProcessQuery() DashboardV2WidgetSunburstDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardV2WidgetSunburstDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardV2WidgetSunburstDefinitionRequestQueryList
+	Query() DashboardV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardV2WidgetSunburstDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardV2WidgetSunburstDefinitionRequestRumQuery
-	SecurityQuery() DashboardV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardV2WidgetSunburstDefinitionRequestSecurityQuery
-	Sort() DashboardV2WidgetSunburstDefinitionRequestSortOutputReference
+	Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *DashboardV2WidgetSunburstDefinitionRequestSort
-	Style() DashboardV2WidgetSunburstDefinitionRequestStyleOutputReference
+	Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardV2WidgetSunburstDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -127,8 +127,8 @@ type jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) ApmQuery() DashboardV2WidgetSunburstDefinitionRequestApmQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -147,8 +147,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) AuditQuery() DashboardV2WidgetSunburstDefinitionRequestAuditQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) AuditQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -197,8 +197,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Formula() DashboardV2WidgetSunburstDefinitionRequestFormulaList {
-	var returns DashboardV2WidgetSunburstDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -237,8 +237,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetSunburstDefinitionRequestLogQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -257,8 +257,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) NetworkQuery() DashboardV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestNetworkQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) NetworkQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"networkQuery",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Ne
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) ProcessQuery() DashboardV2WidgetSunburstDefinitionRequestProcessQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -317,8 +317,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Query() DashboardV2WidgetSunburstDefinitionRequestQueryList {
-	var returns DashboardV2WidgetSunburstDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Query() DashboardV2WidgetChangeDefinitionRequestQueryList {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -337,8 +337,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetSunburstDefinitionRequestRumQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -357,8 +357,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -377,8 +377,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Se
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Sort() DashboardV2WidgetSunburstDefinitionRequestSortOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestSortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -397,8 +397,8 @@ func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) So
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Style() DashboardV2WidgetSunburstDefinitionRequestStyleOutputReference {
-	var returns DashboardV2WidgetSunburstDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_DashboardV2WidgetSunburstDefinitionRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

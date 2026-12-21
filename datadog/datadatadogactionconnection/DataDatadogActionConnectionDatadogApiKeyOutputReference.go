@@ -5,16 +5,18 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogActionConnectionDatadogApiKeyOutputReference interface {
 	cdktn.ComplexObject
 	ApiKey() *string
+	ApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	AppKey() *string
+	AppKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -31,11 +33,13 @@ type DataDatadogActionConnectionDatadogApiKeyOutputReference interface {
 	// Experimental.
 	CreationStack() *[]*string
 	Datacenter() *string
+	DatacenterAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Subdomain() *string
+	SubdomainAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -93,11 +97,31 @@ func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) ApiK
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) ApiKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) AppKey() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"appKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) AppKeyAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"appKeyAwsSecretsManager",
 		&returns,
 	)
 	return returns
@@ -143,6 +167,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) Data
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) DatacenterAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"datacenterAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -168,6 +202,16 @@ func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) Subd
 	_jsii_.Get(
 		j,
 		"subdomain",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnectionDatadogApiKeyOutputReference) SubdomainAwsSecretsManager() DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"subdomainAwsSecretsManager",
 		&returns,
 	)
 	return returns

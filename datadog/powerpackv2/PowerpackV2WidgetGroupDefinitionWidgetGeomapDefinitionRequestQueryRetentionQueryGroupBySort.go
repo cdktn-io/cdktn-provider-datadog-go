@@ -7,7 +7,7 @@ package powerpackv2
 type PowerpackV2WidgetGroupDefinitionWidgetGeomapDefinitionRequestQueryRetentionQueryGroupBySort struct {
 	// Sort order for retention group by results. Valid values are `asc`, `desc`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/powerpack_v2#order PowerpackV2#order}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#order PowerpackV2#order}
 	Order *string `field:"optional" json:"order" yaml:"order"`
 }
 

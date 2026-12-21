@@ -5,9 +5,9 @@ package costbudget
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/costbudget/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/costbudget/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type CostBudgetBudgetLineOutputReference interface {
 	Amounts() *map[string]*float64
 	SetAmounts(val *map[string]*float64)
 	AmountsInput() *map[string]*float64
-	ChildTagFilters() CostBudgetBudgetLineChildTagFiltersList
+	ChildTagFilters() CostBudgetEntriesTagFiltersList
 	ChildTagFiltersInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -37,9 +37,9 @@ type CostBudgetBudgetLineOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	ParentTagFilters() CostBudgetBudgetLineParentTagFiltersList
+	ParentTagFilters() CostBudgetEntriesTagFiltersList
 	ParentTagFiltersInput() interface{}
-	TagFilters() CostBudgetBudgetLineTagFiltersList
+	TagFilters() CostBudgetEntriesTagFiltersList
 	TagFiltersInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -114,8 +114,8 @@ func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) AmountsInput() *map[stri
 	return returns
 }
 
-func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) ChildTagFilters() CostBudgetBudgetLineChildTagFiltersList {
-	var returns CostBudgetBudgetLineChildTagFiltersList
+func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) ChildTagFilters() CostBudgetEntriesTagFiltersList {
+	var returns CostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"childTagFilters",
@@ -184,8 +184,8 @@ func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) InternalValue() interfac
 	return returns
 }
 
-func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) ParentTagFilters() CostBudgetBudgetLineParentTagFiltersList {
-	var returns CostBudgetBudgetLineParentTagFiltersList
+func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) ParentTagFilters() CostBudgetEntriesTagFiltersList {
+	var returns CostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"parentTagFilters",
@@ -204,8 +204,8 @@ func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) ParentTagFiltersInput() 
 	return returns
 }
 
-func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) TagFilters() CostBudgetBudgetLineTagFiltersList {
-	var returns CostBudgetBudgetLineTagFiltersList
+func (j *jsiiProxy_CostBudgetBudgetLineOutputReference) TagFilters() CostBudgetEntriesTagFiltersList {
+	var returns CostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"tagFilters",

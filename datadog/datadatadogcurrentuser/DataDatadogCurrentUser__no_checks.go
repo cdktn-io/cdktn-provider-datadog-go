@@ -7,6 +7,10 @@ package datadatadogcurrentuser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogCurrentUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogCurrentUser) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogCurrentUser) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataDatadogCurrentUser) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogCurrentUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,12 +16,12 @@ type ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference int
 	Acl() *string
 	SetAcl(val *string)
 	AclInput() *string
-	Auth() ObservabilityPipelineConfigDestinationGoogleCloudStorageAuthList
+	Auth() ObservabilityPipelineConfigSourceGooglePubsubAuthList
 	AuthInput() interface{}
 	Bucket() *string
 	SetBucket(val *string)
 	BucketInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationGoogleCloudStorageBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -33,6 +33,8 @@ type ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference int
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	CompressionInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -45,7 +47,7 @@ type ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference int
 	KeyPrefix() *string
 	SetKeyPrefix(val *string)
 	KeyPrefixInput() *string
-	Metadata() ObservabilityPipelineConfigDestinationGoogleCloudStorageMetadataList
+	Metadata() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	MetadataInput() interface{}
 	StorageClass() *string
 	SetStorageClass(val *string)
@@ -84,10 +86,12 @@ type ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference int
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutAuth(value interface{})
 	PutBuffer(value interface{})
+	PutCompression(value interface{})
 	PutMetadata(value interface{})
 	ResetAcl()
 	ResetAuth()
 	ResetBuffer()
+	ResetCompression()
 	ResetKeyPrefix()
 	ResetMetadata()
 	// Produce the Token's value at resolution time.
@@ -125,8 +129,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Auth() ObservabilityPipelineConfigDestinationGoogleCloudStorageAuthList {
-	var returns ObservabilityPipelineConfigDestinationGoogleCloudStorageAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Auth() ObservabilityPipelineConfigSourceGooglePubsubAuthList {
+	var returns ObservabilityPipelineConfigSourceGooglePubsubAuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -165,8 +169,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Buffer() ObservabilityPipelineConfigDestinationGoogleCloudStorageBufferList {
-	var returns ObservabilityPipelineConfigDestinationGoogleCloudStorageBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -200,6 +204,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList {
+	var returns ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	_jsii_.Get(
+		j,
+		"compression",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) CompressionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"compressionInput",
 		&returns,
 	)
 	return returns
@@ -255,8 +279,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Metadata() ObservabilityPipelineConfigDestinationGoogleCloudStorageMetadataList {
-	var returns ObservabilityPipelineConfigDestinationGoogleCloudStorageMetadataList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) Metadata() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList {
+	var returns ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	_jsii_.Get(
 		j,
 		"metadata",
@@ -650,6 +674,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) PutCompression(value interface{}) {
+	if err := o.validatePutCompressionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putCompression",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) PutMetadata(value interface{}) {
 	if err := o.validatePutMetadataParameters(value); err != nil {
 		panic(err)
@@ -681,6 +716,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutpu
 	_jsii_.InvokeVoid(
 		o,
 		"resetBuffer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference) ResetCompression() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetCompression",
 		nil, // no parameters
 	)
 }

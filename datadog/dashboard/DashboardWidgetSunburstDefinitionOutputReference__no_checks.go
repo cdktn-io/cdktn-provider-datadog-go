@@ -63,6 +63,10 @@ func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) validatePut
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetSunburstDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

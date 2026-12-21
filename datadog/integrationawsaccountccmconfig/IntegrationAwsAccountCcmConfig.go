@@ -5,14 +5,14 @@ package integrationawsaccountccmconfig
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/integrationawsaccountccmconfig/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationawsaccountccmconfig/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config}.
 type IntegrationAwsAccountCcmConfig interface {
 	cdktn.TerraformResource
 	AwsAccountConfigId() *string
@@ -49,6 +49,9 @@ type IntegrationAwsAccountCcmConfig interface {
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
 	SetLifecycle(val *cdktn.TerraformResourceLifecycle)
+	MigrateFromCloudAccountId() *float64
+	SetMigrateFromCloudAccountId(val *float64)
+	MigrateFromCloudAccountIdInput() *float64
 	// The tree node.
 	Node() constructs.Node
 	// Experimental.
@@ -67,6 +70,9 @@ type IntegrationAwsAccountCcmConfig interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -94,6 +100,9 @@ type IntegrationAwsAccountCcmConfig interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -161,6 +170,7 @@ type IntegrationAwsAccountCcmConfig interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetCcmConfig()
+	ResetMigrateFromCloudAccountId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -331,6 +341,26 @@ func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) Lifecycle() *cdktn.TerraformR
 	return returns
 }
 
+func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) MigrateFromCloudAccountId() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"migrateFromCloudAccountId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) MigrateFromCloudAccountIdInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"migrateFromCloudAccountIdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) Node() constructs.Node {
 	var returns constructs.Node
 	_jsii_.Get(
@@ -402,7 +432,7 @@ func (j *jsiiProxy_IntegrationAwsAccountCcmConfig) TerraformResourceType() *stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config} Resource.
 func NewIntegrationAwsAccountCcmConfig(scope constructs.Construct, id *string, config *IntegrationAwsAccountCcmConfigConfig) IntegrationAwsAccountCcmConfig {
 	_init_.Initialize()
 
@@ -420,7 +450,7 @@ func NewIntegrationAwsAccountCcmConfig(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config} Resource.
 func NewIntegrationAwsAccountCcmConfig_Override(i IntegrationAwsAccountCcmConfig, scope constructs.Construct, id *string, config *IntegrationAwsAccountCcmConfigConfig) {
 	_init_.Initialize()
 
@@ -487,6 +517,17 @@ func (j *jsiiProxy_IntegrationAwsAccountCcmConfig)SetLifecycle(val *cdktn.Terraf
 	_jsii_.Set(
 		j,
 		"lifecycle",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountCcmConfig)SetMigrateFromCloudAccountId(val *float64) {
+	if err := j.validateSetMigrateFromCloudAccountIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"migrateFromCloudAccountId",
 		val,
 	)
 }
@@ -611,6 +652,17 @@ func IntegrationAwsAccountCcmConfig_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := i.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) AddMoveTarget(moveTarget *string) {
@@ -803,6 +855,22 @@ func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) ImportFrom(id *string, provid
 	)
 }
 
+func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) InstanceFqn(key interface{}) *string {
+	if err := i.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		i,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := i.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -905,6 +973,14 @@ func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) ResetCcmConfig() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetCcmConfig",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationAwsAccountCcmConfig) ResetMigrateFromCloudAccountId() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetMigrateFromCloudAccountId",
 		nil, // no parameters
 	)
 }

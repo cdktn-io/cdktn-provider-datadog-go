@@ -7,6 +7,10 @@ package logsarchiveorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LogsArchiveOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LogsArchiveOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LogsArchiveOrder) validateGetStringMapAttributeParameters(ter
 }
 
 func (l *jsiiProxy_LogsArchiveOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LogsArchiveOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

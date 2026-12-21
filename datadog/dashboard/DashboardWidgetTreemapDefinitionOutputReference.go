@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,15 +28,21 @@ type DashboardWidgetTreemapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLinks() DashboardWidgetTreemapDefinitionCustomLinksList
+	CustomLinks() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinksInput() interface{}
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetTreemapDefinition
 	SetInternalValue(val *DashboardWidgetTreemapDefinition)
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	Request() DashboardWidgetTreemapDefinitionRequestList
 	RequestInput() interface{}
 	// Experimental.
@@ -47,9 +53,17 @@ type DashboardWidgetTreemapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetTreemapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
+	TitleAlign() *string
+	SetTitleAlign(val *string)
+	TitleAlignInput() *string
 	TitleInput() *string
+	TitleSize() *string
+	SetTitleSize(val *string)
+	TitleSizeInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -76,10 +90,16 @@ type DashboardWidgetTreemapDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLinks(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetTreemapDefinitionTime)
 	ResetCustomLinks()
 	ResetDescription()
+	ResetHideIncompleteCostData()
+	ResetLiveSpan()
 	ResetRequest()
+	ResetTime()
 	ResetTitle()
+	ResetTitleAlign()
+	ResetTitleSize()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -125,8 +145,8 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) CreationStac
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) CustomLinks() DashboardWidgetTreemapDefinitionCustomLinksList {
-	var returns DashboardWidgetTreemapDefinitionCustomLinksList
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) CustomLinks() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLinks",
@@ -175,11 +195,51 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) Fqn() *strin
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) InternalValue() *DashboardWidgetTreemapDefinition {
 	var returns *DashboardWidgetTreemapDefinition
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -225,6 +285,26 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TerraformRes
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TimeInput() *DashboardWidgetTreemapDefinitionTime {
+	var returns *DashboardWidgetTreemapDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -235,11 +315,51 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) Title() *str
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TitleAlign() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlign",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TitleAlignInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleAlignInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TitleInput() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"titleInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TitleSize() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSize",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) TitleSizeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"titleSizeInput",
 		&returns,
 	)
 	return returns
@@ -306,6 +426,17 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetDescriptio
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetInternalValue(val *DashboardWidgetTreemapDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -313,6 +444,17 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetInternalVa
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -346,6 +488,28 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetTitle(val 
 	_jsii_.Set(
 		j,
 		"title",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetTitleAlign(val *string) {
+	if err := j.validateSetTitleAlignParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleAlign",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference)SetTitleSize(val *string) {
+	if err := j.validateSetTitleSizeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"titleSize",
 		val,
 	)
 }
@@ -558,6 +722,17 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) PutRequest(v
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) PutTime(value *DashboardWidgetTreemapDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetCustomLinks() {
 	_jsii_.InvokeVoid(
 		d,
@@ -574,6 +749,22 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetDescrip
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetRequest() {
 	_jsii_.InvokeVoid(
 		d,
@@ -582,10 +773,34 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetRequest
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetTitle() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetTitle",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetTitleAlign() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleAlign",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionOutputReference) ResetTitleSize() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTitleSize",
 		nil, // no parameters
 	)
 }

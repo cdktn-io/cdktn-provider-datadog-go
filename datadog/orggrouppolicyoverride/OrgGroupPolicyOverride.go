@@ -5,14 +5,14 @@ package orggrouppolicyoverride
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/orggrouppolicyoverride/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_policy_override datadog_org_group_policy_override}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override datadog_org_group_policy_override}.
 type OrgGroupPolicyOverride interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -75,6 +75,9 @@ type OrgGroupPolicyOverride interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -102,6 +105,9 @@ type OrgGroupPolicyOverride interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -458,7 +464,7 @@ func (j *jsiiProxy_OrgGroupPolicyOverride) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_policy_override datadog_org_group_policy_override} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override datadog_org_group_policy_override} Resource.
 func NewOrgGroupPolicyOverride(scope constructs.Construct, id *string, config *OrgGroupPolicyOverrideConfig) OrgGroupPolicyOverride {
 	_init_.Initialize()
 
@@ -476,7 +482,7 @@ func NewOrgGroupPolicyOverride(scope constructs.Construct, id *string, config *O
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/org_group_policy_override datadog_org_group_policy_override} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override datadog_org_group_policy_override} Resource.
 func NewOrgGroupPolicyOverride_Override(o OrgGroupPolicyOverride, scope constructs.Construct, id *string, config *OrgGroupPolicyOverrideConfig) {
 	_init_.Initialize()
 
@@ -702,6 +708,17 @@ func OrgGroupPolicyOverride_TfResourceType() *string {
 	return returns
 }
 
+func (o *jsiiProxy_OrgGroupPolicyOverride) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := o.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (o *jsiiProxy_OrgGroupPolicyOverride) AddMoveTarget(moveTarget *string) {
 	if err := o.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -890,6 +907,22 @@ func (o *jsiiProxy_OrgGroupPolicyOverride) ImportFrom(id *string, provider cdktn
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (o *jsiiProxy_OrgGroupPolicyOverride) InstanceFqn(key interface{}) *string {
+	if err := o.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		o,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (o *jsiiProxy_OrgGroupPolicyOverride) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

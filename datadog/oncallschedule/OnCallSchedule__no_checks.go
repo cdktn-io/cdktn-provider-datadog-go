@@ -7,6 +7,10 @@ package oncallschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OnCallSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnCallSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OnCallSchedule) validateGetStringMapAttributeParameters(terra
 }
 
 func (o *jsiiProxy_OnCallSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OnCallSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

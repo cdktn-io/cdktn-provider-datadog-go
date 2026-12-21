@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference 
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference
+	Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	ComputeInput() *PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryCompute
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -35,14 +35,14 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference 
 	DataSourceInput() *string
 	// Experimental.
 	Fqn() *string
-	GroupBy() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList
+	GroupBy() PowerpackV2WidgetCohortDefinitionRequestQueryGroupByList
 	GroupByInput() interface{}
 	InternalValue() *PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuery
 	SetInternalValue(val *PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuery)
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Search() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference
+	Search() PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference
 	SearchInput() *PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuerySearch
 	// Experimental.
 	TerraformAttribute() *string
@@ -115,8 +115,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Compute() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryComputeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	_jsii_.Get(
 		j,
 		"compute",
@@ -175,8 +175,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) GroupBy() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryGroupByList
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) GroupBy() PowerpackV2WidgetCohortDefinitionRequestQueryGroupByList {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",
@@ -225,8 +225,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Search() PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQuerySearchOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryRetentionQueryOutputReference) Search() PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

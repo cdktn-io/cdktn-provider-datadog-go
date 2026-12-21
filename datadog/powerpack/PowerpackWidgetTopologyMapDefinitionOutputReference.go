@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type PowerpackWidgetTopologyMapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackWidgetTopologyMapDefinitionCustomLinkList
+	CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -133,8 +133,8 @@ func (j *jsiiProxy_PowerpackWidgetTopologyMapDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTopologyMapDefinitionOutputReference) CustomLink() PowerpackWidgetTopologyMapDefinitionCustomLinkList {
-	var returns PowerpackWidgetTopologyMapDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackWidgetTopologyMapDefinitionOutputReference) CustomLink() PowerpackWidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",

@@ -7,6 +7,10 @@ package dataset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_Dataset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_Dataset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_Dataset) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (d *jsiiProxy_Dataset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_Dataset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersOutputReference interface {
 	cdktn.ComplexObject
-	AudienceFilters() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersAudienceFiltersOutputReference
+	AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	AudienceFiltersInput() *PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersAudienceFilters
 	// the index of the complex object in a list.
 	// Experimental.
@@ -91,8 +91,8 @@ type jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySear
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersOutputReference) AudienceFilters() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersAudienceFiltersOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersAudienceFiltersOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchFiltersOutputReference) AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"audienceFilters",

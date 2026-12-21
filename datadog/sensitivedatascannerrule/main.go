@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-datadog.sensitiveDataScannerRule.SensitiveDataScannerRule",
 		reflect.TypeOf((*SensitiveDataScannerRule)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -45,6 +46,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "includedKeywordConfiguration", GoGetter: "IncludedKeywordConfiguration"},
 			_jsii_.MemberProperty{JsiiProperty: "includedKeywordConfigurationInput", GoGetter: "IncludedKeywordConfigurationInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isEnabled", GoGetter: "IsEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isEnabledInput", GoGetter: "IsEnabledInput"},
@@ -84,6 +86,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetSuppressions", GoMethod: "ResetSuppressions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetTags", GoMethod: "ResetTags"},
 			_jsii_.MemberMethod{JsiiMethod: "resetTextReplacement", GoMethod: "ResetTextReplacement"},
+			_jsii_.MemberMethod{JsiiMethod: "resetUseRecommendedSuppressions", GoMethod: "ResetUseRecommendedSuppressions"},
 			_jsii_.MemberProperty{JsiiProperty: "standardPatternId", GoGetter: "StandardPatternId"},
 			_jsii_.MemberProperty{JsiiProperty: "standardPatternIdInput", GoGetter: "StandardPatternIdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "suppressions", GoGetter: "Suppressions"},
@@ -101,6 +104,8 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "toMetadata", GoMethod: "ToMetadata"},
 			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
 			_jsii_.MemberMethod{JsiiMethod: "toTerraform", GoMethod: "ToTerraform"},
+			_jsii_.MemberProperty{JsiiProperty: "useRecommendedSuppressions", GoGetter: "UseRecommendedSuppressions"},
+			_jsii_.MemberProperty{JsiiProperty: "useRecommendedSuppressionsInput", GoGetter: "UseRecommendedSuppressionsInput"},
 			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
 		},
 		func() interface{} {

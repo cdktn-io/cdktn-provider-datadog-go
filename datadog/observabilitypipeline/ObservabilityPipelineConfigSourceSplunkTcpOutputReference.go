@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -35,6 +35,9 @@ type ObservabilityPipelineConfigSourceSplunkTcpOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MaxConnectionDurationSecs() *float64
+	SetMaxConnectionDurationSecs(val *float64)
+	MaxConnectionDurationSecsInput() *float64
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -43,7 +46,7 @@ type ObservabilityPipelineConfigSourceSplunkTcpOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigSourceSplunkTcpTlsList
+	Tls() ObservabilityPipelineConfigSourceSocketTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -71,6 +74,7 @@ type ObservabilityPipelineConfigSourceSplunkTcpOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutTls(value interface{})
 	ResetAddressKey()
+	ResetMaxConnectionDurationSecs()
 	ResetTls()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -157,6 +161,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) In
 	return returns
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) MaxConnectionDurationSecs() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxConnectionDurationSecs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) MaxConnectionDurationSecsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxConnectionDurationSecsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -177,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Te
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Tls() ObservabilityPipelineConfigSourceSplunkTcpTlsList {
-	var returns ObservabilityPipelineConfigSourceSplunkTcpTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Tls() ObservabilityPipelineConfigSourceSocketTlsList {
+	var returns ObservabilityPipelineConfigSourceSocketTlsList
 	_jsii_.Get(
 		j,
 		"tls",
@@ -265,6 +289,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference)Set
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference)SetMaxConnectionDurationSecs(val *float64) {
+	if err := j.validateSetMaxConnectionDurationSecsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"maxConnectionDurationSecs",
 		val,
 	)
 }
@@ -492,6 +527,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Re
 	_jsii_.InvokeVoid(
 		o,
 		"resetAddressKey",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) ResetMaxConnectionDurationSecs() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetMaxConnectionDurationSecs",
 		nil, // no parameters
 	)
 }

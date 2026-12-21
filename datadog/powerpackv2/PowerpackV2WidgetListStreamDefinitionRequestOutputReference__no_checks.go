@@ -67,6 +67,10 @@ func (j *jsiiProxy_PowerpackV2WidgetListStreamDefinitionRequestOutputReference) 
 	return nil
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetListStreamDefinitionRequestOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetListStreamDefinitionRequestOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }

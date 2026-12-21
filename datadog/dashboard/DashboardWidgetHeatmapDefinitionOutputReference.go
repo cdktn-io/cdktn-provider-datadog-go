@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetHeatmapDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -48,6 +48,8 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
+	Marker() DashboardWidgetHeatmapDefinitionMarkerList
+	MarkerInput() interface{}
 	Request() DashboardWidgetHeatmapDefinitionRequestList
 	RequestInput() interface{}
 	ShowLegend() interface{}
@@ -61,6 +63,8 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetHeatmapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -70,6 +74,8 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
+	Xaxis() DashboardWidgetHeatmapDefinitionXaxisOutputReference
+	XaxisInput() *DashboardWidgetHeatmapDefinitionXaxis
 	Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardWidgetHeatmapDefinitionYaxis
 	// Experimental.
@@ -98,7 +104,10 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutEvent(value interface{})
+	PutMarker(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetHeatmapDefinitionTime)
+	PutXaxis(value *DashboardWidgetHeatmapDefinitionXaxis)
 	PutYaxis(value *DashboardWidgetHeatmapDefinitionYaxis)
 	ResetCustomLink()
 	ResetDescription()
@@ -106,11 +115,14 @@ type DashboardWidgetHeatmapDefinitionOutputReference interface {
 	ResetHideIncompleteCostData()
 	ResetLegendSize()
 	ResetLiveSpan()
+	ResetMarker()
 	ResetRequest()
 	ResetShowLegend()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
+	ResetXaxis()
 	ResetYaxis()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -157,8 +169,8 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) CreationStac
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) CustomLink() DashboardWidgetHeatmapDefinitionCustomLinkList {
-	var returns DashboardWidgetHeatmapDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -297,6 +309,26 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) LiveSpanInpu
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) Marker() DashboardWidgetHeatmapDefinitionMarkerList {
+	var returns DashboardWidgetHeatmapDefinitionMarkerList
+	_jsii_.Get(
+		j,
+		"marker",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) MarkerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"markerInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) Request() DashboardWidgetHeatmapDefinitionRequestList {
 	var returns DashboardWidgetHeatmapDefinitionRequestList
 	_jsii_.Get(
@@ -357,6 +389,26 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) TerraformRes
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) TimeInput() *DashboardWidgetHeatmapDefinitionTime {
+	var returns *DashboardWidgetHeatmapDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -412,6 +464,26 @@ func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) TitleSizeInp
 	_jsii_.Get(
 		j,
 		"titleSizeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) Xaxis() DashboardWidgetHeatmapDefinitionXaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionXaxisOutputReference
+	_jsii_.Get(
+		j,
+		"xaxis",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) XaxisInput() *DashboardWidgetHeatmapDefinitionXaxis {
+	var returns *DashboardWidgetHeatmapDefinitionXaxis
+	_jsii_.Get(
+		j,
+		"xaxisInput",
 		&returns,
 	)
 	return returns
@@ -816,6 +888,17 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutEvent(val
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutMarker(value interface{}) {
+	if err := d.validatePutMarkerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putMarker",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutRequest(value interface{}) {
 	if err := d.validatePutRequestParameters(value); err != nil {
 		panic(err)
@@ -823,6 +906,28 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutRequest(v
 	_jsii_.InvokeVoid(
 		d,
 		"putRequest",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutTime(value *DashboardWidgetHeatmapDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) PutXaxis(value *DashboardWidgetHeatmapDefinitionXaxis) {
+	if err := d.validatePutXaxisParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putXaxis",
 		[]interface{}{value},
 	)
 }
@@ -886,6 +991,14 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetLiveSpa
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetMarker() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetMarker",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetRequest() {
 	_jsii_.InvokeVoid(
 		d,
@@ -898,6 +1011,14 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetShowLeg
 	_jsii_.InvokeVoid(
 		d,
 		"resetShowLegend",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }
@@ -922,6 +1043,14 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetTitleSi
 	_jsii_.InvokeVoid(
 		d,
 		"resetTitleSize",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) ResetXaxis() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetXaxis",
 		nil, // no parameters
 	)
 }

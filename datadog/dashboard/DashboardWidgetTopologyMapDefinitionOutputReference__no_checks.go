@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetTopologyMapDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -71,7 +75,15 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validate
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetTopologyMapDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 

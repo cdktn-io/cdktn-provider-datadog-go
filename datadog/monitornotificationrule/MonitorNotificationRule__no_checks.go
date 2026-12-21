@@ -7,6 +7,10 @@ package monitornotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitorNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (m *jsiiProxy_MonitorNotificationRule) validateImportFromParameters(id *str
 	return nil
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -79,11 +87,19 @@ func (m *jsiiProxy_MonitorNotificationRule) validateOverrideLogicalIdParameters(
 	return nil
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) validatePutBundleConfigParameters(value *MonitorNotificationRuleBundleConfig) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) validatePutConditionalRecipientsParameters(value *MonitorNotificationRuleConditionalRecipients) error {
 	return nil
 }
 
 func (m *jsiiProxy_MonitorNotificationRule) validatePutFilterParameters(value *MonitorNotificationRuleFilter) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorNotificationRule) validatePutRuleOptionsParameters(value *MonitorNotificationRuleRuleOptions) error {
 	return nil
 }
 

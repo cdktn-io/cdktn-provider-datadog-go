@@ -14,6 +14,14 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
+func (s *jsiiProxy_SensitiveDataScannerRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	if dependency == nil {
+		return fmt.Errorf("parameter dependency is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (s *jsiiProxy_SensitiveDataScannerRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	if moveTarget == nil {
 		return fmt.Errorf("parameter moveTarget is required, but nil was provided")
@@ -109,6 +117,66 @@ func (s *jsiiProxy_SensitiveDataScannerRule) validateGetStringMapAttributeParame
 func (s *jsiiProxy_SensitiveDataScannerRule) validateImportFromParameters(id *string) error {
 	if id == nil {
 		return fmt.Errorf("parameter id is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (s *jsiiProxy_SensitiveDataScannerRule) validateInstanceFqnParameters(key interface{}) error {
+	if key == nil {
+		return fmt.Errorf("parameter key is required, but nil was provided")
+	}
+	switch key.(type) {
+	case *string:
+		// ok
+	case string:
+		// ok
+	case *float64:
+		// ok
+	case float64:
+		// ok
+	case *int:
+		// ok
+	case int:
+		// ok
+	case *uint:
+		// ok
+	case uint:
+		// ok
+	case *int8:
+		// ok
+	case int8:
+		// ok
+	case *int16:
+		// ok
+	case int16:
+		// ok
+	case *int32:
+		// ok
+	case int32:
+		// ok
+	case *int64:
+		// ok
+	case int64:
+		// ok
+	case *uint8:
+		// ok
+	case uint8:
+		// ok
+	case *uint16:
+		// ok
+	case uint16:
+		// ok
+	case *uint32:
+		// ok
+	case uint32:
+		// ok
+	case *uint64:
+		// ok
+	case uint64:
+		// ok
+	default:
+		return fmt.Errorf("parameter key must be one of the allowed types: *string, *float64; received %#v (a %T)", key, key)
 	}
 
 	return nil
@@ -535,6 +603,26 @@ func (j *jsiiProxy_SensitiveDataScannerRule) validateSetStandardPatternIdParamet
 func (j *jsiiProxy_SensitiveDataScannerRule) validateSetTagsParameters(val *[]*string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_SensitiveDataScannerRule) validateSetUseRecommendedSuppressionsParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
 	}
 
 	return nil

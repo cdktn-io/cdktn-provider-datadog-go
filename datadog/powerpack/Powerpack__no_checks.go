@@ -7,6 +7,10 @@ package powerpack
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_Powerpack) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_Powerpack) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_Powerpack) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (p *jsiiProxy_Powerpack) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_Powerpack) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) va
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) validatePutEventQueryParameters(value *DashboardWidgetTimeseriesDefinitionRequestEventQuery) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) validatePutFormulaParameters(value interface{}) error {
 	return nil
 }
@@ -72,6 +76,10 @@ func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) va
 }
 
 func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) validatePutProcessQueryParameters(value *DashboardWidgetTimeseriesDefinitionRequestProcessQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetTimeseriesDefinitionRequestOutputReference) validatePutProfileMetricsQueryParameters(value *DashboardWidgetTimeseriesDefinitionRequestProfileMetricsQuery) error {
 	return nil
 }
 

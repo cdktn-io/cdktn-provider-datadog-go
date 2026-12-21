@@ -7,6 +7,10 @@ package datadatadogorggrouppolicyoverrides
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogOrgGroupPolicyOverrides) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogOrgGroupPolicyOverrides) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogOrgGroupPolicyOverrides) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataDatadogOrgGroupPolicyOverrides) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogOrgGroupPolicyOverrides) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,6 +41,9 @@ type DashboardWidgetDistributionDefinitionXaxisOutputReference interface {
 	Min() *string
 	SetMin(val *string)
 	MinInput() *string
+	NumBuckets() *float64
+	SetNumBuckets(val *float64)
+	NumBucketsInput() *float64
 	Scale() *string
 	SetScale(val *string)
 	ScaleInput() *string
@@ -79,6 +82,7 @@ type DashboardWidgetDistributionDefinitionXaxisOutputReference interface {
 	ResetIncludeZero()
 	ResetMax()
 	ResetMin()
+	ResetNumBuckets()
 	ResetScale()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -200,6 +204,26 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) Mi
 	_jsii_.Get(
 		j,
 		"minInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) NumBuckets() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"numBuckets",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) NumBucketsInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"numBucketsInput",
 		&returns,
 	)
 	return returns
@@ -335,6 +359,17 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference)Set
 	_jsii_.Set(
 		j,
 		"min",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference)SetNumBuckets(val *float64) {
+	if err := j.validateSetNumBucketsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"numBuckets",
 		val,
 	)
 }
@@ -578,6 +613,14 @@ func (d *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) Re
 	_jsii_.InvokeVoid(
 		d,
 		"resetMin",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) ResetNumBuckets() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetNumBuckets",
 		nil, // no parameters
 	)
 }

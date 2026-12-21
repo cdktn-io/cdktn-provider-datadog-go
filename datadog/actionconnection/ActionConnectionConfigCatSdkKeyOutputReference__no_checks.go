@@ -47,6 +47,18 @@ func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validateInter
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutApiPasswordAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutApiUsernameAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutSdkKeyAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

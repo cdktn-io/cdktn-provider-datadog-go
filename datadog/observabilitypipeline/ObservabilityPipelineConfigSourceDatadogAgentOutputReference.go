@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -43,7 +43,7 @@ type ObservabilityPipelineConfigSourceDatadogAgentOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigSourceDatadogAgentTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -177,8 +177,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceDatadogAgentOutputReference)
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceDatadogAgentOutputReference) Tls() ObservabilityPipelineConfigSourceDatadogAgentTlsList {
-	var returns ObservabilityPipelineConfigSourceDatadogAgentTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceDatadogAgentOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetBarChartDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetBarChartDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetBarChartDefinitionRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -25,35 +25,35 @@ type PowerpackV2WidgetBarChartDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() PowerpackV2WidgetBarChartDefinitionRequestConditionalFormatsList
+	ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetBarChartDefinitionRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetBarChartDefinitionRequest
 	SetInternalValue(val *PowerpackV2WidgetBarChartDefinitionRequest)
-	LogQuery() PowerpackV2WidgetBarChartDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetBarChartDefinitionRequestLogQuery
-	ProcessQuery() PowerpackV2WidgetBarChartDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetBarChartDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetBarChartDefinitionRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetBarChartDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetBarChartDefinitionRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetBarChartDefinitionRequestSecurityQuery
-	Sort() PowerpackV2WidgetBarChartDefinitionRequestSortOutputReference
+	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetBarChartDefinitionRequestSort
-	Style() PowerpackV2WidgetBarChartDefinitionRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetBarChartDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -123,8 +123,8 @@ type jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetBarChartDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -163,8 +163,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Co
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ConditionalFormats() PowerpackV2WidgetBarChartDefinitionRequestConditionalFormatsList {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestConditionalFormatsList
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ConditionalFormats() PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns PowerpackV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Formula() PowerpackV2WidgetBarChartDefinitionRequestFormulaList {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetBarChartDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetBarChartDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Query() PowerpackV2WidgetBarChartDefinitionRequestQueryList {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -313,8 +313,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetBarChartDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -353,8 +353,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Se
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Sort() PowerpackV2WidgetBarChartDefinitionRequestSortOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestSortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) So
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Style() PowerpackV2WidgetBarChartDefinitionRequestStyleOutputReference {
-	var returns PowerpackV2WidgetBarChartDefinitionRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetBarChartDefinitionRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

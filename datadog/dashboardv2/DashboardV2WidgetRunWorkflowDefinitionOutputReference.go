@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetRunWorkflowDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetRunWorkflowDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -38,7 +38,7 @@ type DashboardV2WidgetRunWorkflowDefinitionOutputReference interface {
 	HideIncompleteCostData() interface{}
 	SetHideIncompleteCostData(val interface{})
 	HideIncompleteCostDataInput() interface{}
-	Input() DashboardV2WidgetRunWorkflowDefinitionInputList
+	Input() DashboardV2WidgetEmbeddedAppDefinitionInputList
 	InputInput() interface{}
 	InternalValue() *DashboardV2WidgetRunWorkflowDefinition
 	SetInternalValue(val *DashboardV2WidgetRunWorkflowDefinition)
@@ -53,7 +53,7 @@ type DashboardV2WidgetRunWorkflowDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetRunWorkflowDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetRunWorkflowDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -148,8 +148,8 @@ func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Creati
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) CustomLink() DashboardV2WidgetRunWorkflowDefinitionCustomLinkList {
-	var returns DashboardV2WidgetRunWorkflowDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -218,8 +218,8 @@ func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) HideIn
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Input() DashboardV2WidgetRunWorkflowDefinitionInputList {
-	var returns DashboardV2WidgetRunWorkflowDefinitionInputList
+func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Input() DashboardV2WidgetEmbeddedAppDefinitionInputList {
+	var returns DashboardV2WidgetEmbeddedAppDefinitionInputList
 	_jsii_.Get(
 		j,
 		"input",
@@ -288,8 +288,8 @@ func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Terraf
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Time() DashboardV2WidgetRunWorkflowDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetRunWorkflowDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetRunWorkflowDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

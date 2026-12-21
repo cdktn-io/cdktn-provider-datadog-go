@@ -5,15 +5,15 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference
+	ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -33,28 +33,28 @@ type DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference 
 	DisplayType() *string
 	SetDisplayType(val *string)
 	DisplayTypeInput() *string
-	Formula() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList
+	Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequest
 	SetInternalValue(val *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequest)
-	LogQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference
+	LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQuery
-	ProcessQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference
+	ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList
+	Query() DashboardV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference
+	RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQuery
-	SecurityQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQuery
-	Sort() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference
+	Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSort
-	Style() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference
+	Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -123,8 +123,8 @@ type jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutput
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ApmQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ApmQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Formula() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Formula() DashboardV2WidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) LogQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ProcessQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ProcessQuery() DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Query() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Query() DashboardV2WidgetChangeDefinitionRequestQueryList {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -313,8 +313,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) RumQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) SecurityQuery() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -353,8 +353,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Sort() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Sort() DashboardV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns DashboardV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Style() DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Style() DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

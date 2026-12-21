@@ -5,15 +5,15 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationSentinelOneOutputReference interface {
 	cdktn.ComplexObject
-	Buffer() ObservabilityPipelineConfigDestinationSentinelOneBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -90,8 +90,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationSentinelOneOutputReference 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSentinelOneOutputReference) Buffer() ObservabilityPipelineConfigDestinationSentinelOneBufferList {
-	var returns ObservabilityPipelineConfigDestinationSentinelOneBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSentinelOneOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",

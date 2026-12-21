@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetWildcardDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetWildcardDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -55,7 +55,7 @@ type DashboardV2WidgetWildcardDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetWildcardDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetWildcardDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -149,8 +149,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) CreationS
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) CustomLink() DashboardV2WidgetWildcardDefinitionCustomLinkList {
-	var returns DashboardV2WidgetWildcardDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) Terraform
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) Time() DashboardV2WidgetWildcardDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetWildcardDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetWildcardDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

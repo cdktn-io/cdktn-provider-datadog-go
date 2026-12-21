@@ -51,6 +51,10 @@ func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validatePu
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetLogStreamDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -64,6 +68,10 @@ func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validateSe
 }
 
 func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetLogStreamDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
 	return nil
 }
 

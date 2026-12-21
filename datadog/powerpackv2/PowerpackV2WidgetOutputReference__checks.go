@@ -170,6 +170,17 @@ func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutDistributionDefi
 	return nil
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutEmbeddedAppDefinitionParameters(value *PowerpackV2WidgetEmbeddedAppDefinition) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetOutputReference) validatePutEventStreamDefinitionParameters(value *PowerpackV2WidgetEventStreamDefinition) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

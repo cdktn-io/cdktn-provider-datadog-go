@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-datadog.integrationGcp.IntegrationGcp",
 		reflect.TypeOf((*IntegrationGcp)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "automute", GoGetter: "Automute"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "hostFiltersInput", GoGetter: "HostFiltersInput"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isResourceChangeCollectionEnabled", GoGetter: "IsResourceChangeCollectionEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isResourceChangeCollectionEnabledInput", GoGetter: "IsResourceChangeCollectionEnabledInput"},

@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetPointPlotDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetPointPlotDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -45,7 +45,7 @@ type DashboardV2WidgetPointPlotDefinitionOutputReference interface {
 	LiveSpan() *string
 	SetLiveSpan(val *string)
 	LiveSpanInput() *string
-	Marker() DashboardV2WidgetPointPlotDefinitionMarkerList
+	Marker() DashboardV2WidgetHeatmapDefinitionMarkerList
 	MarkerInput() interface{}
 	Request() DashboardV2WidgetPointPlotDefinitionRequestList
 	RequestInput() interface{}
@@ -57,7 +57,7 @@ type DashboardV2WidgetPointPlotDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetPointPlotDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetPointPlotDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -68,7 +68,7 @@ type DashboardV2WidgetPointPlotDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Yaxis() DashboardV2WidgetPointPlotDefinitionYaxisOutputReference
+	Yaxis() DashboardV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardV2WidgetPointPlotDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -157,8 +157,8 @@ func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) CustomLink() DashboardV2WidgetPointPlotDefinitionCustomLinkList {
-	var returns DashboardV2WidgetPointPlotDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) LiveSpan
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Marker() DashboardV2WidgetPointPlotDefinitionMarkerList {
-	var returns DashboardV2WidgetPointPlotDefinitionMarkerList
+func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Marker() DashboardV2WidgetHeatmapDefinitionMarkerList {
+	var returns DashboardV2WidgetHeatmapDefinitionMarkerList
 	_jsii_.Get(
 		j,
 		"marker",
@@ -337,8 +337,8 @@ func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Terrafor
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Time() DashboardV2WidgetPointPlotDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetPointPlotDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",
@@ -417,8 +417,8 @@ func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) TitleSiz
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Yaxis() DashboardV2WidgetPointPlotDefinitionYaxisOutputReference {
-	var returns DashboardV2WidgetPointPlotDefinitionYaxisOutputReference
+func (j *jsiiProxy_DashboardV2WidgetPointPlotDefinitionOutputReference) Yaxis() DashboardV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

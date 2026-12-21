@@ -55,6 +55,10 @@ func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePu
 	return nil
 }
 
+func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePutResourceTypeTagFiltersParameters(value interface{}) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validatePutTagFiltersParameters(value interface{}) error {
 	return nil
 }
@@ -72,6 +76,10 @@ func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSe
 }
 
 func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSetCollectCustomMetricsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) validateSetCollectServiceQuotasParameters(val interface{}) error {
 	return nil
 }
 

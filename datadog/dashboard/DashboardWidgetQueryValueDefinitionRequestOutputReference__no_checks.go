@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) va
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) validatePutComparisonParameters(value *DashboardWidgetQueryValueDefinitionRequestComparison) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionRequestOutputReference) validatePutConditionalFormatsParameters(value interface{}) error {
 	return nil
 }

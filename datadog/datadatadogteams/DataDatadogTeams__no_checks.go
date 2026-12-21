@@ -7,6 +7,10 @@ package datadatadogteams
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogTeams) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogTeams) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogTeams) validateGetStringAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DataDatadogTeams) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogTeams) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

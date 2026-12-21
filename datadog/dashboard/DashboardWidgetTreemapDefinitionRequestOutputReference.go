@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,14 +28,18 @@ type DashboardWidgetTreemapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardWidgetTreemapDefinitionRequestFormulaList
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() DashboardWidgetTreemapDefinitionRequestQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
+	Sort() DashboardWidgetToplistDefinitionRequestSortOutputReference
+	SortInput() *DashboardWidgetTreemapDefinitionRequestSort
+	Style() DashboardWidgetHeatmapDefinitionRequestStyleOutputReference
+	StyleInput() *DashboardWidgetTreemapDefinitionRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -70,8 +74,12 @@ type DashboardWidgetTreemapDefinitionRequestOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutFormula(value interface{})
 	PutQuery(value interface{})
+	PutSort(value *DashboardWidgetTreemapDefinitionRequestSort)
+	PutStyle(value *DashboardWidgetTreemapDefinitionRequestStyle)
 	ResetFormula()
 	ResetQuery()
+	ResetSort()
+	ResetStyle()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -117,8 +125,8 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Creat
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Formula() DashboardWidgetTreemapDefinitionRequestFormulaList {
-	var returns DashboardWidgetTreemapDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -157,8 +165,8 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Inter
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Query() DashboardWidgetTreemapDefinitionRequestQueryList {
-	var returns DashboardWidgetTreemapDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -172,6 +180,46 @@ func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Query
 	_jsii_.Get(
 		j,
 		"queryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Sort() DashboardWidgetToplistDefinitionRequestSortOutputReference {
+	var returns DashboardWidgetToplistDefinitionRequestSortOutputReference
+	_jsii_.Get(
+		j,
+		"sort",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) SortInput() *DashboardWidgetTreemapDefinitionRequestSort {
+	var returns *DashboardWidgetTreemapDefinitionRequestSort
+	_jsii_.Get(
+		j,
+		"sortInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Style() DashboardWidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionRequestStyleOutputReference
+	_jsii_.Get(
+		j,
+		"style",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) StyleInput() *DashboardWidgetTreemapDefinitionRequestStyle {
+	var returns *DashboardWidgetTreemapDefinitionRequestStyle
+	_jsii_.Get(
+		j,
+		"styleInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) PutQu
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) PutSort(value *DashboardWidgetTreemapDefinitionRequestSort) {
+	if err := d.validatePutSortParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putSort",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) PutStyle(value *DashboardWidgetTreemapDefinitionRequestStyle) {
+	if err := d.validatePutStyleParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putStyle",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) ResetFormula() {
 	_jsii_.InvokeVoid(
 		d,
@@ -500,6 +570,22 @@ func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) Reset
 	_jsii_.InvokeVoid(
 		d,
 		"resetQuery",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) ResetSort() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSort",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTreemapDefinitionRequestOutputReference) ResetStyle() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStyle",
 		nil, // no parameters
 	)
 }

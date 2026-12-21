@@ -7,6 +7,10 @@ package compliancecustomframework
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComplianceCustomFramework) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComplianceCustomFramework) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComplianceCustomFramework) validateGetStringMapAttributeParam
 }
 
 func (c *jsiiProxy_ComplianceCustomFramework) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComplianceCustomFramework) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

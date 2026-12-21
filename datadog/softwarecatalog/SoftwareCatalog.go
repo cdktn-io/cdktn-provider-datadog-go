@@ -5,14 +5,14 @@ package softwarecatalog
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/softwarecatalog/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/softwarecatalog/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/software_catalog datadog_software_catalog}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/software_catalog datadog_software_catalog}.
 type SoftwareCatalog interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -65,6 +65,9 @@ type SoftwareCatalog interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -92,6 +95,9 @@ type SoftwareCatalog interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -378,7 +384,7 @@ func (j *jsiiProxy_SoftwareCatalog) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/software_catalog datadog_software_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/software_catalog datadog_software_catalog} Resource.
 func NewSoftwareCatalog(scope constructs.Construct, id *string, config *SoftwareCatalogConfig) SoftwareCatalog {
 	_init_.Initialize()
 
@@ -396,7 +402,7 @@ func NewSoftwareCatalog(scope constructs.Construct, id *string, config *Software
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/software_catalog datadog_software_catalog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/software_catalog datadog_software_catalog} Resource.
 func NewSoftwareCatalog_Override(s SoftwareCatalog, scope constructs.Construct, id *string, config *SoftwareCatalogConfig) {
 	_init_.Initialize()
 
@@ -589,6 +595,17 @@ func SoftwareCatalog_TfResourceType() *string {
 	return returns
 }
 
+func (s *jsiiProxy_SoftwareCatalog) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := s.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (s *jsiiProxy_SoftwareCatalog) AddMoveTarget(moveTarget *string) {
 	if err := s.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -777,6 +794,22 @@ func (s *jsiiProxy_SoftwareCatalog) ImportFrom(id *string, provider cdktn.Terraf
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (s *jsiiProxy_SoftwareCatalog) InstanceFqn(key interface{}) *string {
+	if err := s.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		s,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (s *jsiiProxy_SoftwareCatalog) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

@@ -59,6 +59,10 @@ func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) validatePutSt
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetGeomapDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) validatePutViewParameters(value *DashboardWidgetGeomapDefinitionView) error {
 	return nil
 }

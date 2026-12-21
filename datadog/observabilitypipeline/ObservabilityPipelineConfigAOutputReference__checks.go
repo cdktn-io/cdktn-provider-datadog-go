@@ -93,6 +93,37 @@ func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateInterpol
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validatePutAnomalyDetectionParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*ObservabilityPipelineConfigAnomalyDetection:
+		value := value.(*[]*ObservabilityPipelineConfigAnomalyDetection)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*ObservabilityPipelineConfigAnomalyDetection:
+		value_ := value.([]*ObservabilityPipelineConfigAnomalyDetection)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*ObservabilityPipelineConfigAnomalyDetection; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validatePutDestinationParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -300,6 +331,14 @@ func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetTerra
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetUiMetadataParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

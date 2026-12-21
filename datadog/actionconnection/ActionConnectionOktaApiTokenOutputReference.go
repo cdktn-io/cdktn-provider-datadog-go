@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,8 @@ type ActionConnectionOktaApiTokenOutputReference interface {
 	cdktn.ComplexObject
 	ApiToken() *string
 	SetApiToken(val *string)
+	ApiTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ApiTokenAwsSecretsManagerInput() interface{}
 	ApiTokenInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -33,6 +35,8 @@ type ActionConnectionOktaApiTokenOutputReference interface {
 	CreationStack() *[]*string
 	Domain() *string
 	SetDomain(val *string)
+	DomainAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	DomainAwsSecretsManagerInput() interface{}
 	DomainInput() *string
 	// Experimental.
 	Fqn() *string
@@ -70,8 +74,12 @@ type ActionConnectionOktaApiTokenOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutApiTokenAwsSecretsManager(value *ActionConnectionOktaApiTokenApiTokenAwsSecretsManager)
+	PutDomainAwsSecretsManager(value *ActionConnectionOktaApiTokenDomainAwsSecretsManager)
 	ResetApiToken()
+	ResetApiTokenAwsSecretsManager()
 	ResetDomain()
+	ResetDomainAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -92,6 +100,26 @@ func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ApiToken() *stri
 	_jsii_.Get(
 		j,
 		"apiToken",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ApiTokenAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"apiTokenAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ApiTokenAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"apiTokenAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -142,6 +170,26 @@ func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) Domain() *string
 	_jsii_.Get(
 		j,
 		"domain",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) DomainAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"domainAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) DomainAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"domainAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) InterpolationFor
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) PutApiTokenAwsSecretsManager(value *ActionConnectionOktaApiTokenApiTokenAwsSecretsManager) {
+	if err := a.validatePutApiTokenAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putApiTokenAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) PutDomainAwsSecretsManager(value *ActionConnectionOktaApiTokenDomainAwsSecretsManager) {
+	if err := a.validatePutDomainAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putDomainAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ResetApiToken() {
 	_jsii_.InvokeVoid(
 		a,
@@ -496,10 +566,26 @@ func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ResetApiToken() 
 	)
 }
 
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ResetApiTokenAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetApiTokenAwsSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ResetDomain() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetDomain",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionOktaApiTokenOutputReference) ResetDomainAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetDomainAwsSecretsManager",
 		nil, // no parameters
 	)
 }

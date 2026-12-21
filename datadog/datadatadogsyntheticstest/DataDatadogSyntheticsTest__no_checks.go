@@ -7,6 +7,10 @@ package datadatadogsyntheticstest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogSyntheticsTest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogSyntheticsTest) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogSyntheticsTest) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataDatadogSyntheticsTest) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogSyntheticsTest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

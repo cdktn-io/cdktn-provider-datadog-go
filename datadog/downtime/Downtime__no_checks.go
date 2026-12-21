@@ -7,6 +7,10 @@ package downtime
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_Downtime) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_Downtime) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_Downtime) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (d *jsiiProxy_Downtime) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_Downtime) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

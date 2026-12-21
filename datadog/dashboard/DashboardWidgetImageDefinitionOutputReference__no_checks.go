@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateInterp
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetImageDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -59,6 +63,10 @@ func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetCom
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetHasBackgroundParameters(val interface{}) error {
 	return nil
 }
@@ -67,11 +75,19 @@ func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetHas
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetHorizontalAlignParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetImageDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -88,6 +104,18 @@ func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetTer
 }
 
 func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetImageDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

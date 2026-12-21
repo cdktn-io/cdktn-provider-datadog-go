@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,10 +28,14 @@ type DashboardWidgetToplistDefinitionStyleDisplayOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Flat() DashboardWidgetToplistDefinitionStyleDisplayFlatOutputReference
+	FlatInput() *DashboardWidgetToplistDefinitionStyleDisplayFlat
 	// Experimental.
 	Fqn() *string
-	InternalValue() interface{}
-	SetInternalValue(val interface{})
+	InternalValue() *DashboardWidgetToplistDefinitionStyleDisplay
+	SetInternalValue(val *DashboardWidgetToplistDefinitionStyleDisplay)
+	Stacked() DashboardWidgetToplistDefinitionStyleDisplayStackedOutputReference
+	StackedInput() *DashboardWidgetToplistDefinitionStyleDisplayStacked
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,6 +71,11 @@ type DashboardWidgetToplistDefinitionStyleDisplayOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutFlat(value *DashboardWidgetToplistDefinitionStyleDisplayFlat)
+	PutStacked(value *DashboardWidgetToplistDefinitionStyleDisplayStacked)
+	ResetFlat()
+	ResetStacked()
+	ResetType()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -112,6 +121,26 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) Flat() DashboardWidgetToplistDefinitionStyleDisplayFlatOutputReference {
+	var returns DashboardWidgetToplistDefinitionStyleDisplayFlatOutputReference
+	_jsii_.Get(
+		j,
+		"flat",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) FlatInput() *DashboardWidgetToplistDefinitionStyleDisplayFlat {
+	var returns *DashboardWidgetToplistDefinitionStyleDisplayFlat
+	_jsii_.Get(
+		j,
+		"flatInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -122,11 +151,31 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) InternalValue() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) InternalValue() *DashboardWidgetToplistDefinitionStyleDisplay {
+	var returns *DashboardWidgetToplistDefinitionStyleDisplay
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) Stacked() DashboardWidgetToplistDefinitionStyleDisplayStackedOutputReference {
+	var returns DashboardWidgetToplistDefinitionStyleDisplayStackedOutputReference
+	_jsii_.Get(
+		j,
+		"stacked",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) StackedInput() *DashboardWidgetToplistDefinitionStyleDisplayStacked {
+	var returns *DashboardWidgetToplistDefinitionStyleDisplayStacked
+	_jsii_.Get(
+		j,
+		"stackedInput",
 		&returns,
 	)
 	return returns
@@ -173,29 +222,29 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 }
 
 
-func NewDashboardWidgetToplistDefinitionStyleDisplayOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetToplistDefinitionStyleDisplayOutputReference {
+func NewDashboardWidgetToplistDefinitionStyleDisplayOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetToplistDefinitionStyleDisplayOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
+	if err := validateNewDashboardWidgetToplistDefinitionStyleDisplayOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetToplistDefinitionStyleDisplayOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetToplistDefinitionStyleDisplayOutputReference_Override(d DashboardWidgetToplistDefinitionStyleDisplayOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
+func NewDashboardWidgetToplistDefinitionStyleDisplayOutputReference_Override(d DashboardWidgetToplistDefinitionStyleDisplayOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetToplistDefinitionStyleDisplayOutputReference",
-		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
+		[]interface{}{terraformResource, terraformAttribute},
 		d,
 	)
 }
@@ -222,7 +271,7 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference)S
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference)SetInternalValue(val interface{}) {
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference)SetInternalValue(val *DashboardWidgetToplistDefinitionStyleDisplay) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
@@ -450,6 +499,52 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) 
 	)
 
 	return returns
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) PutFlat(value *DashboardWidgetToplistDefinitionStyleDisplayFlat) {
+	if err := d.validatePutFlatParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putFlat",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) PutStacked(value *DashboardWidgetToplistDefinitionStyleDisplayStacked) {
+	if err := d.validatePutStackedParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putStacked",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) ResetFlat() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFlat",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) ResetStacked() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStacked",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) ResetType() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetType",
+		nil, // no parameters
+	)
 }
 
 func (d *jsiiProxy_DashboardWidgetToplistDefinitionStyleDisplayOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

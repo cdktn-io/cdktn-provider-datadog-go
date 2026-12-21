@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,9 +34,13 @@ type ActionConnectionGcpServiceAccountOutputReference interface {
 	SetInternalValue(val interface{})
 	PrivateKey() *string
 	SetPrivateKey(val *string)
+	PrivateKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	PrivateKeyAwsSecretsManagerInput() interface{}
 	PrivateKeyInput() *string
 	ServiceAccountEmail() *string
 	SetServiceAccountEmail(val *string)
+	ServiceAccountEmailAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ServiceAccountEmailAwsSecretsManagerInput() interface{}
 	ServiceAccountEmailInput() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -70,8 +74,12 @@ type ActionConnectionGcpServiceAccountOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutPrivateKeyAwsSecretsManager(value *ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager)
+	PutServiceAccountEmailAwsSecretsManager(value *ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager)
 	ResetPrivateKey()
+	ResetPrivateKeyAwsSecretsManager()
 	ResetServiceAccountEmail()
+	ResetServiceAccountEmailAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -147,6 +155,26 @@ func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PrivateKey(
 	return returns
 }
 
+func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PrivateKeyAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"privateKeyAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PrivateKeyAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"privateKeyAwsSecretsManagerInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PrivateKeyInput() *string {
 	var returns *string
 	_jsii_.Get(
@@ -162,6 +190,26 @@ func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ServiceAcco
 	_jsii_.Get(
 		j,
 		"serviceAccountEmail",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ServiceAccountEmailAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"serviceAccountEmailAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ServiceAccountEmailAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"serviceAccountEmailAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) Interpolati
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PutPrivateKeyAwsSecretsManager(value *ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager) {
+	if err := a.validatePutPrivateKeyAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putPrivateKeyAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) PutServiceAccountEmailAwsSecretsManager(value *ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager) {
+	if err := a.validatePutServiceAccountEmailAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putServiceAccountEmailAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ResetPrivateKey() {
 	_jsii_.InvokeVoid(
 		a,
@@ -496,10 +566,26 @@ func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ResetPrivat
 	)
 }
 
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ResetPrivateKeyAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetPrivateKeyAwsSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ResetServiceAccountEmail() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetServiceAccountEmail",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionGcpServiceAccountOutputReference) ResetServiceAccountEmailAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetServiceAccountEmailAwsSecretsManager",
 		nil, // no parameters
 	)
 }

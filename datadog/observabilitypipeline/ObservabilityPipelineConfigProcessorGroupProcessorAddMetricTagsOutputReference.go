@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputRefere
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Tag() ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsTagList
+	Tag() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	TagInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -133,8 +133,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTa
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference) Tag() ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsTagList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsTagList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference) Tag() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList {
+	var returns ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	_jsii_.Get(
 		j,
 		"tag",

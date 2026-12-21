@@ -7,6 +7,10 @@ package incidentnotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentNotificationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentNotificationRule) validateGetStringMapAttributeParame
 }
 
 func (i *jsiiProxy_IncidentNotificationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentNotificationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

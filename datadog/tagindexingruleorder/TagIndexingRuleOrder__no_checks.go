@@ -7,6 +7,10 @@ package tagindexingruleorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagIndexingRuleOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagIndexingRuleOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagIndexingRuleOrder) validateGetStringMapAttributeParameters
 }
 
 func (t *jsiiProxy_TagIndexingRuleOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagIndexingRuleOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

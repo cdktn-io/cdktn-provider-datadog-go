@@ -16,6 +16,7 @@ func init() {
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "accountTags", GoGetter: "AccountTags"},
 			_jsii_.MemberProperty{JsiiProperty: "accountTagsInput", GoGetter: "AccountTagsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "automute", GoGetter: "Automute"},
@@ -47,11 +48,14 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "hostFiltersInput", GoGetter: "HostFiltersInput"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isCspmEnabled", GoGetter: "IsCspmEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isCspmEnabledInput", GoGetter: "IsCspmEnabledInput"},
 			_jsii_.MemberProperty{JsiiProperty: "isGlobalLocationEnabled", GoGetter: "IsGlobalLocationEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isGlobalLocationEnabledInput", GoGetter: "IsGlobalLocationEnabledInput"},
+			_jsii_.MemberProperty{JsiiProperty: "isOrgFolderResourceCollectionEnabled", GoGetter: "IsOrgFolderResourceCollectionEnabled"},
+			_jsii_.MemberProperty{JsiiProperty: "isOrgFolderResourceCollectionEnabledInput", GoGetter: "IsOrgFolderResourceCollectionEnabledInput"},
 			_jsii_.MemberProperty{JsiiProperty: "isPerProjectQuotaEnabled", GoGetter: "IsPerProjectQuotaEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isPerProjectQuotaEnabledInput", GoGetter: "IsPerProjectQuotaEnabledInput"},
 			_jsii_.MemberProperty{JsiiProperty: "isResourceChangeCollectionEnabled", GoGetter: "IsResourceChangeCollectionEnabled"},
@@ -69,10 +73,13 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "moveToId", GoMethod: "MoveToId"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
 			_jsii_.MemberMethod{JsiiMethod: "overrideLogicalId", GoMethod: "OverrideLogicalId"},
+			_jsii_.MemberProperty{JsiiProperty: "projectFilterConfigs", GoGetter: "ProjectFilterConfigs"},
+			_jsii_.MemberProperty{JsiiProperty: "projectFilterConfigsInput", GoGetter: "ProjectFilterConfigsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "provider", GoGetter: "Provider"},
 			_jsii_.MemberProperty{JsiiProperty: "provisioners", GoGetter: "Provisioners"},
 			_jsii_.MemberMethod{JsiiMethod: "putMetricNamespaceConfigs", GoMethod: "PutMetricNamespaceConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "putMonitoredResourceConfigs", GoMethod: "PutMonitoredResourceConfigs"},
+			_jsii_.MemberMethod{JsiiMethod: "putProjectFilterConfigs", GoMethod: "PutProjectFilterConfigs"},
 			_jsii_.MemberProperty{JsiiProperty: "rawOverrides", GoGetter: "RawOverrides"},
 			_jsii_.MemberProperty{JsiiProperty: "regionFilterConfigs", GoGetter: "RegionFilterConfigs"},
 			_jsii_.MemberProperty{JsiiProperty: "regionFilterConfigsInput", GoGetter: "RegionFilterConfigsInput"},
@@ -83,12 +90,14 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetHostFilters", GoMethod: "ResetHostFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "resetIsCspmEnabled", GoMethod: "ResetIsCspmEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetIsGlobalLocationEnabled", GoMethod: "ResetIsGlobalLocationEnabled"},
+			_jsii_.MemberMethod{JsiiMethod: "resetIsOrgFolderResourceCollectionEnabled", GoMethod: "ResetIsOrgFolderResourceCollectionEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetIsPerProjectQuotaEnabled", GoMethod: "ResetIsPerProjectQuotaEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetIsResourceChangeCollectionEnabled", GoMethod: "ResetIsResourceChangeCollectionEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetIsSecurityCommandCenterEnabled", GoMethod: "ResetIsSecurityCommandCenterEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetMetricNamespaceConfigs", GoMethod: "ResetMetricNamespaceConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resetMonitoredResourceConfigs", GoMethod: "ResetMonitoredResourceConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resetOverrideLogicalId", GoMethod: "ResetOverrideLogicalId"},
+			_jsii_.MemberMethod{JsiiMethod: "resetProjectFilterConfigs", GoMethod: "ResetProjectFilterConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resetRegionFilterConfigs", GoMethod: "ResetRegionFilterConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resetResourceCollectionEnabled", GoMethod: "ResetResourceCollectionEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "resourceCollectionEnabled", GoGetter: "ResourceCollectionEnabled"},
@@ -185,9 +194,13 @@ func init() {
 		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs",
 		reflect.TypeOf((*IntegrationGcpStsMonitoredResourceConfigs)(nil)).Elem(),
 	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs",
+		reflect.TypeOf((*IntegrationGcpStsProjectFilterConfigs)(nil)).Elem(),
+	)
 	_jsii_.RegisterClass(
-		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigsList",
-		reflect.TypeOf((*IntegrationGcpStsMonitoredResourceConfigsList)(nil)).Elem(),
+		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList",
+		reflect.TypeOf((*IntegrationGcpStsProjectFilterConfigsList)(nil)).Elem(),
 		[]_jsii_.Member{
 			_jsii_.MemberMethod{JsiiMethod: "allWithMapKey", GoMethod: "AllWithMapKey"},
 			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
@@ -202,14 +215,14 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "wrapsSet", GoGetter: "WrapsSet"},
 		},
 		func() interface{} {
-			j := jsiiProxy_IntegrationGcpStsMonitoredResourceConfigsList{}
+			j := jsiiProxy_IntegrationGcpStsProjectFilterConfigsList{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexList)
 			return &j
 		},
 	)
 	_jsii_.RegisterClass(
-		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigsOutputReference",
-		reflect.TypeOf((*IntegrationGcpStsMonitoredResourceConfigsOutputReference)(nil)).Elem(),
+		"@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference",
+		reflect.TypeOf((*IntegrationGcpStsProjectFilterConfigsOutputReference)(nil)).Elem(),
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
@@ -240,7 +253,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "typeInput", GoGetter: "TypeInput"},
 		},
 		func() interface{} {
-			j := jsiiProxy_IntegrationGcpStsMonitoredResourceConfigsOutputReference{}
+			j := jsiiProxy_IntegrationGcpStsProjectFilterConfigsOutputReference{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
 			return &j
 		},

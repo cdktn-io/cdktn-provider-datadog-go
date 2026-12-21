@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference interface {
 	cdktn.ComplexObject
-	AudienceFilters() PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference
+	AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	AudienceFiltersInput() *PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFilters
 	// the index of the complex object in a list.
 	// Experimental.
@@ -120,8 +120,8 @@ type jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryOutputRefe
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference) AudienceFilters() PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference {
-	var returns PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryAudienceFiltersOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestRumRequestQueryOutputReference) AudienceFilters() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference
 	_jsii_.Get(
 		j,
 		"audienceFilters",

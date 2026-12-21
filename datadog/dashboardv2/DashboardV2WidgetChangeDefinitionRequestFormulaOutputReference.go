@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type DashboardV2WidgetChangeDefinitionRequestFormulaOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() DashboardV2WidgetChangeDefinitionRequestFormulaConditionalFormatsList
+	ConditionalFormats() DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -190,8 +190,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestFormulaOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestFormulaOutputReference) ConditionalFormats() DashboardV2WidgetChangeDefinitionRequestFormulaConditionalFormatsList {
-	var returns DashboardV2WidgetChangeDefinitionRequestFormulaConditionalFormatsList
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestFormulaOutputReference) ConditionalFormats() DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns DashboardV2WidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",

@@ -7,6 +7,10 @@ package datadatadogcsmthreatspolicies
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogCsmThreatsPolicies) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogCsmThreatsPolicies) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogCsmThreatsPolicies) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataDatadogCsmThreatsPolicies) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogCsmThreatsPolicies) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,14 +5,14 @@ package azureucconfig
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/azureucconfig/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/azureucconfig/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/azure_uc_config datadog_azure_uc_config}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/azure_uc_config datadog_azure_uc_config}.
 type AzureUcConfig interface {
 	cdktn.TerraformResource
 	AccountId() *string
@@ -20,7 +20,7 @@ type AzureUcConfig interface {
 	AccountIdInput() *string
 	ActualBillConfig() AzureUcConfigActualBillConfigOutputReference
 	ActualBillConfigInput() interface{}
-	AmortizedBillConfig() AzureUcConfigAmortizedBillConfigOutputReference
+	AmortizedBillConfig() AzureUcConfigActualBillConfigOutputReference
 	AmortizedBillConfigInput() interface{}
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
@@ -80,6 +80,9 @@ type AzureUcConfig interface {
 	// Experimental.
 	TerraformResourceType() *string
 	UpdatedAt() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -107,6 +110,9 @@ type AzureUcConfig interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -244,8 +250,8 @@ func (j *jsiiProxy_AzureUcConfig) ActualBillConfigInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_AzureUcConfig) AmortizedBillConfig() AzureUcConfigAmortizedBillConfigOutputReference {
-	var returns AzureUcConfigAmortizedBillConfigOutputReference
+func (j *jsiiProxy_AzureUcConfig) AmortizedBillConfig() AzureUcConfigActualBillConfigOutputReference {
+	var returns AzureUcConfigActualBillConfigOutputReference
 	_jsii_.Get(
 		j,
 		"amortizedBillConfig",
@@ -525,7 +531,7 @@ func (j *jsiiProxy_AzureUcConfig) UpdatedAt() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/azure_uc_config datadog_azure_uc_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/azure_uc_config datadog_azure_uc_config} Resource.
 func NewAzureUcConfig(scope constructs.Construct, id *string, config *AzureUcConfigConfig) AzureUcConfig {
 	_init_.Initialize()
 
@@ -543,7 +549,7 @@ func NewAzureUcConfig(scope constructs.Construct, id *string, config *AzureUcCon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/azure_uc_config datadog_azure_uc_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/azure_uc_config datadog_azure_uc_config} Resource.
 func NewAzureUcConfig_Override(a AzureUcConfig, scope constructs.Construct, id *string, config *AzureUcConfigConfig) {
 	_init_.Initialize()
 
@@ -758,6 +764,17 @@ func AzureUcConfig_TfResourceType() *string {
 	return returns
 }
 
+func (a *jsiiProxy_AzureUcConfig) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := a.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (a *jsiiProxy_AzureUcConfig) AddMoveTarget(moveTarget *string) {
 	if err := a.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -946,6 +963,22 @@ func (a *jsiiProxy_AzureUcConfig) ImportFrom(id *string, provider cdktn.Terrafor
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (a *jsiiProxy_AzureUcConfig) InstanceFqn(key interface{}) *string {
+	if err := a.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		a,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (a *jsiiProxy_AzureUcConfig) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

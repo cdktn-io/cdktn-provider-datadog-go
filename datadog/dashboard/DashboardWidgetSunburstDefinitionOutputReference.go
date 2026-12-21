@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetSunburstDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetSunburstDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -45,7 +45,7 @@ type DashboardWidgetSunburstDefinitionOutputReference interface {
 	SetInternalValue(val *DashboardWidgetSunburstDefinition)
 	LegendInline() DashboardWidgetSunburstDefinitionLegendInlineOutputReference
 	LegendInlineInput() *DashboardWidgetSunburstDefinitionLegendInline
-	LegendTable() DashboardWidgetSunburstDefinitionLegendTableOutputReference
+	LegendTable() DashboardWidgetPointPlotDefinitionLegendOutputReference
 	LegendTableInput() *DashboardWidgetSunburstDefinitionLegendTable
 	LiveSpan() *string
 	SetLiveSpan(val *string)
@@ -60,6 +60,8 @@ type DashboardWidgetSunburstDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetSunburstDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -97,6 +99,7 @@ type DashboardWidgetSunburstDefinitionOutputReference interface {
 	PutLegendInline(value *DashboardWidgetSunburstDefinitionLegendInline)
 	PutLegendTable(value *DashboardWidgetSunburstDefinitionLegendTable)
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetSunburstDefinitionTime)
 	ResetCustomLink()
 	ResetDescription()
 	ResetHideIncompleteCostData()
@@ -105,6 +108,7 @@ type DashboardWidgetSunburstDefinitionOutputReference interface {
 	ResetLegendTable()
 	ResetLiveSpan()
 	ResetRequest()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -153,8 +157,8 @@ func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) CreationSta
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) CustomLink() DashboardWidgetSunburstDefinitionCustomLinkList {
-	var returns DashboardWidgetSunburstDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -273,8 +277,8 @@ func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) LegendInlin
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) LegendTable() DashboardWidgetSunburstDefinitionLegendTableOutputReference {
-	var returns DashboardWidgetSunburstDefinitionLegendTableOutputReference
+func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) LegendTable() DashboardWidgetPointPlotDefinitionLegendOutputReference {
+	var returns DashboardWidgetPointPlotDefinitionLegendOutputReference
 	_jsii_.Get(
 		j,
 		"legendTable",
@@ -348,6 +352,26 @@ func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) TerraformRe
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) TimeInput() *DashboardWidgetSunburstDefinitionTime {
+	var returns *DashboardWidgetSunburstDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -803,6 +827,17 @@ func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) PutRequest(
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) PutTime(value *DashboardWidgetSunburstDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) ResetCustomLink() {
 	_jsii_.InvokeVoid(
 		d,
@@ -863,6 +898,14 @@ func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) ResetReques
 	_jsii_.InvokeVoid(
 		d,
 		"resetRequest",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetSunburstDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

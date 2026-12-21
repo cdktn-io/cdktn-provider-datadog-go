@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetScatterplotDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) validatePutXaxisParameters(value *DashboardWidgetScatterplotDefinitionXaxis) error {
 	return nil
 }

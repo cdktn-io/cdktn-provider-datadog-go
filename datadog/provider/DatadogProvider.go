@@ -5,14 +5,14 @@ package provider
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/provider/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/provider/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs datadog}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs datadog}.
 type DatadogProvider interface {
 	cdktn.TerraformProvider
 	Alias() *string
@@ -65,6 +65,9 @@ type DatadogProvider interface {
 	HttpClientRetryEnabled() *string
 	SetHttpClientRetryEnabled(val *string)
 	HttpClientRetryEnabledInput() *string
+	HttpClientRetryJitter() *float64
+	SetHttpClientRetryJitter(val *float64)
+	HttpClientRetryJitterInput() *float64
 	HttpClientRetryMaxRetries() *float64
 	SetHttpClientRetryMaxRetries(val *float64)
 	HttpClientRetryMaxRetriesInput() *float64
@@ -89,9 +92,15 @@ type DatadogProvider interface {
 	TerraformProviderSource() *string
 	// Experimental.
 	TerraformResourceType() *string
+	UsePup() interface{}
+	SetUsePup(val interface{})
+	UsePupInput() interface{}
 	Validate() *string
 	SetValidate(val *string)
 	ValidateInput() *string
+	WorkloadIdentityTokenTag() *string
+	SetWorkloadIdentityTokenTag(val *string)
+	WorkloadIdentityTokenTagInput() *string
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -124,6 +133,7 @@ type DatadogProvider interface {
 	ResetHttpClientRetryBackoffBase()
 	ResetHttpClientRetryBackoffMultiplier()
 	ResetHttpClientRetryEnabled()
+	ResetHttpClientRetryJitter()
 	ResetHttpClientRetryMaxRetries()
 	ResetHttpClientRetryTimeout()
 	ResetIgnoreTagKeys()
@@ -131,7 +141,9 @@ type DatadogProvider interface {
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetUsePup()
 	ResetValidate()
+	ResetWorkloadIdentityTokenTag()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -479,6 +491,26 @@ func (j *jsiiProxy_DatadogProvider) HttpClientRetryEnabledInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DatadogProvider) HttpClientRetryJitter() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"httpClientRetryJitter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DatadogProvider) HttpClientRetryJitterInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"httpClientRetryJitterInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DatadogProvider) HttpClientRetryMaxRetries() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -619,6 +651,26 @@ func (j *jsiiProxy_DatadogProvider) TerraformResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DatadogProvider) UsePup() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"usePup",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DatadogProvider) UsePupInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"usePupInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DatadogProvider) Validate() *string {
 	var returns *string
 	_jsii_.Get(
@@ -639,8 +691,28 @@ func (j *jsiiProxy_DatadogProvider) ValidateInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DatadogProvider) WorkloadIdentityTokenTag() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"workloadIdentityTokenTag",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs datadog} Resource.
+func (j *jsiiProxy_DatadogProvider) WorkloadIdentityTokenTagInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"workloadIdentityTokenTagInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs datadog} Resource.
 func NewDatadogProvider(scope constructs.Construct, id *string, config *DatadogProviderConfig) DatadogProvider {
 	_init_.Initialize()
 
@@ -658,7 +730,7 @@ func NewDatadogProvider(scope constructs.Construct, id *string, config *DatadogP
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs datadog} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs datadog} Resource.
 func NewDatadogProvider_Override(d DatadogProvider, scope constructs.Construct, id *string, config *DatadogProviderConfig) {
 	_init_.Initialize()
 
@@ -784,6 +856,14 @@ func (j *jsiiProxy_DatadogProvider)SetHttpClientRetryEnabled(val *string) {
 	)
 }
 
+func (j *jsiiProxy_DatadogProvider)SetHttpClientRetryJitter(val *float64) {
+	_jsii_.Set(
+		j,
+		"httpClientRetryJitter",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DatadogProvider)SetHttpClientRetryMaxRetries(val *float64) {
 	_jsii_.Set(
 		j,
@@ -816,10 +896,29 @@ func (j *jsiiProxy_DatadogProvider)SetOrgUuid(val *string) {
 	)
 }
 
+func (j *jsiiProxy_DatadogProvider)SetUsePup(val interface{}) {
+	if err := j.validateSetUsePupParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"usePup",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DatadogProvider)SetValidate(val *string) {
 	_jsii_.Set(
 		j,
 		"validate",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DatadogProvider)SetWorkloadIdentityTokenTag(val *string) {
+	_jsii_.Set(
+		j,
+		"workloadIdentityTokenTag",
 		val,
 	)
 }
@@ -1072,6 +1171,14 @@ func (d *jsiiProxy_DatadogProvider) ResetHttpClientRetryEnabled() {
 	)
 }
 
+func (d *jsiiProxy_DatadogProvider) ResetHttpClientRetryJitter() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHttpClientRetryJitter",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DatadogProvider) ResetHttpClientRetryMaxRetries() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1112,10 +1219,26 @@ func (d *jsiiProxy_DatadogProvider) ResetOverrideLogicalId() {
 	)
 }
 
+func (d *jsiiProxy_DatadogProvider) ResetUsePup() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetUsePup",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DatadogProvider) ResetValidate() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetValidate",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DatadogProvider) ResetWorkloadIdentityTokenTag() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetWorkloadIdentityTokenTag",
 		nil, // no parameters
 	)
 }

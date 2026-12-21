@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,9 +16,9 @@ type ObservabilityPipelineConfigDestinationElasticsearchOutputReference interfac
 	ApiVersion() *string
 	SetApiVersion(val *string)
 	ApiVersionInput() *string
-	Auth() ObservabilityPipelineConfigDestinationElasticsearchAuthList
+	Auth() ObservabilityPipelineConfigDestinationClickhouseAuthList
 	AuthInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationElasticsearchBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	BulkIndex() *string
 	SetBulkIndex(val *string)
@@ -33,7 +33,7 @@ type ObservabilityPipelineConfigDestinationElasticsearchOutputReference interfac
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compression() ObservabilityPipelineConfigDestinationElasticsearchCompressionList
+	Compression() ObservabilityPipelineConfigDestinationClickhouseCompressionList
 	CompressionInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -66,7 +66,7 @@ type ObservabilityPipelineConfigDestinationElasticsearchOutputReference interfac
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationElasticsearchTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -143,8 +143,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Auth() ObservabilityPipelineConfigDestinationElasticsearchAuthList {
-	var returns ObservabilityPipelineConfigDestinationElasticsearchAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Auth() ObservabilityPipelineConfigDestinationClickhouseAuthList {
+	var returns ObservabilityPipelineConfigDestinationClickhouseAuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -163,8 +163,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationElasticsearchBufferList {
-	var returns ObservabilityPipelineConfigDestinationElasticsearchBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -223,8 +223,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Compression() ObservabilityPipelineConfigDestinationElasticsearchCompressionList {
-	var returns ObservabilityPipelineConfigDestinationElasticsearchCompressionList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Compression() ObservabilityPipelineConfigDestinationClickhouseCompressionList {
+	var returns ObservabilityPipelineConfigDestinationClickhouseCompressionList
 	_jsii_.Get(
 		j,
 		"compression",
@@ -393,8 +393,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Tls() ObservabilityPipelineConfigDestinationElasticsearchTlsList {
-	var returns ObservabilityPipelineConfigDestinationElasticsearchTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationElasticsearchOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

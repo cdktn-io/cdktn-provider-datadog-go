@@ -55,7 +55,19 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) validatePutE
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) validatePutMarkerParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) validatePutRequestParameters(value interface{}) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetHeatmapDefinitionTime) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionOutputReference) validatePutXaxisParameters(value *DashboardWidgetHeatmapDefinitionXaxis) error {
 	return nil
 }
 

@@ -93,6 +93,39 @@ func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validateInter
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutApiPasswordAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutApiUsernameAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validatePutSdkKeyAwsSecretsManagerParameters(value *ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionConfigCatSdkKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")

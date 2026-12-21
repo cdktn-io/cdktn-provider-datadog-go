@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationHttpClientOutputReference interface {
 	AuthStrategy() *string
 	SetAuthStrategy(val *string)
 	AuthStrategyInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationHttpClientBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,6 +35,9 @@ type ObservabilityPipelineConfigDestinationHttpClientOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	CustomKey() *string
+	SetCustomKey(val *string)
+	CustomKeyInput() *string
 	Encoding() *string
 	SetEncoding(val *string)
 	EncodingInput() *string
@@ -53,7 +56,7 @@ type ObservabilityPipelineConfigDestinationHttpClientOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationHttpClientTlsList
+	Tls() ObservabilityPipelineConfigSourceHttpClientTlsList
 	TlsInput() interface{}
 	TokenKey() *string
 	SetTokenKey(val *string)
@@ -94,6 +97,7 @@ type ObservabilityPipelineConfigDestinationHttpClientOutputReference interface {
 	ResetAuthStrategy()
 	ResetBuffer()
 	ResetCompression()
+	ResetCustomKey()
 	ResetPasswordKey()
 	ResetTls()
 	ResetTokenKey()
@@ -134,8 +138,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) Buffer() ObservabilityPipelineConfigDestinationHttpClientBufferList {
-	var returns ObservabilityPipelineConfigDestinationHttpClientBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -199,6 +203,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) CustomKey() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customKey",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) CustomKeyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customKeyInput",
 		&returns,
 	)
 	return returns
@@ -284,8 +308,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) Tls() ObservabilityPipelineConfigDestinationHttpClientTlsList {
-	var returns ObservabilityPipelineConfigDestinationHttpClientTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) Tls() ObservabilityPipelineConfigSourceHttpClientTlsList {
+	var returns ObservabilityPipelineConfigSourceHttpClientTlsList
 	_jsii_.Get(
 		j,
 		"tls",
@@ -421,6 +445,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference)SetCustomKey(val *string) {
+	if err := j.validateSetCustomKeyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"customKey",
 		val,
 	)
 }
@@ -752,6 +787,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReferen
 	_jsii_.InvokeVoid(
 		o,
 		"resetCompression",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationHttpClientOutputReference) ResetCustomKey() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetCustomKey",
 		nil, // no parameters
 	)
 }

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,15 +28,21 @@ type DashboardWidgetTopologyMapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetTopologyMapDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
 	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetTopologyMapDefinition
 	SetInternalValue(val *DashboardWidgetTopologyMapDefinition)
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	Request() DashboardWidgetTopologyMapDefinitionRequestList
 	RequestInput() interface{}
 	// Experimental.
@@ -47,6 +53,8 @@ type DashboardWidgetTopologyMapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetTopologyMapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -82,9 +90,13 @@ type DashboardWidgetTopologyMapDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetTopologyMapDefinitionTime)
 	ResetCustomLink()
 	ResetDescription()
+	ResetHideIncompleteCostData()
+	ResetLiveSpan()
 	ResetRequest()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -133,8 +145,8 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) CustomLink() DashboardWidgetTopologyMapDefinitionCustomLinkList {
-	var returns DashboardWidgetTopologyMapDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -183,11 +195,51 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) Fqn() *s
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) InternalValue() *DashboardWidgetTopologyMapDefinition {
 	var returns *DashboardWidgetTopologyMapDefinition
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -228,6 +280,26 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) Terrafor
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) TimeInput() *DashboardWidgetTopologyMapDefinitionTime {
+	var returns *DashboardWidgetTopologyMapDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -354,6 +426,17 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference)SetDescri
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference)SetInternalValue(val *DashboardWidgetTopologyMapDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -361,6 +444,17 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference)SetIntern
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -628,6 +722,17 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) PutReque
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) PutTime(value *DashboardWidgetTopologyMapDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetCustomLink() {
 	_jsii_.InvokeVoid(
 		d,
@@ -644,10 +749,34 @@ func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetDes
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetRequest() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetRequest",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetTopologyMapDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

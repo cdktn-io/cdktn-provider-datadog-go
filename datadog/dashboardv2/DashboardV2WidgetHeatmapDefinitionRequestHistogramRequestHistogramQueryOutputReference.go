@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutp
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery
 	SetInternalValue(val *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery)
-	MetricQuery() DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference
+	MetricQuery() DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	MetricQueryInput() *DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -132,8 +132,8 @@ func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHist
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutputReference) MetricQuery() DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference {
-	var returns DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryOutputReference) MetricQuery() DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	_jsii_.Get(
 		j,
 		"metricQuery",

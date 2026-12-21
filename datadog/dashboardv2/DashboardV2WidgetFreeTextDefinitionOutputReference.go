@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -64,7 +64,7 @@ type DashboardV2WidgetFreeTextDefinitionOutputReference interface {
 	SetTextAlign(val *string)
 	TextAlignInput() *string
 	TextInput() *string
-	Time() DashboardV2WidgetFreeTextDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetFreeTextDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -356,8 +356,8 @@ func (j *jsiiProxy_DashboardV2WidgetFreeTextDefinitionOutputReference) TextInput
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetFreeTextDefinitionOutputReference) Time() DashboardV2WidgetFreeTextDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetFreeTextDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetFreeTextDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

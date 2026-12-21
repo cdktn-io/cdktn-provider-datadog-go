@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationSocketOutputReference interface {
 	AddressKey() *string
 	SetAddressKey(val *string)
 	AddressKeyInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationSocketBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -38,7 +38,7 @@ type ObservabilityPipelineConfigDestinationSocketOutputReference interface {
 	EncodingInput() *string
 	// Experimental.
 	Fqn() *string
-	Framing() ObservabilityPipelineConfigDestinationSocketFramingList
+	Framing() ObservabilityPipelineConfigSourceSocketFramingList
 	FramingInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
@@ -53,7 +53,7 @@ type ObservabilityPipelineConfigDestinationSocketOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationSocketTlsList
+	Tls() ObservabilityPipelineConfigSourceHttpClientTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -121,8 +121,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Buffer() ObservabilityPipelineConfigDestinationSocketBufferList {
-	var returns ObservabilityPipelineConfigDestinationSocketBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -201,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Framing() ObservabilityPipelineConfigDestinationSocketFramingList {
-	var returns ObservabilityPipelineConfigDestinationSocketFramingList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Framing() ObservabilityPipelineConfigSourceSocketFramingList {
+	var returns ObservabilityPipelineConfigSourceSocketFramingList
 	_jsii_.Get(
 		j,
 		"framing",
@@ -271,8 +271,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Tls() ObservabilityPipelineConfigDestinationSocketTlsList {
-	var returns ObservabilityPipelineConfigDestinationSocketTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSocketOutputReference) Tls() ObservabilityPipelineConfigSourceHttpClientTlsList {
+	var returns ObservabilityPipelineConfigSourceHttpClientTlsList
 	_jsii_.Get(
 		j,
 		"tls",

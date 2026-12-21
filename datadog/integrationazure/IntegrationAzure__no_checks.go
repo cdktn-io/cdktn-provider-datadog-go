@@ -7,6 +7,10 @@ package integrationazure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationAzure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAzure) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationAzure) validateGetStringMapAttributeParameters(ter
 }
 
 func (i *jsiiProxy_IntegrationAzure) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationAzure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

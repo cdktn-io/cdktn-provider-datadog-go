@@ -63,6 +63,10 @@ func (j *jsiiProxy_PowerpackV2WidgetSloListDefinitionRequestOutputReference) val
 	return nil
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetSloListDefinitionRequestOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetSloListDefinitionRequestOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }

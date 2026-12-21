@@ -5,17 +5,17 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/action_connection datadog_action_connection}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection datadog_action_connection}.
 type ActionConnection interface {
 	cdktn.TerraformResource
-	Anthropic() ActionConnectionAnthropicOutputReference
+	Anthropic() ActionConnectionGitlabOutputReference
 	AnthropicInput() interface{}
 	Asana() ActionConnectionAsanaOutputReference
 	AsanaInput() interface{}
@@ -25,9 +25,9 @@ type ActionConnection interface {
 	AzureInput() interface{}
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
-	CircleCi() ActionConnectionCircleCiOutputReference
+	CircleCi() ActionConnectionGitlabOutputReference
 	CircleCiInput() interface{}
-	Clickup() ActionConnectionClickupOutputReference
+	Clickup() ActionConnectionGitlabOutputReference
 	ClickupInput() interface{}
 	Cloudflare() ActionConnectionCloudflareOutputReference
 	CloudflareInput() interface{}
@@ -49,7 +49,10 @@ type ActionConnection interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
-	Fastly() ActionConnectionFastlyOutputReference
+	EffectiveTags() *[]*string
+	ExternalSecretsManager() ActionConnectionExternalSecretsManagerOutputReference
+	ExternalSecretsManagerInput() interface{}
+	Fastly() ActionConnectionSplitOutputReference
 	FastlyInput() interface{}
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
@@ -63,16 +66,16 @@ type ActionConnection interface {
 	FriendlyUniqueId() *string
 	Gcp() ActionConnectionGcpOutputReference
 	GcpInput() interface{}
-	Gemini() ActionConnectionGeminiOutputReference
+	Gemini() ActionConnectionSplitOutputReference
 	GeminiInput() interface{}
 	Gitlab() ActionConnectionGitlabOutputReference
 	GitlabInput() interface{}
-	GreyNoise() ActionConnectionGreyNoiseOutputReference
+	GreyNoise() ActionConnectionSplitOutputReference
 	GreyNoiseInput() interface{}
 	Http() ActionConnectionHttpOutputReference
 	HttpInput() interface{}
 	Id() *string
-	LaunchDarkly() ActionConnectionLaunchDarklyOutputReference
+	LaunchDarkly() ActionConnectionGitlabOutputReference
 	LaunchDarklyInput() interface{}
 	// Experimental.
 	Lifecycle() *cdktn.TerraformResourceLifecycle
@@ -83,11 +86,11 @@ type ActionConnection interface {
 	NameInput() *string
 	// The tree node.
 	Node() constructs.Node
-	Notion() ActionConnectionNotionOutputReference
+	Notion() ActionConnectionGitlabOutputReference
 	NotionInput() interface{}
 	Okta() ActionConnectionOktaOutputReference
 	OktaInput() interface{}
-	Openai() ActionConnectionOpenaiOutputReference
+	Openai() ActionConnectionGitlabOutputReference
 	OpenaiInput() interface{}
 	// Experimental.
 	Provider() cdktn.TerraformProvider
@@ -103,16 +106,22 @@ type ActionConnection interface {
 	ServiceNowInput() interface{}
 	Split() ActionConnectionSplitOutputReference
 	SplitInput() interface{}
-	Statsig() ActionConnectionStatsigOutputReference
+	Statsig() ActionConnectionSplitOutputReference
 	StatsigInput() interface{}
+	Tags() *[]*string
+	SetTags(val *[]*string)
+	TagsInput() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
-	VirusTotal() ActionConnectionVirusTotalOutputReference
+	VirusTotal() ActionConnectionSplitOutputReference
 	VirusTotalInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -140,6 +149,9 @@ type ActionConnection interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -201,6 +213,7 @@ type ActionConnection interface {
 	PutCloudflare(value *ActionConnectionCloudflare)
 	PutConfigCat(value *ActionConnectionConfigCat)
 	PutDatadog(value *ActionConnectionDatadog)
+	PutExternalSecretsManager(value *ActionConnectionExternalSecretsManager)
 	PutFastly(value *ActionConnectionFastly)
 	PutFreshservice(value *ActionConnectionFreshservice)
 	PutGcp(value *ActionConnectionGcp)
@@ -238,6 +251,7 @@ type ActionConnection interface {
 	ResetCloudflare()
 	ResetConfigCat()
 	ResetDatadog()
+	ResetExternalSecretsManager()
 	ResetFastly()
 	ResetFreshservice()
 	ResetGcp()
@@ -255,6 +269,7 @@ type ActionConnection interface {
 	ResetServiceNow()
 	ResetSplit()
 	ResetStatsig()
+	ResetTags()
 	ResetVirusTotal()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -283,8 +298,8 @@ type jsiiProxy_ActionConnection struct {
 	internal.Type__cdktnTerraformResource
 }
 
-func (j *jsiiProxy_ActionConnection) Anthropic() ActionConnectionAnthropicOutputReference {
-	var returns ActionConnectionAnthropicOutputReference
+func (j *jsiiProxy_ActionConnection) Anthropic() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"anthropic",
@@ -373,8 +388,8 @@ func (j *jsiiProxy_ActionConnection) CdktfStack() cdktn.TerraformStack {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) CircleCi() ActionConnectionCircleCiOutputReference {
-	var returns ActionConnectionCircleCiOutputReference
+func (j *jsiiProxy_ActionConnection) CircleCi() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"circleCi",
@@ -393,8 +408,8 @@ func (j *jsiiProxy_ActionConnection) CircleCiInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Clickup() ActionConnectionClickupOutputReference {
-	var returns ActionConnectionClickupOutputReference
+func (j *jsiiProxy_ActionConnection) Clickup() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"clickup",
@@ -513,8 +528,38 @@ func (j *jsiiProxy_ActionConnection) DependsOn() *[]*string {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Fastly() ActionConnectionFastlyOutputReference {
-	var returns ActionConnectionFastlyOutputReference
+func (j *jsiiProxy_ActionConnection) EffectiveTags() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"effectiveTags",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnection) ExternalSecretsManager() ActionConnectionExternalSecretsManagerOutputReference {
+	var returns ActionConnectionExternalSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"externalSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnection) ExternalSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"externalSecretsManagerInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnection) Fastly() ActionConnectionSplitOutputReference {
+	var returns ActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"fastly",
@@ -603,8 +648,8 @@ func (j *jsiiProxy_ActionConnection) GcpInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Gemini() ActionConnectionGeminiOutputReference {
-	var returns ActionConnectionGeminiOutputReference
+func (j *jsiiProxy_ActionConnection) Gemini() ActionConnectionSplitOutputReference {
+	var returns ActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"gemini",
@@ -643,8 +688,8 @@ func (j *jsiiProxy_ActionConnection) GitlabInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) GreyNoise() ActionConnectionGreyNoiseOutputReference {
-	var returns ActionConnectionGreyNoiseOutputReference
+func (j *jsiiProxy_ActionConnection) GreyNoise() ActionConnectionSplitOutputReference {
+	var returns ActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"greyNoise",
@@ -693,8 +738,8 @@ func (j *jsiiProxy_ActionConnection) Id() *string {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) LaunchDarkly() ActionConnectionLaunchDarklyOutputReference {
-	var returns ActionConnectionLaunchDarklyOutputReference
+func (j *jsiiProxy_ActionConnection) LaunchDarkly() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"launchDarkly",
@@ -753,8 +798,8 @@ func (j *jsiiProxy_ActionConnection) Node() constructs.Node {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Notion() ActionConnectionNotionOutputReference {
-	var returns ActionConnectionNotionOutputReference
+func (j *jsiiProxy_ActionConnection) Notion() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"notion",
@@ -793,8 +838,8 @@ func (j *jsiiProxy_ActionConnection) OktaInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Openai() ActionConnectionOpenaiOutputReference {
-	var returns ActionConnectionOpenaiOutputReference
+func (j *jsiiProxy_ActionConnection) Openai() ActionConnectionGitlabOutputReference {
+	var returns ActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"openai",
@@ -883,8 +928,8 @@ func (j *jsiiProxy_ActionConnection) SplitInput() interface{} {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) Statsig() ActionConnectionStatsigOutputReference {
-	var returns ActionConnectionStatsigOutputReference
+func (j *jsiiProxy_ActionConnection) Statsig() ActionConnectionSplitOutputReference {
+	var returns ActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"statsig",
@@ -898,6 +943,26 @@ func (j *jsiiProxy_ActionConnection) StatsigInput() interface{} {
 	_jsii_.Get(
 		j,
 		"statsigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnection) Tags() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"tags",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnection) TagsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"tagsInput",
 		&returns,
 	)
 	return returns
@@ -933,8 +998,8 @@ func (j *jsiiProxy_ActionConnection) TerraformResourceType() *string {
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnection) VirusTotal() ActionConnectionVirusTotalOutputReference {
-	var returns ActionConnectionVirusTotalOutputReference
+func (j *jsiiProxy_ActionConnection) VirusTotal() ActionConnectionSplitOutputReference {
+	var returns ActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"virusTotal",
@@ -954,7 +1019,7 @@ func (j *jsiiProxy_ActionConnection) VirusTotalInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/action_connection datadog_action_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection datadog_action_connection} Resource.
 func NewActionConnection(scope constructs.Construct, id *string, config *ActionConnectionConfig) ActionConnection {
 	_init_.Initialize()
 
@@ -972,7 +1037,7 @@ func NewActionConnection(scope constructs.Construct, id *string, config *ActionC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/action_connection datadog_action_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection datadog_action_connection} Resource.
 func NewActionConnection_Override(a ActionConnection, scope constructs.Construct, id *string, config *ActionConnectionConfig) {
 	_init_.Initialize()
 
@@ -1058,6 +1123,17 @@ func (j *jsiiProxy_ActionConnection)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ActionConnection)SetTags(val *[]*string) {
+	if err := j.validateSetTagsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"tags",
 		val,
 	)
 }
@@ -1163,6 +1239,17 @@ func ActionConnection_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (a *jsiiProxy_ActionConnection) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := a.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (a *jsiiProxy_ActionConnection) AddMoveTarget(moveTarget *string) {
@@ -1355,6 +1442,22 @@ func (a *jsiiProxy_ActionConnection) ImportFrom(id *string, provider cdktn.Terra
 	)
 }
 
+func (a *jsiiProxy_ActionConnection) InstanceFqn(key interface{}) *string {
+	if err := a.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		a,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (a *jsiiProxy_ActionConnection) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := a.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1526,6 +1629,17 @@ func (a *jsiiProxy_ActionConnection) PutDatadog(value *ActionConnectionDatadog) 
 	_jsii_.InvokeVoid(
 		a,
 		"putDatadog",
+		[]interface{}{value},
+	)
+}
+
+func (a *jsiiProxy_ActionConnection) PutExternalSecretsManager(value *ActionConnectionExternalSecretsManager) {
+	if err := a.validatePutExternalSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putExternalSecretsManager",
 		[]interface{}{value},
 	)
 }
@@ -1778,6 +1892,14 @@ func (a *jsiiProxy_ActionConnection) ResetDatadog() {
 	)
 }
 
+func (a *jsiiProxy_ActionConnection) ResetExternalSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetExternalSecretsManager",
+		nil, // no parameters
+	)
+}
+
 func (a *jsiiProxy_ActionConnection) ResetFastly() {
 	_jsii_.InvokeVoid(
 		a,
@@ -1894,6 +2016,14 @@ func (a *jsiiProxy_ActionConnection) ResetStatsig() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetStatsig",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnection) ResetTags() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetTags",
 		nil, // no parameters
 	)
 }

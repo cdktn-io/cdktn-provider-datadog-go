@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,9 +16,9 @@ type PowerpackWidgetQueryValueDefinitionRequestOutputReference interface {
 	Aggregator() *string
 	SetAggregator(val *string)
 	AggregatorInput() *string
-	ApmQuery() PowerpackWidgetQueryValueDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackWidgetQueryValueDefinitionRequestApmQuery
-	AuditQuery() PowerpackWidgetQueryValueDefinitionRequestAuditQueryOutputReference
+	AuditQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *PowerpackWidgetQueryValueDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,31 +30,31 @@ type PowerpackWidgetQueryValueDefinitionRequestOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() PowerpackWidgetQueryValueDefinitionRequestConditionalFormatsList
+	ConditionalFormats() PowerpackWidgetToplistDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackWidgetQueryValueDefinitionRequestFormulaList
+	Formula() PowerpackWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackWidgetQueryValueDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackWidgetQueryValueDefinitionRequestLogQuery
-	ProcessQuery() PowerpackWidgetQueryValueDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackWidgetQueryValueDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackWidgetQueryValueDefinitionRequestQueryList
+	Query() PowerpackWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackWidgetQueryValueDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackWidgetQueryValueDefinitionRequestRumQuery
-	SecurityQuery() PowerpackWidgetQueryValueDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackWidgetQueryValueDefinitionRequestSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -143,8 +143,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Ag
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ApmQuery() PowerpackWidgetQueryValueDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -163,8 +163,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) AuditQuery() PowerpackWidgetQueryValueDefinitionRequestAuditQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) AuditQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -203,8 +203,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Co
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ConditionalFormats() PowerpackWidgetQueryValueDefinitionRequestConditionalFormatsList {
-	var returns PowerpackWidgetQueryValueDefinitionRequestConditionalFormatsList
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ConditionalFormats() PowerpackWidgetToplistDefinitionRequestConditionalFormatsList {
+	var returns PowerpackWidgetToplistDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Cr
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Formula() PowerpackWidgetQueryValueDefinitionRequestFormulaList {
-	var returns PowerpackWidgetQueryValueDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Formula() PowerpackWidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -273,8 +273,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) LogQuery() PowerpackWidgetQueryValueDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Lo
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ProcessQuery() PowerpackWidgetQueryValueDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Query() PowerpackWidgetQueryValueDefinitionRequestQueryList {
-	var returns PowerpackWidgetQueryValueDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Query() PowerpackWidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -353,8 +353,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) RumQuery() PowerpackWidgetQueryValueDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) SecurityQuery() PowerpackWidgetQueryValueDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackWidgetQueryValueDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryValueDefinitionRequestOutputReference) SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

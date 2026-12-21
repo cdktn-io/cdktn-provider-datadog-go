@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -35,7 +35,7 @@ type PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryO
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuery
 	SetInternalValue(val *PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuery)
-	Search() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference
+	Search() PowerpackV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference
 	SearchInput() *PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearch
 	// Experimental.
 	TerraformAttribute() *string
@@ -155,8 +155,8 @@ func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCrit
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference) Search() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference {
-	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference) Search() PowerpackV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

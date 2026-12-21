@@ -7,11 +7,11 @@ package powerpackv2
 type PowerpackV2WidgetCohortDefinitionRequest struct {
 	// query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/powerpack_v2#query PowerpackV2#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#query PowerpackV2#query}
 	Query *PowerpackV2WidgetCohortDefinitionRequestQuery `field:"required" json:"query" yaml:"query"`
 	// Request type for the retention grid widget. Valid values are `retention_grid`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/powerpack_v2#request_type PowerpackV2#request_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#request_type PowerpackV2#request_type}
 	RequestType *string `field:"required" json:"requestType" yaml:"requestType"`
 }
 

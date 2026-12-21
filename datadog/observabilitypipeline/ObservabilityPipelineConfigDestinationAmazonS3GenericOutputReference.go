@@ -5,22 +5,22 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference interface {
 	cdktn.ComplexObject
-	Auth() ObservabilityPipelineConfigDestinationAmazonS3GenericAuthList
+	Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList
 	AuthInput() interface{}
 	BatchSettings() ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsList
 	BatchSettingsInput() interface{}
 	Bucket() *string
 	SetBucket(val *string)
 	BucketInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationAmazonS3GenericBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,7 +32,7 @@ type ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference interf
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compression() ObservabilityPipelineConfigDestinationAmazonS3GenericCompressionList
+	Compression() ObservabilityPipelineConfigDestinationClickhouseCompressionList
 	CompressionInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -120,8 +120,8 @@ type jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputRefere
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Auth() ObservabilityPipelineConfigDestinationAmazonS3GenericAuthList {
-	var returns ObservabilityPipelineConfigDestinationAmazonS3GenericAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList {
+	var returns ObservabilityPipelineConfigSourceAmazonS3AuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -180,8 +180,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputRe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Buffer() ObservabilityPipelineConfigDestinationAmazonS3GenericBufferList {
-	var returns ObservabilityPipelineConfigDestinationAmazonS3GenericBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -220,8 +220,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputRe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Compression() ObservabilityPipelineConfigDestinationAmazonS3GenericCompressionList {
-	var returns ObservabilityPipelineConfigDestinationAmazonS3GenericCompressionList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference) Compression() ObservabilityPipelineConfigDestinationClickhouseCompressionList {
+	var returns ObservabilityPipelineConfigDestinationClickhouseCompressionList
 	_jsii_.Get(
 		j,
 		"compression",

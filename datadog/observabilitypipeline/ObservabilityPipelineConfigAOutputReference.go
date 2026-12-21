@@ -5,14 +5,16 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type ObservabilityPipelineConfigAOutputReference interface {
 	cdktn.ComplexObject
+	AnomalyDetection() ObservabilityPipelineConfigAnomalyDetectionList
+	AnomalyDetectionInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -49,6 +51,9 @@ type ObservabilityPipelineConfigAOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	UiMetadata() *string
+	SetUiMetadata(val *string)
+	UiMetadataInput() *string
 	UseLegacySearchSyntax() interface{}
 	SetUseLegacySearchSyntax(val interface{})
 	UseLegacySearchSyntaxInput() interface{}
@@ -76,13 +81,16 @@ type ObservabilityPipelineConfigAOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAnomalyDetection(value interface{})
 	PutDestination(value interface{})
 	PutProcessorGroup(value interface{})
 	PutSource(value interface{})
+	ResetAnomalyDetection()
 	ResetDestination()
 	ResetPipelineType()
 	ResetProcessorGroup()
 	ResetSource()
+	ResetUiMetadata()
 	ResetUseLegacySearchSyntax()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -97,6 +105,26 @@ type ObservabilityPipelineConfigAOutputReference interface {
 // The jsii proxy struct for ObservabilityPipelineConfigAOutputReference
 type jsiiProxy_ObservabilityPipelineConfigAOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) AnomalyDetection() ObservabilityPipelineConfigAnomalyDetectionList {
+	var returns ObservabilityPipelineConfigAnomalyDetectionList
+	_jsii_.Get(
+		j,
+		"anomalyDetection",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) AnomalyDetectionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"anomalyDetectionInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) ComplexObjectIndex() interface{} {
@@ -249,6 +277,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) TerraformResourc
 	return returns
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) UiMetadata() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"uiMetadata",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) UiMetadataInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"uiMetadataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) UseLegacySearchSyntax() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -359,6 +407,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference)SetTerraformResou
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference)SetUiMetadata(val *string) {
+	if err := j.validateSetUiMetadataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"uiMetadata",
 		val,
 	)
 }
@@ -560,6 +619,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) InterpolationFor
 	return returns
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) PutAnomalyDetection(value interface{}) {
+	if err := o.validatePutAnomalyDetectionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putAnomalyDetection",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) PutDestination(value interface{}) {
 	if err := o.validatePutDestinationParameters(value); err != nil {
 		panic(err)
@@ -593,6 +663,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) PutSource(value 
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) ResetAnomalyDetection() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetAnomalyDetection",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) ResetDestination() {
 	_jsii_.InvokeVoid(
 		o,
@@ -621,6 +699,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) ResetSource() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetSource",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) ResetUiMetadata() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetUiMetadata",
 		nil, // no parameters
 	)
 }

@@ -7,6 +7,10 @@ package datadatadogintegrationawslogsservices
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogIntegrationAwsLogsServices) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogIntegrationAwsLogsServices) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogIntegrationAwsLogsServices) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataDatadogIntegrationAwsLogsServices) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogIntegrationAwsLogsServices) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

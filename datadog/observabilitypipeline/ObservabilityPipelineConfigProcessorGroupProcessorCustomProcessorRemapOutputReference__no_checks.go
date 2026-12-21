@@ -79,6 +79,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 	return nil
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) validateSetSampleParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference) validateSetSourceParameters(val *string) error {
 	return nil
 }

@@ -7,6 +7,10 @@ package integrationfastlyservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationFastlyService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationFastlyService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationFastlyService) validateGetStringMapAttributeParame
 }
 
 func (i *jsiiProxy_IntegrationFastlyService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationFastlyService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

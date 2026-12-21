@@ -5,14 +5,14 @@ package oncallusernotificationchannel
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/oncallusernotificationchannel/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel}.
 type OnCallUserNotificationChannel interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -69,6 +69,9 @@ type OnCallUserNotificationChannel interface {
 	UserId() *string
 	SetUserId(val *string)
 	UserIdInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -96,6 +99,9 @@ type OnCallUserNotificationChannel interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -426,7 +432,7 @@ func (j *jsiiProxy_OnCallUserNotificationChannel) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel} Resource.
 func NewOnCallUserNotificationChannel(scope constructs.Construct, id *string, config *OnCallUserNotificationChannelConfig) OnCallUserNotificationChannel {
 	_init_.Initialize()
 
@@ -444,7 +450,7 @@ func NewOnCallUserNotificationChannel(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel} Resource.
 func NewOnCallUserNotificationChannel_Override(o OnCallUserNotificationChannel, scope constructs.Construct, id *string, config *OnCallUserNotificationChannelConfig) {
 	_init_.Initialize()
 
@@ -637,6 +643,17 @@ func OnCallUserNotificationChannel_TfResourceType() *string {
 	return returns
 }
 
+func (o *jsiiProxy_OnCallUserNotificationChannel) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := o.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (o *jsiiProxy_OnCallUserNotificationChannel) AddMoveTarget(moveTarget *string) {
 	if err := o.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -825,6 +842,22 @@ func (o *jsiiProxy_OnCallUserNotificationChannel) ImportFrom(id *string, provide
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (o *jsiiProxy_OnCallUserNotificationChannel) InstanceFqn(key interface{}) *string {
+	if err := o.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		o,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (o *jsiiProxy_OnCallUserNotificationChannel) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

@@ -5,14 +5,14 @@ package rumretentionfilter
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/rumretentionfilter/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumretentionfilter/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}.
 type RumRetentionFilter interface {
 	cdktn.TerraformResource
 	ApplicationId() *string
@@ -30,6 +30,8 @@ type RumRetentionFilter interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CrossProductSampling() RumRetentionFilterCrossProductSamplingOutputReference
+	CrossProductSamplingInput() interface{}
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -80,6 +82,9 @@ type RumRetentionFilter interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -107,6 +112,9 @@ type RumRetentionFilter interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -159,6 +167,7 @@ type RumRetentionFilter interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutCrossProductSampling(value *RumRetentionFilterCrossProductSampling)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -172,6 +181,7 @@ type RumRetentionFilter interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetCrossProductSampling()
 	ResetEnabled()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -259,6 +269,26 @@ func (j *jsiiProxy_RumRetentionFilter) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RumRetentionFilter) CrossProductSampling() RumRetentionFilterCrossProductSamplingOutputReference {
+	var returns RumRetentionFilterCrossProductSamplingOutputReference
+	_jsii_.Get(
+		j,
+		"crossProductSampling",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RumRetentionFilter) CrossProductSamplingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"crossProductSamplingInput",
 		&returns,
 	)
 	return returns
@@ -495,7 +525,7 @@ func (j *jsiiProxy_RumRetentionFilter) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource.
 func NewRumRetentionFilter(scope constructs.Construct, id *string, config *RumRetentionFilterConfig) RumRetentionFilter {
 	_init_.Initialize()
 
@@ -513,7 +543,7 @@ func NewRumRetentionFilter(scope constructs.Construct, id *string, config *RumRe
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource.
 func NewRumRetentionFilter_Override(r RumRetentionFilter, scope constructs.Construct, id *string, config *RumRetentionFilterConfig) {
 	_init_.Initialize()
 
@@ -761,6 +791,17 @@ func RumRetentionFilter_TfResourceType() *string {
 	return returns
 }
 
+func (r *jsiiProxy_RumRetentionFilter) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := r.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (r *jsiiProxy_RumRetentionFilter) AddMoveTarget(moveTarget *string) {
 	if err := r.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -951,6 +992,22 @@ func (r *jsiiProxy_RumRetentionFilter) ImportFrom(id *string, provider cdktn.Ter
 	)
 }
 
+func (r *jsiiProxy_RumRetentionFilter) InstanceFqn(key interface{}) *string {
+	if err := r.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		r,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (r *jsiiProxy_RumRetentionFilter) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := r.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1027,6 +1084,17 @@ func (r *jsiiProxy_RumRetentionFilter) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (r *jsiiProxy_RumRetentionFilter) PutCrossProductSampling(value *RumRetentionFilterCrossProductSampling) {
+	if err := r.validatePutCrossProductSamplingParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"putCrossProductSampling",
+		[]interface{}{value},
+	)
+}
+
 func (r *jsiiProxy_RumRetentionFilter) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := r.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1035,6 +1103,14 @@ func (r *jsiiProxy_RumRetentionFilter) RegisterProviderFeatureUsage(feature cdkt
 		r,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (r *jsiiProxy_RumRetentionFilter) ResetCrossProductSampling() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetCrossProductSampling",
+		nil, // no parameters
 	)
 }
 

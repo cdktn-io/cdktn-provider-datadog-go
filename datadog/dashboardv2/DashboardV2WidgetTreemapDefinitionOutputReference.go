@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetTreemapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLinks() DashboardV2WidgetTreemapDefinitionCustomLinksList
+	CustomLinks() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinksInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -53,7 +53,7 @@ type DashboardV2WidgetTreemapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetTreemapDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetTreemapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -145,8 +145,8 @@ func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) CreationSt
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) CustomLinks() DashboardV2WidgetTreemapDefinitionCustomLinksList {
-	var returns DashboardV2WidgetTreemapDefinitionCustomLinksList
+func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) CustomLinks() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLinks",
@@ -285,8 +285,8 @@ func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) TerraformR
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) Time() DashboardV2WidgetTreemapDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetTreemapDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetTreemapDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

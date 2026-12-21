@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,12 +28,27 @@ type DashboardWidgetListStreamDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	InternalValue() *DashboardWidgetListStreamDefinition
 	SetInternalValue(val *DashboardWidgetListStreamDefinition)
+	LegendSize() *string
+	SetLegendSize(val *string)
+	LegendSizeInput() *string
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	Request() DashboardWidgetListStreamDefinitionRequestList
 	RequestInput() interface{}
+	ShowLegend() interface{}
+	SetShowLegend(val interface{})
+	ShowLegendInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -42,6 +57,8 @@ type DashboardWidgetListStreamDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetListStreamDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -76,6 +93,13 @@ type DashboardWidgetListStreamDefinitionOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutRequest(value interface{})
+	PutTime(value *DashboardWidgetListStreamDefinitionTime)
+	ResetDescription()
+	ResetHideIncompleteCostData()
+	ResetLegendSize()
+	ResetLiveSpan()
+	ResetShowLegend()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -124,6 +148,26 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) CreationS
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -134,11 +178,71 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) Fqn() *st
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) InternalValue() *DashboardWidgetListStreamDefinition {
 	var returns *DashboardWidgetListStreamDefinition
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) LegendSize() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"legendSize",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) LegendSizeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"legendSizeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -164,6 +268,26 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) RequestIn
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ShowLegend() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"showLegend",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ShowLegendInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"showLegendInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -179,6 +303,26 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) Terraform
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) TimeInput() *DashboardWidgetListStreamDefinitionTime {
+	var returns *DashboardWidgetListStreamDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -294,6 +438,28 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetComplex
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetInternalValue(val *DashboardWidgetListStreamDefinition) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -301,6 +467,39 @@ func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetInterna
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetLegendSize(val *string) {
+	if err := j.validateSetLegendSizeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"legendSize",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference)SetShowLegend(val interface{}) {
+	if err := j.validateSetShowLegendParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"showLegend",
 		val,
 	)
 }
@@ -554,6 +753,65 @@ func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) PutReques
 		d,
 		"putRequest",
 		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) PutTime(value *DashboardWidgetListStreamDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetLegendSize() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLegendSize",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetShowLegend() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetShowLegend",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetListStreamDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
 	)
 }
 

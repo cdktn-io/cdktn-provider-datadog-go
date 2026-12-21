@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -30,28 +30,28 @@ type PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference int
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequest
 	SetInternalValue(val *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequest)
-	LogQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestLogQuery
-	ProcessQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQuery
-	Sort() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference
+	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSort
-	Style() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -119,8 +119,8 @@ type jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputRef
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ApmQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -169,8 +169,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Formula() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -209,8 +209,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) LogQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ProcessQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -269,8 +269,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Query() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestQueryList {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -289,8 +289,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) RumQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) SecurityQuery() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -329,8 +329,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Sort() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestSortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -349,8 +349,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Style() PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTreemapRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

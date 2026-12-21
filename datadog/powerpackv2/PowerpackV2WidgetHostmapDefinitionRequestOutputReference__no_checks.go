@@ -47,11 +47,39 @@ func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) val
 	return nil
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutChildParameters(value *PowerpackV2WidgetHostmapDefinitionRequestChild) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutConditionalFormatsParameters(value interface{}) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutEnrichmentParameters(value interface{}) error {
+	return nil
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutFillParameters(value *PowerpackV2WidgetHostmapDefinitionRequestFill) error {
 	return nil
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutGroupByParameters(value interface{}) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutProjectionParameters(value *PowerpackV2WidgetHostmapDefinitionRequestProjection) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutQueryParameters(value *PowerpackV2WidgetHostmapDefinitionRequestQuery) error {
+	return nil
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutSizeParameters(value *PowerpackV2WidgetHostmapDefinitionRequestSize) error {
+	return nil
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validatePutStyleParameters(value *PowerpackV2WidgetHostmapDefinitionRequestStyle) error {
 	return nil
 }
 
@@ -67,7 +95,31 @@ func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) val
 	return nil
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetFilterParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetInternalValueParameters(val *PowerpackV2WidgetHostmapDefinitionRequest) error {
+	return nil
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetLimitParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetNodeTypeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetNoGroupHostsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetNoMetricHostsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetHostmapDefinitionRequestOutputReference) validateSetRequestTypeParameters(val *string) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package integrationawseventbridge
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationAwsEventBridge) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAwsEventBridge) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationAwsEventBridge) validateGetStringMapAttributeParam
 }
 
 func (i *jsiiProxy_IntegrationAwsEventBridge) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationAwsEventBridge) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

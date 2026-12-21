@@ -5,17 +5,17 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference interface {
 	cdktn.ComplexObject
-	ApmMetricsQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference
+	ApmMetricsQuery() DashboardV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
 	ApmMetricsQueryInput() *DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQuery
-	ApmResourceStatsQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference
+	ApmResourceStatsQuery() DashboardV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference
 	ApmResourceStatsQueryInput() *DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -32,13 +32,13 @@ type DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	EventQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference
+	EventQuery() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference
 	EventQueryInput() *DashboardV2WidgetDistributionDefinitionRequestHistogramQueryEventQuery
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetDistributionDefinitionRequestHistogramQuery
 	SetInternalValue(val *DashboardV2WidgetDistributionDefinitionRequestHistogramQuery)
-	MetricQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference
+	MetricQuery() DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	MetricQueryInput() *DashboardV2WidgetDistributionDefinitionRequestHistogramQueryMetricQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -95,8 +95,8 @@ type jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutpu
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmMetricsQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference {
-	var returns DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmMetricsQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmMetricsQuery() DashboardV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryApmMetricsQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmMetricsQuery",
@@ -115,8 +115,8 @@ func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmResourceStatsQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference {
-	var returns DashboardV2WidgetDistributionDefinitionRequestHistogramQueryApmResourceStatsQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) ApmResourceStatsQuery() DashboardV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryApmResourceStatsQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmResourceStatsQuery",
@@ -165,8 +165,8 @@ func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) EventQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference {
-	var returns DashboardV2WidgetDistributionDefinitionRequestHistogramQueryEventQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) EventQuery() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryEventQueryOutputReference
 	_jsii_.Get(
 		j,
 		"eventQuery",
@@ -205,8 +205,8 @@ func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryO
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) MetricQuery() DashboardV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference {
-	var returns DashboardV2WidgetDistributionDefinitionRequestHistogramQueryMetricQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference) MetricQuery() DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryMetricQueryOutputReference
 	_jsii_.Get(
 		j,
 		"metricQuery",

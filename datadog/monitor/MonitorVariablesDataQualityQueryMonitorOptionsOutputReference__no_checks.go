@@ -47,6 +47,14 @@ func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	return nil
 }
 
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validatePutModelConfigurationParameters(value *MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validatePutSourceToTargetConfigParameters(value *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -56,6 +64,10 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 }
 
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetConsecutiveRunsParameters(val *float64) error {
 	return nil
 }
 
@@ -71,6 +83,10 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 	return nil
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetDetectionTypeParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetGroupByColumnsParameters(val *[]*string) error {
 	return nil
 }
@@ -80,6 +96,10 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference
 }
 
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetModelTypeOverrideParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsOutputReference) validateSetSensitivityParameters(val *float64) error {
 	return nil
 }
 

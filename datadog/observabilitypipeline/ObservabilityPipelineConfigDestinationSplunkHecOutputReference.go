@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationSplunkHecOutputReference interface {
 	AutoExtractTimestamp() interface{}
 	SetAutoExtractTimestamp(val interface{})
 	AutoExtractTimestampInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationSplunkHecBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -36,6 +36,9 @@ type ObservabilityPipelineConfigDestinationSplunkHecOutputReference interface {
 	Encoding() *string
 	SetEncoding(val *string)
 	EncodingInput() *string
+	EndpointTarget() *string
+	SetEndpointTarget(val *string)
+	EndpointTargetInput() *string
 	EndpointUrlKey() *string
 	SetEndpointUrlKey(val *string)
 	EndpointUrlKeyInput() *string
@@ -93,6 +96,7 @@ type ObservabilityPipelineConfigDestinationSplunkHecOutputReference interface {
 	PutBuffer(value interface{})
 	ResetAutoExtractTimestamp()
 	ResetBuffer()
+	ResetEndpointTarget()
 	ResetEndpointUrlKey()
 	ResetIndex()
 	ResetIndexedFields()
@@ -134,8 +138,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference) Buffer() ObservabilityPipelineConfigDestinationSplunkHecBufferList {
-	var returns ObservabilityPipelineConfigDestinationSplunkHecBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -199,6 +203,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReferenc
 	_jsii_.Get(
 		j,
 		"encodingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference) EndpointTarget() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"endpointTarget",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference) EndpointTargetInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"endpointTargetInput",
 		&returns,
 	)
 	return returns
@@ -432,6 +456,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReferenc
 	_jsii_.Set(
 		j,
 		"encoding",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference)SetEndpointTarget(val *string) {
+	if err := j.validateSetEndpointTargetParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"endpointTarget",
 		val,
 	)
 }
@@ -744,6 +779,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReferenc
 	_jsii_.InvokeVoid(
 		o,
 		"resetBuffer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationSplunkHecOutputReference) ResetEndpointTarget() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetEndpointTarget",
 		nil, // no parameters
 	)
 }

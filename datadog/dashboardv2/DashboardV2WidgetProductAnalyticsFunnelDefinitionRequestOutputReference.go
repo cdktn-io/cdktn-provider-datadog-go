@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference int
 	ComparisonSegments() *[]*string
 	SetComparisonSegments(val *[]*string)
 	ComparisonSegmentsInput() *[]*string
-	ComparisonTime() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference
+	ComparisonTime() DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference
 	ComparisonTimeInput() *DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTime
 	// the index of the complex object in a list.
 	// Experimental.
@@ -113,8 +113,8 @@ func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestOutpu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference) ComparisonTime() DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference {
-	var returns DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestComparisonTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetProductAnalyticsFunnelDefinitionRequestOutputReference) ComparisonTime() DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference {
+	var returns DashboardV2WidgetQueryValueDefinitionRequestComparisonDurationOutputReference
 	_jsii_.Get(
 		j,
 		"comparisonTime",

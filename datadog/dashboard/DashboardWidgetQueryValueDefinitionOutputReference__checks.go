@@ -155,6 +155,17 @@ func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validateP
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetQueryValueDefinitionTime) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetQueryValueDefinitionOutputReference) validatePutTimeseriesBackgroundParameters(value *DashboardWidgetQueryValueDefinitionTimeseriesBackground) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

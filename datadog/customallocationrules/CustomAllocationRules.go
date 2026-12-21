@@ -5,14 +5,14 @@ package customallocationrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/customallocationrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules}.
 type CustomAllocationRules interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -68,6 +68,9 @@ type CustomAllocationRules interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -95,6 +98,9 @@ type CustomAllocationRules interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -402,7 +408,7 @@ func (j *jsiiProxy_CustomAllocationRules) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules} Resource.
 func NewCustomAllocationRules(scope constructs.Construct, id *string, config *CustomAllocationRulesConfig) CustomAllocationRules {
 	_init_.Initialize()
 
@@ -420,7 +426,7 @@ func NewCustomAllocationRules(scope constructs.Construct, id *string, config *Cu
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules} Resource.
 func NewCustomAllocationRules_Override(c CustomAllocationRules, scope constructs.Construct, id *string, config *CustomAllocationRulesConfig) {
 	_init_.Initialize()
 
@@ -624,6 +630,17 @@ func CustomAllocationRules_TfResourceType() *string {
 	return returns
 }
 
+func (c *jsiiProxy_CustomAllocationRules) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := c.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (c *jsiiProxy_CustomAllocationRules) AddMoveTarget(moveTarget *string) {
 	if err := c.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -812,6 +829,22 @@ func (c *jsiiProxy_CustomAllocationRules) ImportFrom(id *string, provider cdktn.
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (c *jsiiProxy_CustomAllocationRules) InstanceFqn(key interface{}) *string {
+	if err := c.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		c,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (c *jsiiProxy_CustomAllocationRules) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

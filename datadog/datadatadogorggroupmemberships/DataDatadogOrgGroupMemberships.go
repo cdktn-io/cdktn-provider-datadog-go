@@ -5,14 +5,14 @@ package datadatadogorggroupmemberships
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogorggroupmemberships/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogorggroupmemberships/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/org_group_memberships datadog_org_group_memberships}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/org_group_memberships datadog_org_group_memberships}.
 type DataDatadogOrgGroupMemberships interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -61,6 +61,9 @@ type DataDatadogOrgGroupMemberships interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -81,6 +84,9 @@ type DataDatadogOrgGroupMemberships interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -333,7 +339,7 @@ func (j *jsiiProxy_DataDatadogOrgGroupMemberships) TerraformResourceType() *stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/org_group_memberships datadog_org_group_memberships} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/org_group_memberships datadog_org_group_memberships} Data Source.
 func NewDataDatadogOrgGroupMemberships(scope constructs.Construct, id *string, config *DataDatadogOrgGroupMembershipsConfig) DataDatadogOrgGroupMemberships {
 	_init_.Initialize()
 
@@ -351,7 +357,7 @@ func NewDataDatadogOrgGroupMemberships(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/org_group_memberships datadog_org_group_memberships} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/org_group_memberships datadog_org_group_memberships} Data Source.
 func NewDataDatadogOrgGroupMemberships_Override(d DataDatadogOrgGroupMemberships, scope constructs.Construct, id *string, config *DataDatadogOrgGroupMembershipsConfig) {
 	_init_.Initialize()
 
@@ -533,6 +539,17 @@ func DataDatadogOrgGroupMemberships_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataDatadogOrgGroupMemberships) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataDatadogOrgGroupMemberships) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -682,6 +699,22 @@ func (d *jsiiProxy_DataDatadogOrgGroupMemberships) GetStringMapAttribute(terrafo
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataDatadogOrgGroupMemberships) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

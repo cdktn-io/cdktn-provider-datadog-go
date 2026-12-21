@@ -7,6 +7,10 @@ package securityfindingsticketcreationrulesorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityFindingsTicketCreationRulesOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityFindingsTicketCreationRulesOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityFindingsTicketCreationRulesOrder) validateGetStringMa
 }
 
 func (s *jsiiProxy_SecurityFindingsTicketCreationRulesOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityFindingsTicketCreationRulesOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

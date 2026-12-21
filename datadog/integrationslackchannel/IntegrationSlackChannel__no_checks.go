@@ -7,6 +7,10 @@ package integrationslackchannel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationSlackChannel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationSlackChannel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationSlackChannel) validateGetStringMapAttributeParamet
 }
 
 func (i *jsiiProxy_IntegrationSlackChannel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationSlackChannel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

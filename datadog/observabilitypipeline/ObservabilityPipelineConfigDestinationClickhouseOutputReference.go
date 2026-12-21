@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -19,7 +19,7 @@ type ObservabilityPipelineConfigDestinationClickhouseOutputReference interface {
 	BatchEncoding() ObservabilityPipelineConfigDestinationClickhouseBatchEncodingList
 	BatchEncodingInput() interface{}
 	BatchInput() interface{}
-	Buffer() ObservabilityPipelineConfigDestinationClickhouseBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -68,7 +68,7 @@ type ObservabilityPipelineConfigDestinationClickhouseOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationClickhouseTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -186,8 +186,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReference) Buffer() ObservabilityPipelineConfigDestinationClickhouseBufferList {
-	var returns ObservabilityPipelineConfigDestinationClickhouseBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -416,8 +416,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReference) Tls() ObservabilityPipelineConfigDestinationClickhouseTlsList {
-	var returns ObservabilityPipelineConfigDestinationClickhouseTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationClickhouseOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

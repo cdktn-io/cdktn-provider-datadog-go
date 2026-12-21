@@ -7,6 +7,10 @@ package softwarecatalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SoftwareCatalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SoftwareCatalog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SoftwareCatalog) validateGetStringMapAttributeParameters(terr
 }
 
 func (s *jsiiProxy_SoftwareCatalog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SoftwareCatalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

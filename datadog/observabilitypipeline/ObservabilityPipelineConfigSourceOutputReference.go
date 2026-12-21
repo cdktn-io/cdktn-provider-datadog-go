@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,9 +32,11 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	CrowdstrikeFdr() ObservabilityPipelineConfigSourceCrowdstrikeFdrList
+	CrowdstrikeFdrInput() interface{}
 	DatadogAgent() ObservabilityPipelineConfigSourceDatadogAgentList
 	DatadogAgentInput() interface{}
-	FluentBit() ObservabilityPipelineConfigSourceFluentBitList
+	FluentBit() ObservabilityPipelineConfigSourceFluentdList
 	FluentBitInput() interface{}
 	Fluentd() ObservabilityPipelineConfigSourceFluentdList
 	FluentdInput() interface{}
@@ -53,10 +55,12 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	SetInternalValue(val interface{})
 	Kafka() ObservabilityPipelineConfigSourceKafkaList
 	KafkaInput() interface{}
-	Logstash() ObservabilityPipelineConfigSourceLogstashList
+	Logstash() ObservabilityPipelineConfigSourceFluentdList
 	LogstashInput() interface{}
 	Opentelemetry() ObservabilityPipelineConfigSourceOpentelemetryList
 	OpentelemetryInput() interface{}
+	PrometheusRemoteWrite() ObservabilityPipelineConfigSourcePrometheusRemoteWriteList
+	PrometheusRemoteWriteInput() interface{}
 	Rsyslog() ObservabilityPipelineConfigSourceRsyslogList
 	RsyslogInput() interface{}
 	Socket() ObservabilityPipelineConfigSourceSocketList
@@ -67,7 +71,7 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	SplunkTcpInput() interface{}
 	SumoLogic() ObservabilityPipelineConfigSourceSumoLogicList
 	SumoLogicInput() interface{}
-	SyslogNg() ObservabilityPipelineConfigSourceSyslogNgList
+	SyslogNg() ObservabilityPipelineConfigSourceRsyslogList
 	SyslogNgInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -105,6 +109,7 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutAmazonDataFirehose(value interface{})
 	PutAmazonS3(value interface{})
+	PutCrowdstrikeFdr(value interface{})
 	PutDatadogAgent(value interface{})
 	PutFluentBit(value interface{})
 	PutFluentd(value interface{})
@@ -114,6 +119,7 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	PutKafka(value interface{})
 	PutLogstash(value interface{})
 	PutOpentelemetry(value interface{})
+	PutPrometheusRemoteWrite(value interface{})
 	PutRsyslog(value interface{})
 	PutSocket(value interface{})
 	PutSplunkHec(value interface{})
@@ -123,6 +129,7 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	PutWebsocket(value interface{})
 	ResetAmazonDataFirehose()
 	ResetAmazonS3()
+	ResetCrowdstrikeFdr()
 	ResetDatadogAgent()
 	ResetFluentBit()
 	ResetFluentd()
@@ -132,6 +139,7 @@ type ObservabilityPipelineConfigSourceOutputReference interface {
 	ResetKafka()
 	ResetLogstash()
 	ResetOpentelemetry()
+	ResetPrometheusRemoteWrite()
 	ResetRsyslog()
 	ResetSocket()
 	ResetSplunkHec()
@@ -224,6 +232,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) CreationSta
 	return returns
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) CrowdstrikeFdr() ObservabilityPipelineConfigSourceCrowdstrikeFdrList {
+	var returns ObservabilityPipelineConfigSourceCrowdstrikeFdrList
+	_jsii_.Get(
+		j,
+		"crowdstrikeFdr",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) CrowdstrikeFdrInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"crowdstrikeFdrInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) DatadogAgent() ObservabilityPipelineConfigSourceDatadogAgentList {
 	var returns ObservabilityPipelineConfigSourceDatadogAgentList
 	_jsii_.Get(
@@ -244,8 +272,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) DatadogAgen
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) FluentBit() ObservabilityPipelineConfigSourceFluentBitList {
-	var returns ObservabilityPipelineConfigSourceFluentBitList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) FluentBit() ObservabilityPipelineConfigSourceFluentdList {
+	var returns ObservabilityPipelineConfigSourceFluentdList
 	_jsii_.Get(
 		j,
 		"fluentBit",
@@ -404,8 +432,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) KafkaInput(
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) Logstash() ObservabilityPipelineConfigSourceLogstashList {
-	var returns ObservabilityPipelineConfigSourceLogstashList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) Logstash() ObservabilityPipelineConfigSourceFluentdList {
+	var returns ObservabilityPipelineConfigSourceFluentdList
 	_jsii_.Get(
 		j,
 		"logstash",
@@ -439,6 +467,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) Opentelemet
 	_jsii_.Get(
 		j,
 		"opentelemetryInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PrometheusRemoteWrite() ObservabilityPipelineConfigSourcePrometheusRemoteWriteList {
+	var returns ObservabilityPipelineConfigSourcePrometheusRemoteWriteList
+	_jsii_.Get(
+		j,
+		"prometheusRemoteWrite",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PrometheusRemoteWriteInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"prometheusRemoteWriteInput",
 		&returns,
 	)
 	return returns
@@ -544,8 +592,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) SumoLogicIn
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) SyslogNg() ObservabilityPipelineConfigSourceSyslogNgList {
-	var returns ObservabilityPipelineConfigSourceSyslogNgList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) SyslogNg() ObservabilityPipelineConfigSourceRsyslogList {
+	var returns ObservabilityPipelineConfigSourceRsyslogList
 	_jsii_.Get(
 		j,
 		"syslogNg",
@@ -906,6 +954,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutAmazonS3
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutCrowdstrikeFdr(value interface{}) {
+	if err := o.validatePutCrowdstrikeFdrParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putCrowdstrikeFdr",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutDatadogAgent(value interface{}) {
 	if err := o.validatePutDatadogAgentParameters(value); err != nil {
 		panic(err)
@@ -1005,6 +1064,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutOpentele
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutPrometheusRemoteWrite(value interface{}) {
+	if err := o.validatePutPrometheusRemoteWriteParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putPrometheusRemoteWrite",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) PutRsyslog(value interface{}) {
 	if err := o.validatePutRsyslogParameters(value); err != nil {
 		panic(err)
@@ -1098,6 +1168,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) ResetAmazon
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) ResetCrowdstrikeFdr() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetCrowdstrikeFdr",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) ResetDatadogAgent() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1166,6 +1244,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) ResetOpente
 	_jsii_.InvokeVoid(
 		o,
 		"resetOpentelemetry",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) ResetPrometheusRemoteWrite() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetPrometheusRemoteWrite",
 		nil, // no parameters
 	)
 }

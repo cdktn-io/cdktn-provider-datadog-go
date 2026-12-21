@@ -5,14 +5,14 @@ package integrationpagerdutyserviceobject
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/integrationpagerdutyserviceobject/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object}.
 type IntegrationPagerdutyServiceObject interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -61,6 +61,14 @@ type IntegrationPagerdutyServiceObject interface {
 	ServiceKey() *string
 	SetServiceKey(val *string)
 	ServiceKeyInput() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	ServiceKeyWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetServiceKeyWo(val *string)
+	ServiceKeyWoInput() *string
+	ServiceKeyWoVersion() *string
+	SetServiceKeyWoVersion(val *string)
+	ServiceKeyWoVersionInput() *string
 	ServiceName() *string
 	SetServiceName(val *string)
 	ServiceNameInput() *string
@@ -70,6 +78,9 @@ type IntegrationPagerdutyServiceObject interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -97,6 +108,9 @@ type IntegrationPagerdutyServiceObject interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -166,6 +180,9 @@ type IntegrationPagerdutyServiceObject interface {
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
+	ResetServiceKey()
+	ResetServiceKeyWo()
+	ResetServiceKeyWoVersion()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -363,6 +380,46 @@ func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceKeyInput() *string 
 	return returns
 }
 
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceKeyWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceKeyWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceKeyWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceKeyWoInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceKeyWoVersion() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceKeyWoVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceKeyWoVersionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serviceKeyWoVersionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationPagerdutyServiceObject) ServiceName() *string {
 	var returns *string
 	_jsii_.Get(
@@ -414,7 +471,7 @@ func (j *jsiiProxy_IntegrationPagerdutyServiceObject) TerraformResourceType() *s
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object} Resource.
 func NewIntegrationPagerdutyServiceObject(scope constructs.Construct, id *string, config *IntegrationPagerdutyServiceObjectConfig) IntegrationPagerdutyServiceObject {
 	_init_.Initialize()
 
@@ -432,7 +489,7 @@ func NewIntegrationPagerdutyServiceObject(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object} Resource.
 func NewIntegrationPagerdutyServiceObject_Override(i IntegrationPagerdutyServiceObject, scope constructs.Construct, id *string, config *IntegrationPagerdutyServiceObjectConfig) {
 	_init_.Initialize()
 
@@ -529,6 +586,28 @@ func (j *jsiiProxy_IntegrationPagerdutyServiceObject)SetServiceKey(val *string) 
 	_jsii_.Set(
 		j,
 		"serviceKey",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject)SetServiceKeyWo(val *string) {
+	if err := j.validateSetServiceKeyWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceKeyWo",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject)SetServiceKeyWoVersion(val *string) {
+	if err := j.validateSetServiceKeyWoVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serviceKeyWoVersion",
 		val,
 	)
 }
@@ -645,6 +724,17 @@ func IntegrationPagerdutyServiceObject_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := i.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) AddMoveTarget(moveTarget *string) {
@@ -837,6 +927,22 @@ func (i *jsiiProxy_IntegrationPagerdutyServiceObject) ImportFrom(id *string, pro
 	)
 }
 
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) InstanceFqn(key interface{}) *string {
+	if err := i.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		i,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := i.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -936,6 +1042,30 @@ func (i *jsiiProxy_IntegrationPagerdutyServiceObject) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetOverrideLogicalId",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) ResetServiceKey() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetServiceKey",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) ResetServiceKeyWo() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetServiceKeyWo",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) ResetServiceKeyWoVersion() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetServiceKeyWoVersion",
 		nil, // no parameters
 	)
 }

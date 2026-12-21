@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -17,10 +17,14 @@ type DashboardWidgetOutputReference interface {
 	AlertGraphDefinitionInput() *DashboardWidgetAlertGraphDefinition
 	AlertValueDefinition() DashboardWidgetAlertValueDefinitionOutputReference
 	AlertValueDefinitionInput() *DashboardWidgetAlertValueDefinition
+	BarChartDefinition() DashboardWidgetBarChartDefinitionOutputReference
+	BarChartDefinitionInput() *DashboardWidgetBarChartDefinition
 	ChangeDefinition() DashboardWidgetChangeDefinitionOutputReference
 	ChangeDefinitionInput() *DashboardWidgetChangeDefinition
 	CheckStatusDefinition() DashboardWidgetCheckStatusDefinitionOutputReference
 	CheckStatusDefinitionInput() *DashboardWidgetCheckStatusDefinition
+	CohortDefinition() DashboardWidgetCohortDefinitionOutputReference
+	CohortDefinitionInput() *DashboardWidgetCohortDefinition
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -38,6 +42,8 @@ type DashboardWidgetOutputReference interface {
 	CreationStack() *[]*string
 	DistributionDefinition() DashboardWidgetDistributionDefinitionOutputReference
 	DistributionDefinitionInput() *DashboardWidgetDistributionDefinition
+	EmbeddedAppDefinition() DashboardWidgetEmbeddedAppDefinitionOutputReference
+	EmbeddedAppDefinitionInput() *DashboardWidgetEmbeddedAppDefinition
 	EventStreamDefinition() DashboardWidgetEventStreamDefinitionOutputReference
 	EventStreamDefinitionInput() *DashboardWidgetEventStreamDefinition
 	EventTimelineDefinition() DashboardWidgetEventTimelineDefinitionOutputReference
@@ -46,6 +52,8 @@ type DashboardWidgetOutputReference interface {
 	Fqn() *string
 	FreeTextDefinition() DashboardWidgetFreeTextDefinitionOutputReference
 	FreeTextDefinitionInput() *DashboardWidgetFreeTextDefinition
+	FunnelDefinition() DashboardWidgetFunnelDefinitionOutputReference
+	FunnelDefinitionInput() *DashboardWidgetFunnelDefinition
 	GeomapDefinition() DashboardWidgetGeomapDefinitionOutputReference
 	GeomapDefinitionInput() *DashboardWidgetGeomapDefinition
 	GroupDefinition() DashboardWidgetGroupDefinitionOutputReference
@@ -55,6 +63,8 @@ type DashboardWidgetOutputReference interface {
 	HostmapDefinition() DashboardWidgetHostmapDefinitionOutputReference
 	HostmapDefinitionInput() *DashboardWidgetHostmapDefinition
 	Id() *float64
+	SetId(val *float64)
+	IdInput() *float64
 	IframeDefinition() DashboardWidgetIframeDefinitionOutputReference
 	IframeDefinitionInput() *DashboardWidgetIframeDefinition
 	ImageDefinition() DashboardWidgetImageDefinitionOutputReference
@@ -69,14 +79,22 @@ type DashboardWidgetOutputReference interface {
 	ManageStatusDefinitionInput() *DashboardWidgetManageStatusDefinition
 	NoteDefinition() DashboardWidgetNoteDefinitionOutputReference
 	NoteDefinitionInput() *DashboardWidgetNoteDefinition
+	PointPlotDefinition() DashboardWidgetPointPlotDefinitionOutputReference
+	PointPlotDefinitionInput() *DashboardWidgetPointPlotDefinition
 	PowerpackDefinition() DashboardWidgetPowerpackDefinitionOutputReference
 	PowerpackDefinitionInput() *DashboardWidgetPowerpackDefinition
+	ProductAnalyticsFunnelDefinition() DashboardWidgetProductAnalyticsFunnelDefinitionOutputReference
+	ProductAnalyticsFunnelDefinitionInput() *DashboardWidgetProductAnalyticsFunnelDefinition
 	QueryTableDefinition() DashboardWidgetQueryTableDefinitionOutputReference
 	QueryTableDefinitionInput() *DashboardWidgetQueryTableDefinition
 	QueryValueDefinition() DashboardWidgetQueryValueDefinitionOutputReference
 	QueryValueDefinitionInput() *DashboardWidgetQueryValueDefinition
+	RetentionCurveDefinition() DashboardWidgetRetentionCurveDefinitionOutputReference
+	RetentionCurveDefinitionInput() *DashboardWidgetRetentionCurveDefinition
 	RunWorkflowDefinition() DashboardWidgetRunWorkflowDefinitionOutputReference
 	RunWorkflowDefinitionInput() *DashboardWidgetRunWorkflowDefinition
+	SankeyDefinition() DashboardWidgetSankeyDefinitionOutputReference
+	SankeyDefinitionInput() *DashboardWidgetSankeyDefinition
 	ScatterplotDefinition() DashboardWidgetScatterplotDefinitionOutputReference
 	ScatterplotDefinitionInput() *DashboardWidgetScatterplotDefinition
 	ServiceLevelObjectiveDefinition() DashboardWidgetServiceLevelObjectiveDefinitionOutputReference
@@ -109,6 +127,8 @@ type DashboardWidgetOutputReference interface {
 	TreemapDefinitionInput() *DashboardWidgetTreemapDefinition
 	WidgetLayout() DashboardWidgetWidgetLayoutOutputReference
 	WidgetLayoutInput() *DashboardWidgetWidgetLayout
+	WildcardDefinition() DashboardWidgetWildcardDefinitionOutputReference
+	WildcardDefinitionInput() *DashboardWidgetWildcardDefinition
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -135,12 +155,16 @@ type DashboardWidgetOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutAlertGraphDefinition(value *DashboardWidgetAlertGraphDefinition)
 	PutAlertValueDefinition(value *DashboardWidgetAlertValueDefinition)
+	PutBarChartDefinition(value *DashboardWidgetBarChartDefinition)
 	PutChangeDefinition(value *DashboardWidgetChangeDefinition)
 	PutCheckStatusDefinition(value *DashboardWidgetCheckStatusDefinition)
+	PutCohortDefinition(value *DashboardWidgetCohortDefinition)
 	PutDistributionDefinition(value *DashboardWidgetDistributionDefinition)
+	PutEmbeddedAppDefinition(value *DashboardWidgetEmbeddedAppDefinition)
 	PutEventStreamDefinition(value *DashboardWidgetEventStreamDefinition)
 	PutEventTimelineDefinition(value *DashboardWidgetEventTimelineDefinition)
 	PutFreeTextDefinition(value *DashboardWidgetFreeTextDefinition)
+	PutFunnelDefinition(value *DashboardWidgetFunnelDefinition)
 	PutGeomapDefinition(value *DashboardWidgetGeomapDefinition)
 	PutGroupDefinition(value *DashboardWidgetGroupDefinition)
 	PutHeatmapDefinition(value *DashboardWidgetHeatmapDefinition)
@@ -151,10 +175,14 @@ type DashboardWidgetOutputReference interface {
 	PutLogStreamDefinition(value *DashboardWidgetLogStreamDefinition)
 	PutManageStatusDefinition(value *DashboardWidgetManageStatusDefinition)
 	PutNoteDefinition(value *DashboardWidgetNoteDefinition)
+	PutPointPlotDefinition(value *DashboardWidgetPointPlotDefinition)
 	PutPowerpackDefinition(value *DashboardWidgetPowerpackDefinition)
+	PutProductAnalyticsFunnelDefinition(value *DashboardWidgetProductAnalyticsFunnelDefinition)
 	PutQueryTableDefinition(value *DashboardWidgetQueryTableDefinition)
 	PutQueryValueDefinition(value *DashboardWidgetQueryValueDefinition)
+	PutRetentionCurveDefinition(value *DashboardWidgetRetentionCurveDefinition)
 	PutRunWorkflowDefinition(value *DashboardWidgetRunWorkflowDefinition)
+	PutSankeyDefinition(value *DashboardWidgetSankeyDefinition)
 	PutScatterplotDefinition(value *DashboardWidgetScatterplotDefinition)
 	PutServiceLevelObjectiveDefinition(value *DashboardWidgetServiceLevelObjectiveDefinition)
 	PutServicemapDefinition(value *DashboardWidgetServicemapDefinition)
@@ -167,28 +195,38 @@ type DashboardWidgetOutputReference interface {
 	PutTraceServiceDefinition(value *DashboardWidgetTraceServiceDefinition)
 	PutTreemapDefinition(value *DashboardWidgetTreemapDefinition)
 	PutWidgetLayout(value *DashboardWidgetWidgetLayout)
+	PutWildcardDefinition(value *DashboardWidgetWildcardDefinition)
 	ResetAlertGraphDefinition()
 	ResetAlertValueDefinition()
+	ResetBarChartDefinition()
 	ResetChangeDefinition()
 	ResetCheckStatusDefinition()
+	ResetCohortDefinition()
 	ResetDistributionDefinition()
+	ResetEmbeddedAppDefinition()
 	ResetEventStreamDefinition()
 	ResetEventTimelineDefinition()
 	ResetFreeTextDefinition()
+	ResetFunnelDefinition()
 	ResetGeomapDefinition()
 	ResetGroupDefinition()
 	ResetHeatmapDefinition()
 	ResetHostmapDefinition()
+	ResetId()
 	ResetIframeDefinition()
 	ResetImageDefinition()
 	ResetListStreamDefinition()
 	ResetLogStreamDefinition()
 	ResetManageStatusDefinition()
 	ResetNoteDefinition()
+	ResetPointPlotDefinition()
 	ResetPowerpackDefinition()
+	ResetProductAnalyticsFunnelDefinition()
 	ResetQueryTableDefinition()
 	ResetQueryValueDefinition()
+	ResetRetentionCurveDefinition()
 	ResetRunWorkflowDefinition()
+	ResetSankeyDefinition()
 	ResetScatterplotDefinition()
 	ResetServiceLevelObjectiveDefinition()
 	ResetServicemapDefinition()
@@ -201,6 +239,7 @@ type DashboardWidgetOutputReference interface {
 	ResetTraceServiceDefinition()
 	ResetTreemapDefinition()
 	ResetWidgetLayout()
+	ResetWildcardDefinition()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -256,6 +295,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) AlertValueDefinitionInput() *
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetOutputReference) BarChartDefinition() DashboardWidgetBarChartDefinitionOutputReference {
+	var returns DashboardWidgetBarChartDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"barChartDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) BarChartDefinitionInput() *DashboardWidgetBarChartDefinition {
+	var returns *DashboardWidgetBarChartDefinition
+	_jsii_.Get(
+		j,
+		"barChartDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetOutputReference) ChangeDefinition() DashboardWidgetChangeDefinitionOutputReference {
 	var returns DashboardWidgetChangeDefinitionOutputReference
 	_jsii_.Get(
@@ -291,6 +350,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) CheckStatusDefinitionInput() 
 	_jsii_.Get(
 		j,
 		"checkStatusDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) CohortDefinition() DashboardWidgetCohortDefinitionOutputReference {
+	var returns DashboardWidgetCohortDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"cohortDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) CohortDefinitionInput() *DashboardWidgetCohortDefinition {
+	var returns *DashboardWidgetCohortDefinition
+	_jsii_.Get(
+		j,
+		"cohortDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -341,6 +420,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) DistributionDefinitionInput()
 	_jsii_.Get(
 		j,
 		"distributionDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) EmbeddedAppDefinition() DashboardWidgetEmbeddedAppDefinitionOutputReference {
+	var returns DashboardWidgetEmbeddedAppDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) EmbeddedAppDefinitionInput() *DashboardWidgetEmbeddedAppDefinition {
+	var returns *DashboardWidgetEmbeddedAppDefinition
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -411,6 +510,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) FreeTextDefinitionInput() *Da
 	_jsii_.Get(
 		j,
 		"freeTextDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) FunnelDefinition() DashboardWidgetFunnelDefinitionOutputReference {
+	var returns DashboardWidgetFunnelDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"funnelDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) FunnelDefinitionInput() *DashboardWidgetFunnelDefinition {
+	var returns *DashboardWidgetFunnelDefinition
+	_jsii_.Get(
+		j,
+		"funnelDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -501,6 +620,16 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) Id() *float64 {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) IdInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"idInput",
 		&returns,
 	)
 	return returns
@@ -636,6 +765,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) NoteDefinitionInput() *Dashbo
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetOutputReference) PointPlotDefinition() DashboardWidgetPointPlotDefinitionOutputReference {
+	var returns DashboardWidgetPointPlotDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"pointPlotDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) PointPlotDefinitionInput() *DashboardWidgetPointPlotDefinition {
+	var returns *DashboardWidgetPointPlotDefinition
+	_jsii_.Get(
+		j,
+		"pointPlotDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetOutputReference) PowerpackDefinition() DashboardWidgetPowerpackDefinitionOutputReference {
 	var returns DashboardWidgetPowerpackDefinitionOutputReference
 	_jsii_.Get(
@@ -651,6 +800,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) PowerpackDefinitionInput() *D
 	_jsii_.Get(
 		j,
 		"powerpackDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) ProductAnalyticsFunnelDefinition() DashboardWidgetProductAnalyticsFunnelDefinitionOutputReference {
+	var returns DashboardWidgetProductAnalyticsFunnelDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"productAnalyticsFunnelDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) ProductAnalyticsFunnelDefinitionInput() *DashboardWidgetProductAnalyticsFunnelDefinition {
+	var returns *DashboardWidgetProductAnalyticsFunnelDefinition
+	_jsii_.Get(
+		j,
+		"productAnalyticsFunnelDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -696,6 +865,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) QueryValueDefinitionInput() *
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetOutputReference) RetentionCurveDefinition() DashboardWidgetRetentionCurveDefinitionOutputReference {
+	var returns DashboardWidgetRetentionCurveDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"retentionCurveDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) RetentionCurveDefinitionInput() *DashboardWidgetRetentionCurveDefinition {
+	var returns *DashboardWidgetRetentionCurveDefinition
+	_jsii_.Get(
+		j,
+		"retentionCurveDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetOutputReference) RunWorkflowDefinition() DashboardWidgetRunWorkflowDefinitionOutputReference {
 	var returns DashboardWidgetRunWorkflowDefinitionOutputReference
 	_jsii_.Get(
@@ -711,6 +900,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) RunWorkflowDefinitionInput() 
 	_jsii_.Get(
 		j,
 		"runWorkflowDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) SankeyDefinition() DashboardWidgetSankeyDefinitionOutputReference {
+	var returns DashboardWidgetSankeyDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"sankeyDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) SankeyDefinitionInput() *DashboardWidgetSankeyDefinition {
+	var returns *DashboardWidgetSankeyDefinition
+	_jsii_.Get(
+		j,
+		"sankeyDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -976,6 +1185,26 @@ func (j *jsiiProxy_DashboardWidgetOutputReference) WidgetLayoutInput() *Dashboar
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetOutputReference) WildcardDefinition() DashboardWidgetWildcardDefinitionOutputReference {
+	var returns DashboardWidgetWildcardDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"wildcardDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference) WildcardDefinitionInput() *DashboardWidgetWildcardDefinition {
+	var returns *DashboardWidgetWildcardDefinition
+	_jsii_.Get(
+		j,
+		"wildcardDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewDashboardWidgetOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetOutputReference {
 	_init_.Initialize()
@@ -1022,6 +1251,17 @@ func (j *jsiiProxy_DashboardWidgetOutputReference)SetComplexObjectIsFromSet(val 
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetOutputReference)SetId(val *float64) {
+	if err := j.validateSetIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"id",
 		val,
 	)
 }
@@ -1267,6 +1507,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutAlertValueDefinition(value
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutBarChartDefinition(value *DashboardWidgetBarChartDefinition) {
+	if err := d.validatePutBarChartDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putBarChartDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) PutChangeDefinition(value *DashboardWidgetChangeDefinition) {
 	if err := d.validatePutChangeDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1289,6 +1540,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutCheckStatusDefinition(valu
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutCohortDefinition(value *DashboardWidgetCohortDefinition) {
+	if err := d.validatePutCohortDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putCohortDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) PutDistributionDefinition(value *DashboardWidgetDistributionDefinition) {
 	if err := d.validatePutDistributionDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1296,6 +1558,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutDistributionDefinition(val
 	_jsii_.InvokeVoid(
 		d,
 		"putDistributionDefinition",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutEmbeddedAppDefinition(value *DashboardWidgetEmbeddedAppDefinition) {
+	if err := d.validatePutEmbeddedAppDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putEmbeddedAppDefinition",
 		[]interface{}{value},
 	)
 }
@@ -1329,6 +1602,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutFreeTextDefinition(value *
 	_jsii_.InvokeVoid(
 		d,
 		"putFreeTextDefinition",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutFunnelDefinition(value *DashboardWidgetFunnelDefinition) {
+	if err := d.validatePutFunnelDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putFunnelDefinition",
 		[]interface{}{value},
 	)
 }
@@ -1443,6 +1727,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutNoteDefinition(value *Dash
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutPointPlotDefinition(value *DashboardWidgetPointPlotDefinition) {
+	if err := d.validatePutPointPlotDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putPointPlotDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) PutPowerpackDefinition(value *DashboardWidgetPowerpackDefinition) {
 	if err := d.validatePutPowerpackDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1450,6 +1745,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutPowerpackDefinition(value 
 	_jsii_.InvokeVoid(
 		d,
 		"putPowerpackDefinition",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutProductAnalyticsFunnelDefinition(value *DashboardWidgetProductAnalyticsFunnelDefinition) {
+	if err := d.validatePutProductAnalyticsFunnelDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putProductAnalyticsFunnelDefinition",
 		[]interface{}{value},
 	)
 }
@@ -1476,6 +1782,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutQueryValueDefinition(value
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutRetentionCurveDefinition(value *DashboardWidgetRetentionCurveDefinition) {
+	if err := d.validatePutRetentionCurveDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putRetentionCurveDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) PutRunWorkflowDefinition(value *DashboardWidgetRunWorkflowDefinition) {
 	if err := d.validatePutRunWorkflowDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1483,6 +1800,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutRunWorkflowDefinition(valu
 	_jsii_.InvokeVoid(
 		d,
 		"putRunWorkflowDefinition",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutSankeyDefinition(value *DashboardWidgetSankeyDefinition) {
+	if err := d.validatePutSankeyDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putSankeyDefinition",
 		[]interface{}{value},
 	)
 }
@@ -1619,6 +1947,17 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) PutWidgetLayout(value *Dashbo
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) PutWildcardDefinition(value *DashboardWidgetWildcardDefinition) {
+	if err := d.validatePutWildcardDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putWildcardDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) ResetAlertGraphDefinition() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1631,6 +1970,14 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetAlertValueDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetAlertValueDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetBarChartDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetBarChartDefinition",
 		nil, // no parameters
 	)
 }
@@ -1651,10 +1998,26 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetCheckStatusDefinition() 
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetCohortDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCohortDefinition",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) ResetDistributionDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetDistributionDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetEmbeddedAppDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetEmbeddedAppDefinition",
 		nil, // no parameters
 	)
 }
@@ -1679,6 +2042,14 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetFreeTextDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetFreeTextDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetFunnelDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFunnelDefinition",
 		nil, // no parameters
 	)
 }
@@ -1711,6 +2082,14 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetHostmapDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetHostmapDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetId() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetId",
 		nil, // no parameters
 	)
 }
@@ -1763,10 +2142,26 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetNoteDefinition() {
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetPointPlotDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetPointPlotDefinition",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) ResetPowerpackDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetPowerpackDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetProductAnalyticsFunnelDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProductAnalyticsFunnelDefinition",
 		nil, // no parameters
 	)
 }
@@ -1787,10 +2182,26 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetQueryValueDefinition() {
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetRetentionCurveDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetRetentionCurveDefinition",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetOutputReference) ResetRunWorkflowDefinition() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetRunWorkflowDefinition",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetSankeyDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSankeyDefinition",
 		nil, // no parameters
 	)
 }
@@ -1887,6 +2298,14 @@ func (d *jsiiProxy_DashboardWidgetOutputReference) ResetWidgetLayout() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetWidgetLayout",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetOutputReference) ResetWildcardDefinition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetWildcardDefinition",
 		nil, // no parameters
 	)
 }

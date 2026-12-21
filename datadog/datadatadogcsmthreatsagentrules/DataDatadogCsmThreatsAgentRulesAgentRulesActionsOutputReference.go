@@ -5,9 +5,9 @@ package datadatadogcsmthreatsagentrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogcsmthreatsagentrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogcsmthreatsagentrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -33,6 +33,8 @@ type DataDatadogCsmThreatsAgentRulesAgentRulesActionsOutputReference interface {
 	Hash() DataDatadogCsmThreatsAgentRulesAgentRulesActionsHashOutputReference
 	InternalValue() *DataDatadogCsmThreatsAgentRulesAgentRulesActions
 	SetInternalValue(val *DataDatadogCsmThreatsAgentRulesAgentRulesActions)
+	Kill() DataDatadogCsmThreatsAgentRulesAgentRulesActionsKillOutputReference
+	NetworkFilter() DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterOutputReference
 	Set() DataDatadogCsmThreatsAgentRulesAgentRulesActionsSetOutputReference
 	// Experimental.
 	TerraformAttribute() *string
@@ -136,6 +138,26 @@ func (j *jsiiProxy_DataDatadogCsmThreatsAgentRulesAgentRulesActionsOutputReferen
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogCsmThreatsAgentRulesAgentRulesActionsOutputReference) Kill() DataDatadogCsmThreatsAgentRulesAgentRulesActionsKillOutputReference {
+	var returns DataDatadogCsmThreatsAgentRulesAgentRulesActionsKillOutputReference
+	_jsii_.Get(
+		j,
+		"kill",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogCsmThreatsAgentRulesAgentRulesActionsOutputReference) NetworkFilter() DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterOutputReference {
+	var returns DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterOutputReference
+	_jsii_.Get(
+		j,
+		"networkFilter",
 		&returns,
 	)
 	return returns

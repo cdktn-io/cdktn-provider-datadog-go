@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetGeomapDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetGeomapDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -55,6 +55,8 @@ type DashboardWidgetGeomapDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetGeomapDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -93,6 +95,7 @@ type DashboardWidgetGeomapDefinitionOutputReference interface {
 	PutCustomLink(value interface{})
 	PutRequest(value interface{})
 	PutStyle(value *DashboardWidgetGeomapDefinitionStyle)
+	PutTime(value *DashboardWidgetGeomapDefinitionTime)
 	PutView(value *DashboardWidgetGeomapDefinitionView)
 	ResetCustomLink()
 	ResetDescription()
@@ -100,9 +103,11 @@ type DashboardWidgetGeomapDefinitionOutputReference interface {
 	ResetLiveSpan()
 	ResetRequest()
 	ResetStyle()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
+	ResetView()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -148,8 +153,8 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) CreationStack
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) CustomLink() DashboardWidgetGeomapDefinitionCustomLinkList {
-	var returns DashboardWidgetGeomapDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -303,6 +308,26 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) TerraformReso
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) TimeInput() *DashboardWidgetGeomapDefinitionTime {
+	var returns *DashboardWidgetGeomapDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -756,6 +781,17 @@ func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) PutStyle(valu
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) PutTime(value *DashboardWidgetGeomapDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) PutView(value *DashboardWidgetGeomapDefinitionView) {
 	if err := d.validatePutViewParameters(value); err != nil {
 		panic(err)
@@ -815,6 +851,14 @@ func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) ResetStyle() 
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) ResetTitle() {
 	_jsii_.InvokeVoid(
 		d,
@@ -835,6 +879,14 @@ func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) ResetTitleSiz
 	_jsii_.InvokeVoid(
 		d,
 		"resetTitleSize",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetGeomapDefinitionOutputReference) ResetView() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetView",
 		nil, // no parameters
 	)
 }

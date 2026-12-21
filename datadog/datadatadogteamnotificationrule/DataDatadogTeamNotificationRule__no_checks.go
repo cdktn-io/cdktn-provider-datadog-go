@@ -7,6 +7,10 @@ package datadatadogteamnotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogTeamNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogTeamNotificationRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogTeamNotificationRule) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataDatadogTeamNotificationRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogTeamNotificationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

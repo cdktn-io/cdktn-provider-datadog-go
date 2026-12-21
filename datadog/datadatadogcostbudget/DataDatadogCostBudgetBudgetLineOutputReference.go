@@ -5,16 +5,16 @@ package datadatadogcostbudget
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogcostbudget/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogcostbudget/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type DataDatadogCostBudgetBudgetLineOutputReference interface {
 	cdktn.ComplexObject
 	Amounts() cdktn.NumberMap
-	ChildTagFilters() DataDatadogCostBudgetBudgetLineChildTagFiltersList
+	ChildTagFilters() DataDatadogCostBudgetEntriesTagFiltersList
 	ChildTagFiltersInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,9 +35,9 @@ type DataDatadogCostBudgetBudgetLineOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	ParentTagFilters() DataDatadogCostBudgetBudgetLineParentTagFiltersList
+	ParentTagFilters() DataDatadogCostBudgetEntriesTagFiltersList
 	ParentTagFiltersInput() interface{}
-	TagFilters() DataDatadogCostBudgetBudgetLineTagFiltersList
+	TagFilters() DataDatadogCostBudgetEntriesTagFiltersList
 	TagFiltersInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -102,8 +102,8 @@ func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) Amounts() cdk
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) ChildTagFilters() DataDatadogCostBudgetBudgetLineChildTagFiltersList {
-	var returns DataDatadogCostBudgetBudgetLineChildTagFiltersList
+func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) ChildTagFilters() DataDatadogCostBudgetEntriesTagFiltersList {
+	var returns DataDatadogCostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"childTagFilters",
@@ -172,8 +172,8 @@ func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) InternalValue
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) ParentTagFilters() DataDatadogCostBudgetBudgetLineParentTagFiltersList {
-	var returns DataDatadogCostBudgetBudgetLineParentTagFiltersList
+func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) ParentTagFilters() DataDatadogCostBudgetEntriesTagFiltersList {
+	var returns DataDatadogCostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"parentTagFilters",
@@ -192,8 +192,8 @@ func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) ParentTagFilt
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) TagFilters() DataDatadogCostBudgetBudgetLineTagFiltersList {
-	var returns DataDatadogCostBudgetBudgetLineTagFiltersList
+func (j *jsiiProxy_DataDatadogCostBudgetBudgetLineOutputReference) TagFilters() DataDatadogCostBudgetEntriesTagFiltersList {
+	var returns DataDatadogCostBudgetEntriesTagFiltersList
 	_jsii_.Get(
 		j,
 		"tagFilters",

@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -42,6 +42,8 @@ type PowerpackV2WidgetOutputReference interface {
 	CreationStack() *[]*string
 	DistributionDefinition() PowerpackV2WidgetDistributionDefinitionOutputReference
 	DistributionDefinitionInput() *PowerpackV2WidgetDistributionDefinition
+	EmbeddedAppDefinition() PowerpackV2WidgetEmbeddedAppDefinitionOutputReference
+	EmbeddedAppDefinitionInput() *PowerpackV2WidgetEmbeddedAppDefinition
 	EventStreamDefinition() PowerpackV2WidgetEventStreamDefinitionOutputReference
 	EventStreamDefinitionInput() *PowerpackV2WidgetEventStreamDefinition
 	EventTimelineDefinition() PowerpackV2WidgetEventTimelineDefinitionOutputReference
@@ -154,6 +156,7 @@ type PowerpackV2WidgetOutputReference interface {
 	PutCheckStatusDefinition(value *PowerpackV2WidgetCheckStatusDefinition)
 	PutCohortDefinition(value *PowerpackV2WidgetCohortDefinition)
 	PutDistributionDefinition(value *PowerpackV2WidgetDistributionDefinition)
+	PutEmbeddedAppDefinition(value *PowerpackV2WidgetEmbeddedAppDefinition)
 	PutEventStreamDefinition(value *PowerpackV2WidgetEventStreamDefinition)
 	PutEventTimelineDefinition(value *PowerpackV2WidgetEventTimelineDefinition)
 	PutFreeTextDefinition(value *PowerpackV2WidgetFreeTextDefinition)
@@ -194,6 +197,7 @@ type PowerpackV2WidgetOutputReference interface {
 	ResetCheckStatusDefinition()
 	ResetCohortDefinition()
 	ResetDistributionDefinition()
+	ResetEmbeddedAppDefinition()
 	ResetEventStreamDefinition()
 	ResetEventTimelineDefinition()
 	ResetFreeTextDefinition()
@@ -408,6 +412,26 @@ func (j *jsiiProxy_PowerpackV2WidgetOutputReference) DistributionDefinitionInput
 	_jsii_.Get(
 		j,
 		"distributionDefinitionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetOutputReference) EmbeddedAppDefinition() PowerpackV2WidgetEmbeddedAppDefinitionOutputReference {
+	var returns PowerpackV2WidgetEmbeddedAppDefinitionOutputReference
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetOutputReference) EmbeddedAppDefinitionInput() *PowerpackV2WidgetEmbeddedAppDefinition {
+	var returns *PowerpackV2WidgetEmbeddedAppDefinition
+	_jsii_.Get(
+		j,
+		"embeddedAppDefinitionInput",
 		&returns,
 	)
 	return returns
@@ -1490,6 +1514,17 @@ func (p *jsiiProxy_PowerpackV2WidgetOutputReference) PutDistributionDefinition(v
 	)
 }
 
+func (p *jsiiProxy_PowerpackV2WidgetOutputReference) PutEmbeddedAppDefinition(value *PowerpackV2WidgetEmbeddedAppDefinition) {
+	if err := p.validatePutEmbeddedAppDefinitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putEmbeddedAppDefinition",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PowerpackV2WidgetOutputReference) PutEventStreamDefinition(value *PowerpackV2WidgetEventStreamDefinition) {
 	if err := p.validatePutEventStreamDefinitionParameters(value); err != nil {
 		panic(err)
@@ -1905,6 +1940,14 @@ func (p *jsiiProxy_PowerpackV2WidgetOutputReference) ResetDistributionDefinition
 	_jsii_.InvokeVoid(
 		p,
 		"resetDistributionDefinition",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetOutputReference) ResetEmbeddedAppDefinition() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetEmbeddedAppDefinition",
 		nil, // no parameters
 	)
 }

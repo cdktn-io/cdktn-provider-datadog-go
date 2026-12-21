@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -36,8 +36,8 @@ type DashboardWidgetSloListDefinitionRequestQuerySortOutputReference interface {
 	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
-	InternalValue() *DashboardWidgetSloListDefinitionRequestQuerySort
-	SetInternalValue(val *DashboardWidgetSloListDefinitionRequestQuerySort)
+	InternalValue() interface{}
+	SetInternalValue(val interface{})
 	Order() *string
 	SetOrder(val *string)
 	OrderInput() *string
@@ -169,8 +169,8 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReferen
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference) InternalValue() *DashboardWidgetSloListDefinitionRequestQuerySort {
-	var returns *DashboardWidgetSloListDefinitionRequestQuerySort
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference) InternalValue() interface{} {
+	var returns interface{}
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -220,29 +220,29 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReferen
 }
 
 
-func NewDashboardWidgetSloListDefinitionRequestQuerySortOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetSloListDefinitionRequestQuerySortOutputReference {
+func NewDashboardWidgetSloListDefinitionRequestQuerySortOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetSloListDefinitionRequestQuerySortOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetSloListDefinitionRequestQuerySortOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
+	if err := validateNewDashboardWidgetSloListDefinitionRequestQuerySortOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetSloListDefinitionRequestQuerySortOutputReference",
-		[]interface{}{terraformResource, terraformAttribute},
+		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetSloListDefinitionRequestQuerySortOutputReference_Override(d DashboardWidgetSloListDefinitionRequestQuerySortOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
+func NewDashboardWidgetSloListDefinitionRequestQuerySortOutputReference_Override(d DashboardWidgetSloListDefinitionRequestQuerySortOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetSloListDefinitionRequestQuerySortOutputReference",
-		[]interface{}{terraformResource, terraformAttribute},
+		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
 		d,
 	)
 }
@@ -291,7 +291,7 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReferen
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference)SetInternalValue(val *DashboardWidgetSloListDefinitionRequestQuerySort) {
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQuerySortOutputReference)SetInternalValue(val interface{}) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}

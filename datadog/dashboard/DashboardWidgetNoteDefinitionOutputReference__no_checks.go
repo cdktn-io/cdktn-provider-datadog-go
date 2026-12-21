@@ -47,6 +47,10 @@ func (d *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateInterpo
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetNoteDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -79,7 +83,15 @@ func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetHasP
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetNoteDefinition) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
 	return nil
 }
 
@@ -104,6 +116,18 @@ func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetTick
 }
 
 func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetTickPosParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetTitleParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetTitleAlignParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetNoteDefinitionOutputReference) validateSetTitleSizeParameters(val *string) error {
 	return nil
 }
 

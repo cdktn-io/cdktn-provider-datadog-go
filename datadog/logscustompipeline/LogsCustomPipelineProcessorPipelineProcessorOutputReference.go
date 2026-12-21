@@ -5,23 +5,23 @@ package logscustompipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustompipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustompipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type LogsCustomPipelineProcessorPipelineProcessorOutputReference interface {
 	cdktn.ComplexObject
-	ArithmeticProcessor() LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference
+	ArithmeticProcessor() LogsCustomPipelineProcessorArithmeticProcessorOutputReference
 	ArithmeticProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor
-	ArrayMapProcessor() LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference
+	ArrayMapProcessor() LogsCustomPipelineProcessorArrayMapProcessorOutputReference
 	ArrayMapProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor
-	ArrayProcessor() LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference
+	ArrayProcessor() LogsCustomPipelineProcessorArrayProcessorOutputReference
 	ArrayProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorArrayProcessor
-	AttributeRemapper() LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference
+	AttributeRemapper() LogsCustomPipelineProcessorAttributeRemapperOutputReference
 	AttributeRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper
-	CategoryProcessor() LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference
+	CategoryProcessor() LogsCustomPipelineProcessorCategoryProcessorOutputReference
 	CategoryProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor
 	// the index of the complex object in a list.
 	// Experimental.
@@ -38,35 +38,35 @@ type LogsCustomPipelineProcessorPipelineProcessorOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	DateRemapper() LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference
+	DateRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	DateRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorDateRemapper
-	DecoderProcessor() LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference
+	DecoderProcessor() LogsCustomPipelineProcessorDecoderProcessorOutputReference
 	DecoderProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor
-	ExcludeAttributeProcessor() LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference
+	ExcludeAttributeProcessor() LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference
 	ExcludeAttributeProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor
 	// Experimental.
 	Fqn() *string
-	GeoIpParser() LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference
+	GeoIpParser() LogsCustomPipelineProcessorGeoIpParserOutputReference
 	GeoIpParserInput() *LogsCustomPipelineProcessorPipelineProcessorGeoIpParser
-	GrokParser() LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference
+	GrokParser() LogsCustomPipelineProcessorGrokParserOutputReference
 	GrokParserInput() *LogsCustomPipelineProcessorPipelineProcessorGrokParser
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LookupProcessor() LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference
+	LookupProcessor() LogsCustomPipelineProcessorLookupProcessorOutputReference
 	LookupProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorLookupProcessor
-	MessageRemapper() LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference
+	MessageRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	MessageRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorMessageRemapper
-	ReferenceTableLookupProcessor() LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference
+	ReferenceTableLookupProcessor() LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference
 	ReferenceTableLookupProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor
-	SchemaProcessor() LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference
+	SchemaProcessor() LogsCustomPipelineProcessorSchemaProcessorOutputReference
 	SchemaProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor
-	ServiceRemapper() LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference
+	ServiceRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	ServiceRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorServiceRemapper
-	SpanIdRemapper() LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference
+	SpanIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	SpanIdRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper
-	StatusRemapper() LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference
+	StatusRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	StatusRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorStatusRemapper
-	StringBuilderProcessor() LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference
+	StringBuilderProcessor() LogsCustomPipelineProcessorStringBuilderProcessorOutputReference
 	StringBuilderProcessorInput() *LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor
 	// Experimental.
 	TerraformAttribute() *string
@@ -76,11 +76,11 @@ type LogsCustomPipelineProcessorPipelineProcessorOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TraceIdRemapper() LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference
+	TraceIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	TraceIdRemapperInput() *LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper
-	UrlParser() LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference
+	UrlParser() LogsCustomPipelineProcessorUrlParserOutputReference
 	UrlParserInput() *LogsCustomPipelineProcessorPipelineProcessorUrlParser
-	UserAgentParser() LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference
+	UserAgentParser() LogsCustomPipelineProcessorUserAgentParserOutputReference
 	UserAgentParserInput() *LogsCustomPipelineProcessorPipelineProcessorUserAgentParser
 	// Experimental.
 	ComputeFqn() *string
@@ -163,8 +163,8 @@ type jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference struc
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArithmeticProcessor() LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArithmeticProcessor() LogsCustomPipelineProcessorArithmeticProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorArithmeticProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"arithmeticProcessor",
@@ -183,8 +183,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArrayMapProcessor() LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArrayMapProcessor() LogsCustomPipelineProcessorArrayMapProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorArrayMapProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"arrayMapProcessor",
@@ -203,8 +203,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArrayProcessor() LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ArrayProcessor() LogsCustomPipelineProcessorArrayProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorArrayProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"arrayProcessor",
@@ -223,8 +223,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) AttributeRemapper() LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) AttributeRemapper() LogsCustomPipelineProcessorAttributeRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorAttributeRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"attributeRemapper",
@@ -243,8 +243,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) CategoryProcessor() LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) CategoryProcessor() LogsCustomPipelineProcessorCategoryProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorCategoryProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"categoryProcessor",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) DateRemapper() LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) DateRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"dateRemapper",
@@ -313,8 +313,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) DecoderProcessor() LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) DecoderProcessor() LogsCustomPipelineProcessorDecoderProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorDecoderProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"decoderProcessor",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ExcludeAttributeProcessor() LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ExcludeAttributeProcessor() LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"excludeAttributeProcessor",
@@ -363,8 +363,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) GeoIpParser() LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) GeoIpParser() LogsCustomPipelineProcessorGeoIpParserOutputReference {
+	var returns LogsCustomPipelineProcessorGeoIpParserOutputReference
 	_jsii_.Get(
 		j,
 		"geoIpParser",
@@ -383,8 +383,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) GrokParser() LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) GrokParser() LogsCustomPipelineProcessorGrokParserOutputReference {
+	var returns LogsCustomPipelineProcessorGrokParserOutputReference
 	_jsii_.Get(
 		j,
 		"grokParser",
@@ -413,8 +413,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) LookupProcessor() LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) LookupProcessor() LogsCustomPipelineProcessorLookupProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorLookupProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"lookupProcessor",
@@ -433,8 +433,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) MessageRemapper() LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) MessageRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"messageRemapper",
@@ -453,8 +453,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ReferenceTableLookupProcessor() LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ReferenceTableLookupProcessor() LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"referenceTableLookupProcessor",
@@ -473,8 +473,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) SchemaProcessor() LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) SchemaProcessor() LogsCustomPipelineProcessorSchemaProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorSchemaProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"schemaProcessor",
@@ -493,8 +493,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ServiceRemapper() LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) ServiceRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"serviceRemapper",
@@ -513,8 +513,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) SpanIdRemapper() LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) SpanIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"spanIdRemapper",
@@ -533,8 +533,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) StatusRemapper() LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) StatusRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"statusRemapper",
@@ -553,8 +553,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) StringBuilderProcessor() LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) StringBuilderProcessor() LogsCustomPipelineProcessorStringBuilderProcessorOutputReference {
+	var returns LogsCustomPipelineProcessorStringBuilderProcessorOutputReference
 	_jsii_.Get(
 		j,
 		"stringBuilderProcessor",
@@ -593,8 +593,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) TraceIdRemapper() LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) TraceIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"traceIdRemapper",
@@ -613,8 +613,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) UrlParser() LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) UrlParser() LogsCustomPipelineProcessorUrlParserOutputReference {
+	var returns LogsCustomPipelineProcessorUrlParserOutputReference
 	_jsii_.Get(
 		j,
 		"urlParser",
@@ -633,8 +633,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) UserAgentParser() LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference {
-	var returns LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorPipelineProcessorOutputReference) UserAgentParser() LogsCustomPipelineProcessorUserAgentParserOutputReference {
+	var returns LogsCustomPipelineProcessorUserAgentParserOutputReference
 	_jsii_.Get(
 		j,
 		"userAgentParser",

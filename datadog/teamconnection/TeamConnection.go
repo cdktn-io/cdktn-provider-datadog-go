@@ -5,19 +5,19 @@ package teamconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/teamconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_connection datadog_team_connection}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_connection datadog_team_connection}.
 type TeamConnection interface {
 	cdktn.TerraformResource
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
-	ConnectedTeam() TeamConnectionConnectedTeamOutputReference
+	ConnectedTeam() TeamConnectionTeamOutputReference
 	ConnectedTeamInput() interface{}
 	// Experimental.
 	Connection() interface{}
@@ -69,6 +69,9 @@ type TeamConnection interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -96,6 +99,9 @@ type TeamConnection interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -204,8 +210,8 @@ func (j *jsiiProxy_TeamConnection) CdktfStack() cdktn.TerraformStack {
 	return returns
 }
 
-func (j *jsiiProxy_TeamConnection) ConnectedTeam() TeamConnectionConnectedTeamOutputReference {
-	var returns TeamConnectionConnectedTeamOutputReference
+func (j *jsiiProxy_TeamConnection) ConnectedTeam() TeamConnectionTeamOutputReference {
+	var returns TeamConnectionTeamOutputReference
 	_jsii_.Get(
 		j,
 		"connectedTeam",
@@ -425,7 +431,7 @@ func (j *jsiiProxy_TeamConnection) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_connection datadog_team_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_connection datadog_team_connection} Resource.
 func NewTeamConnection(scope constructs.Construct, id *string, config *TeamConnectionConfig) TeamConnection {
 	_init_.Initialize()
 
@@ -443,7 +449,7 @@ func NewTeamConnection(scope constructs.Construct, id *string, config *TeamConne
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/team_connection datadog_team_connection} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_connection datadog_team_connection} Resource.
 func NewTeamConnection_Override(t TeamConnection, scope constructs.Construct, id *string, config *TeamConnectionConfig) {
 	_init_.Initialize()
 
@@ -636,6 +642,17 @@ func TeamConnection_TfResourceType() *string {
 	return returns
 }
 
+func (t *jsiiProxy_TeamConnection) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := t.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (t *jsiiProxy_TeamConnection) AddMoveTarget(moveTarget *string) {
 	if err := t.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -824,6 +841,22 @@ func (t *jsiiProxy_TeamConnection) ImportFrom(id *string, provider cdktn.Terrafo
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (t *jsiiProxy_TeamConnection) InstanceFqn(key interface{}) *string {
+	if err := t.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		t,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (t *jsiiProxy_TeamConnection) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

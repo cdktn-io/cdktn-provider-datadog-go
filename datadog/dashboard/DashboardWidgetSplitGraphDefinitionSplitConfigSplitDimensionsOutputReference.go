@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -30,8 +30,8 @@ type DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReferenc
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
-	InternalValue() *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
-	SetInternalValue(val *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions)
+	InternalValue() interface{}
+	SetInternalValue(val interface{})
 	OneGraphPer() *string
 	SetOneGraphPer(val *string)
 	OneGraphPerInput() *string
@@ -122,8 +122,8 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference) InternalValue() *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions {
-	var returns *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference) InternalValue() interface{} {
+	var returns interface{}
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -173,29 +173,29 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
 }
 
 
-func NewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference {
+func NewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
+	if err := validateNewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReferenceParameters(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet); err != nil {
 		panic(err)
 	}
 	j := jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference{}
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference",
-		[]interface{}{terraformResource, terraformAttribute},
+		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
 		&j,
 	)
 
 	return &j
 }
 
-func NewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference_Override(d DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
+func NewDashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference_Override(d DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) {
 	_init_.Initialize()
 
 	_jsii_.Create(
 		"@cdktn/provider-datadog.dashboard.DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference",
-		[]interface{}{terraformResource, terraformAttribute},
+		[]interface{}{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet},
 		d,
 	)
 }
@@ -222,7 +222,7 @@ func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions
 	)
 }
 
-func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference)SetInternalValue(val *DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensions) {
+func (j *jsiiProxy_DashboardWidgetSplitGraphDefinitionSplitConfigSplitDimensionsOutputReference)SetInternalValue(val interface{}) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}

@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationNewRelicOutputReference interface {
 	AccountIdKey() *string
 	SetAccountIdKey(val *string)
 	AccountIdKeyInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationNewRelicBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -114,8 +114,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationNewRelicOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationNewRelicOutputReference) Buffer() ObservabilityPipelineConfigDestinationNewRelicBufferList {
-	var returns ObservabilityPipelineConfigDestinationNewRelicBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationNewRelicOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",

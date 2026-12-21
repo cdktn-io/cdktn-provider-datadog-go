@@ -93,7 +93,38 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateInte
 	return nil
 }
 
-func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutRequestParameters(value *DashboardWidgetSloListDefinitionRequest) error {
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutRequestParameters(value interface{}) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	switch value.(type) {
+	case cdktn.IResolvable:
+		// ok
+	case *[]*DashboardWidgetSloListDefinitionRequest:
+		value := value.(*[]*DashboardWidgetSloListDefinitionRequest)
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	case []*DashboardWidgetSloListDefinitionRequest:
+		value_ := value.([]*DashboardWidgetSloListDefinitionRequest)
+		value := &value_
+		for idx_cd4240, v := range *value {
+			if err := _jsii_.ValidateStruct(v, func() string { return fmt.Sprintf("parameter value[%#v]", idx_cd4240) }); err != nil {
+				return err
+			}
+		}
+	default:
+		if !_jsii_.IsAnonymousProxy(value) {
+			return fmt.Errorf("parameter value must be one of the allowed types: cdktn.IResolvable, *[]*DashboardWidgetSloListDefinitionRequest; received %#v (a %T)", value, value)
+		}
+	}
+
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetSloListDefinitionTime) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -177,9 +208,45 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetC
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetSloListDefinition) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

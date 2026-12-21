@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -30,11 +30,11 @@ type PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOutputReference i
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
-	HistogramQuery() PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestHistogramQueryOutputReference
+	HistogramQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference
 	HistogramQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestHistogramQuery
 	InternalValue() *PowerpackV2WidgetWildcardDefinitionRequestHistogramRequest
 	SetInternalValue(val *PowerpackV2WidgetWildcardDefinitionRequestHistogramRequest)
-	Style() PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -126,8 +126,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOut
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOutputReference) HistogramQuery() PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestHistogramQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestHistogramQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOutputReference) HistogramQuery() PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference {
+	var returns PowerpackV2WidgetDistributionDefinitionRequestHistogramQueryOutputReference
 	_jsii_.Get(
 		j,
 		"histogramQuery",
@@ -156,8 +156,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOut
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOutputReference) Style() PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestStyleOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestHistogramRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

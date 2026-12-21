@@ -7,6 +7,10 @@ package metrictagconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MetricTagConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MetricTagConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MetricTagConfiguration) validateGetStringMapAttributeParamete
 }
 
 func (m *jsiiProxy_MetricTagConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MetricTagConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

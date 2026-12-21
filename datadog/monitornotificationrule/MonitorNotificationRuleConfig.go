@@ -24,19 +24,27 @@ type MonitorNotificationRuleConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The name of the monitor notification rule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule#name MonitorNotificationRule#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#name MonitorNotificationRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
+	// bundle_config block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#bundle_config MonitorNotificationRule#bundle_config}
+	BundleConfig *MonitorNotificationRuleBundleConfig `field:"optional" json:"bundleConfig" yaml:"bundleConfig"`
 	// conditional_recipients block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule#conditional_recipients MonitorNotificationRule#conditional_recipients}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#conditional_recipients MonitorNotificationRule#conditional_recipients}
 	ConditionalRecipients *MonitorNotificationRuleConditionalRecipients `field:"optional" json:"conditionalRecipients" yaml:"conditionalRecipients"`
 	// filter block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule#filter MonitorNotificationRule#filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#filter MonitorNotificationRule#filter}
 	Filter *MonitorNotificationRuleFilter `field:"optional" json:"filter" yaml:"filter"`
 	// List of recipients to notify. Cannot be used with `conditional_recipients`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
 	Recipients *[]*string `field:"optional" json:"recipients" yaml:"recipients"`
+	// Additional options for the monitor notification rule. If omitted, the value stored in Datadog is kept.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#rule_options MonitorNotificationRule#rule_options}
+	RuleOptions *MonitorNotificationRuleRuleOptions `field:"optional" json:"ruleOptions" yaml:"ruleOptions"`
 }
 

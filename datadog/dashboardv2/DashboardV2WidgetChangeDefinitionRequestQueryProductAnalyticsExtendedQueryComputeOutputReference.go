@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryC
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Rollup() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference
+	Rollup() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference
 	RollupInput() *DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollup
 	// Experimental.
 	TerraformAttribute() *string
@@ -228,8 +228,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeOutputReference) Rollup() DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeRollupOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryComputeOutputReference) Rollup() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference {
+	var returns DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValueOutputReference
 	_jsii_.Get(
 		j,
 		"rollup",

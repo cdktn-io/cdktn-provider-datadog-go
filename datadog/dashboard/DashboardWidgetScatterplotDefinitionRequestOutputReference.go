@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -42,10 +42,10 @@ type DashboardWidgetScatterplotDefinitionRequestOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	X() DashboardWidgetScatterplotDefinitionRequestXList
-	XInput() interface{}
-	Y() DashboardWidgetScatterplotDefinitionRequestYList
-	YInput() interface{}
+	X() DashboardWidgetScatterplotDefinitionRequestXOutputReference
+	XInput() *DashboardWidgetScatterplotDefinitionRequestX
+	Y() DashboardWidgetScatterplotDefinitionRequestXOutputReference
+	YInput() *DashboardWidgetScatterplotDefinitionRequestY
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -71,8 +71,8 @@ type DashboardWidgetScatterplotDefinitionRequestOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutScatterplotTable(value interface{})
-	PutX(value interface{})
-	PutY(value interface{})
+	PutX(value *DashboardWidgetScatterplotDefinitionRequestX)
+	PutY(value *DashboardWidgetScatterplotDefinitionRequestY)
 	ResetScatterplotTable()
 	ResetX()
 	ResetY()
@@ -181,8 +181,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) T
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) X() DashboardWidgetScatterplotDefinitionRequestXList {
-	var returns DashboardWidgetScatterplotDefinitionRequestXList
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) X() DashboardWidgetScatterplotDefinitionRequestXOutputReference {
+	var returns DashboardWidgetScatterplotDefinitionRequestXOutputReference
 	_jsii_.Get(
 		j,
 		"x",
@@ -191,8 +191,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) X
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) XInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) XInput() *DashboardWidgetScatterplotDefinitionRequestX {
+	var returns *DashboardWidgetScatterplotDefinitionRequestX
 	_jsii_.Get(
 		j,
 		"xInput",
@@ -201,8 +201,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) X
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) Y() DashboardWidgetScatterplotDefinitionRequestYList {
-	var returns DashboardWidgetScatterplotDefinitionRequestYList
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) Y() DashboardWidgetScatterplotDefinitionRequestXOutputReference {
+	var returns DashboardWidgetScatterplotDefinitionRequestXOutputReference
 	_jsii_.Get(
 		j,
 		"y",
@@ -211,8 +211,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) Y
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) YInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) YInput() *DashboardWidgetScatterplotDefinitionRequestY {
+	var returns *DashboardWidgetScatterplotDefinitionRequestY
 	_jsii_.Get(
 		j,
 		"yInput",
@@ -501,7 +501,7 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) P
 	)
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) PutX(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) PutX(value *DashboardWidgetScatterplotDefinitionRequestX) {
 	if err := d.validatePutXParameters(value); err != nil {
 		panic(err)
 	}
@@ -512,7 +512,7 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) P
 	)
 }
 
-func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) PutY(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestOutputReference) PutY(value *DashboardWidgetScatterplotDefinitionRequestY) {
 	if err := d.validatePutYParameters(value); err != nil {
 		panic(err)
 	}

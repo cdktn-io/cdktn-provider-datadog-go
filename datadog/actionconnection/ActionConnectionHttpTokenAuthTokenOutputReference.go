@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -48,6 +48,8 @@ type ActionConnectionHttpTokenAuthTokenOutputReference interface {
 	TypeInput() *string
 	Value() *string
 	SetValue(val *string)
+	ValueAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	ValueAwsSecretsManagerInput() interface{}
 	ValueInput() *string
 	// Experimental.
 	ComputeFqn() *string
@@ -73,9 +75,11 @@ type ActionConnectionHttpTokenAuthTokenOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutValueAwsSecretsManager(value *ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager)
 	ResetName()
 	ResetType()
 	ResetValue()
+	ResetValueAwsSecretsManager()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -206,6 +210,26 @@ func (j *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) Value() *s
 	_jsii_.Get(
 		j,
 		"value",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) ValueAwsSecretsManager() ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference {
+	var returns ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"valueAwsSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) ValueAwsSecretsManagerInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"valueAwsSecretsManagerInput",
 		&returns,
 	)
 	return returns
@@ -523,6 +547,17 @@ func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) Interpolat
 	return returns
 }
 
+func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) PutValueAwsSecretsManager(value *ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager) {
+	if err := a.validatePutValueAwsSecretsManagerParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putValueAwsSecretsManager",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) ResetName() {
 	_jsii_.InvokeVoid(
 		a,
@@ -543,6 +578,14 @@ func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) ResetValue
 	_jsii_.InvokeVoid(
 		a,
 		"resetValue",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_ActionConnectionHttpTokenAuthTokenOutputReference) ResetValueAwsSecretsManager() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetValueAwsSecretsManager",
 		nil, // no parameters
 	)
 }

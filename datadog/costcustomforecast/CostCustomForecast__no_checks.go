@@ -7,6 +7,10 @@ package costcustomforecast
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CostCustomForecast) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CostCustomForecast) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CostCustomForecast) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_CostCustomForecast) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CostCustomForecast) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference interfa
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList
+	Compute() MonitorVariablesEventQueryComputeList
 	ComputeInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -35,7 +35,7 @@ type MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference interfa
 	DataSourceInput() *string
 	// Experimental.
 	Fqn() *string
-	GroupBy() MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList
+	GroupBy() MonitorVariablesEventQueryGroupByList
 	GroupByInput() interface{}
 	Indexes() *[]*string
 	SetIndexes(val *[]*string)
@@ -45,7 +45,7 @@ type MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference interfa
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	Search() MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference
+	Search() MonitorVariablesEventQuerySearchOutputReference
 	SearchInput() *MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch
 	// Experimental.
 	TerraformAttribute() *string
@@ -119,8 +119,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputRef
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) Compute() MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList {
-	var returns MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) Compute() MonitorVariablesEventQueryComputeList {
+	var returns MonitorVariablesEventQueryComputeList
 	_jsii_.Get(
 		j,
 		"compute",
@@ -179,8 +179,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputRef
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) GroupBy() MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList {
-	var returns MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) GroupBy() MonitorVariablesEventQueryGroupByList {
+	var returns MonitorVariablesEventQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",
@@ -249,8 +249,8 @@ func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputRef
 	return returns
 }
 
-func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) Search() MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference {
-	var returns MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference
+func (j *jsiiProxy_MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference) Search() MonitorVariablesEventQuerySearchOutputReference {
+	var returns MonitorVariablesEventQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

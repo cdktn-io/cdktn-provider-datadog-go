@@ -7,6 +7,10 @@ package integrationawsexternalid
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationAwsExternalId) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationAwsExternalId) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationAwsExternalId) validateGetStringMapAttributeParame
 }
 
 func (i *jsiiProxy_IntegrationAwsExternalId) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationAwsExternalId) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

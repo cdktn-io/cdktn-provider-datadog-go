@@ -87,6 +87,10 @@ func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) validateSetN
 	return nil
 }
 
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) validateSetRunFilterParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_MonitorVariablesDataQualityQueryOutputReference) validateSetSchemaVersionParameters(val *string) error {
 	return nil
 }

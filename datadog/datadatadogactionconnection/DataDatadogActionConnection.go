@@ -5,24 +5,24 @@ package datadatadogactionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogactionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogactionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/action_connection datadog_action_connection}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection datadog_action_connection}.
 type DataDatadogActionConnection interface {
 	cdktn.TerraformDataSource
-	Anthropic() DataDatadogActionConnectionAnthropicOutputReference
+	Anthropic() DataDatadogActionConnectionGitlabOutputReference
 	Asana() DataDatadogActionConnectionAsanaOutputReference
 	Aws() DataDatadogActionConnectionAwsOutputReference
 	Azure() DataDatadogActionConnectionAzureOutputReference
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
-	CircleCi() DataDatadogActionConnectionCircleCiOutputReference
-	Clickup() DataDatadogActionConnectionClickupOutputReference
+	CircleCi() DataDatadogActionConnectionGitlabOutputReference
+	Clickup() DataDatadogActionConnectionGitlabOutputReference
 	Cloudflare() DataDatadogActionConnectionCloudflareOutputReference
 	ConfigCat() DataDatadogActionConnectionConfigCatOutputReference
 	// Experimental.
@@ -36,7 +36,8 @@ type DataDatadogActionConnection interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
-	Fastly() DataDatadogActionConnectionFastlyOutputReference
+	ExternalSecretsManager() DataDatadogActionConnectionExternalSecretsManagerOutputReference
+	Fastly() DataDatadogActionConnectionSplitOutputReference
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
 	// Experimental.
@@ -47,15 +48,15 @@ type DataDatadogActionConnection interface {
 	// Experimental.
 	FriendlyUniqueId() *string
 	Gcp() DataDatadogActionConnectionGcpOutputReference
-	Gemini() DataDatadogActionConnectionGeminiOutputReference
+	Gemini() DataDatadogActionConnectionSplitOutputReference
 	Gitlab() DataDatadogActionConnectionGitlabOutputReference
-	GreyNoise() DataDatadogActionConnectionGreyNoiseOutputReference
+	GreyNoise() DataDatadogActionConnectionSplitOutputReference
 	Http() DataDatadogActionConnectionHttpOutputReference
 	HttpInput() interface{}
 	Id() *string
 	SetId(val *string)
 	IdInput() *string
-	LaunchDarkly() DataDatadogActionConnectionLaunchDarklyOutputReference
+	LaunchDarkly() DataDatadogActionConnectionGitlabOutputReference
 	// Experimental.
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
@@ -63,9 +64,9 @@ type DataDatadogActionConnection interface {
 	Name() *string
 	// The tree node.
 	Node() constructs.Node
-	Notion() DataDatadogActionConnectionNotionOutputReference
+	Notion() DataDatadogActionConnectionGitlabOutputReference
 	Okta() DataDatadogActionConnectionOktaOutputReference
-	Openai() DataDatadogActionConnectionOpenaiOutputReference
+	Openai() DataDatadogActionConnectionGitlabOutputReference
 	// Experimental.
 	Provider() cdktn.TerraformProvider
 	// Experimental.
@@ -74,14 +75,18 @@ type DataDatadogActionConnection interface {
 	RawOverrides() interface{}
 	ServiceNow() DataDatadogActionConnectionServiceNowOutputReference
 	Split() DataDatadogActionConnectionSplitOutputReference
-	Statsig() DataDatadogActionConnectionStatsigOutputReference
+	Statsig() DataDatadogActionConnectionSplitOutputReference
+	Tags() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
-	VirusTotal() DataDatadogActionConnectionVirusTotalOutputReference
+	VirusTotal() DataDatadogActionConnectionSplitOutputReference
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -102,6 +107,9 @@ type DataDatadogActionConnection interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -153,8 +161,8 @@ type jsiiProxy_DataDatadogActionConnection struct {
 	internal.Type__cdktnTerraformDataSource
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Anthropic() DataDatadogActionConnectionAnthropicOutputReference {
-	var returns DataDatadogActionConnectionAnthropicOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Anthropic() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"anthropic",
@@ -203,8 +211,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) CdktfStack() cdktn.TerraformStac
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) CircleCi() DataDatadogActionConnectionCircleCiOutputReference {
-	var returns DataDatadogActionConnectionCircleCiOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) CircleCi() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"circleCi",
@@ -213,8 +221,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) CircleCi() DataDatadogActionConn
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Clickup() DataDatadogActionConnectionClickupOutputReference {
-	var returns DataDatadogActionConnectionClickupOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Clickup() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"clickup",
@@ -283,8 +291,18 @@ func (j *jsiiProxy_DataDatadogActionConnection) DependsOn() *[]*string {
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Fastly() DataDatadogActionConnectionFastlyOutputReference {
-	var returns DataDatadogActionConnectionFastlyOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) ExternalSecretsManager() DataDatadogActionConnectionExternalSecretsManagerOutputReference {
+	var returns DataDatadogActionConnectionExternalSecretsManagerOutputReference
+	_jsii_.Get(
+		j,
+		"externalSecretsManager",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnection) Fastly() DataDatadogActionConnectionSplitOutputReference {
+	var returns DataDatadogActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"fastly",
@@ -343,8 +361,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) Gcp() DataDatadogActionConnectio
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Gemini() DataDatadogActionConnectionGeminiOutputReference {
-	var returns DataDatadogActionConnectionGeminiOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Gemini() DataDatadogActionConnectionSplitOutputReference {
+	var returns DataDatadogActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"gemini",
@@ -363,8 +381,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) Gitlab() DataDatadogActionConnec
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) GreyNoise() DataDatadogActionConnectionGreyNoiseOutputReference {
-	var returns DataDatadogActionConnectionGreyNoiseOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) GreyNoise() DataDatadogActionConnectionSplitOutputReference {
+	var returns DataDatadogActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"greyNoise",
@@ -413,8 +431,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) IdInput() *string {
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) LaunchDarkly() DataDatadogActionConnectionLaunchDarklyOutputReference {
-	var returns DataDatadogActionConnectionLaunchDarklyOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) LaunchDarkly() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"launchDarkly",
@@ -453,8 +471,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) Node() constructs.Node {
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Notion() DataDatadogActionConnectionNotionOutputReference {
-	var returns DataDatadogActionConnectionNotionOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Notion() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"notion",
@@ -473,8 +491,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) Okta() DataDatadogActionConnecti
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Openai() DataDatadogActionConnectionOpenaiOutputReference {
-	var returns DataDatadogActionConnectionOpenaiOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Openai() DataDatadogActionConnectionGitlabOutputReference {
+	var returns DataDatadogActionConnectionGitlabOutputReference
 	_jsii_.Get(
 		j,
 		"openai",
@@ -523,11 +541,21 @@ func (j *jsiiProxy_DataDatadogActionConnection) Split() DataDatadogActionConnect
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) Statsig() DataDatadogActionConnectionStatsigOutputReference {
-	var returns DataDatadogActionConnectionStatsigOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) Statsig() DataDatadogActionConnectionSplitOutputReference {
+	var returns DataDatadogActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"statsig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogActionConnection) Tags() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"tags",
 		&returns,
 	)
 	return returns
@@ -563,8 +591,8 @@ func (j *jsiiProxy_DataDatadogActionConnection) TerraformResourceType() *string 
 	return returns
 }
 
-func (j *jsiiProxy_DataDatadogActionConnection) VirusTotal() DataDatadogActionConnectionVirusTotalOutputReference {
-	var returns DataDatadogActionConnectionVirusTotalOutputReference
+func (j *jsiiProxy_DataDatadogActionConnection) VirusTotal() DataDatadogActionConnectionSplitOutputReference {
+	var returns DataDatadogActionConnectionSplitOutputReference
 	_jsii_.Get(
 		j,
 		"virusTotal",
@@ -574,7 +602,7 @@ func (j *jsiiProxy_DataDatadogActionConnection) VirusTotal() DataDatadogActionCo
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/action_connection datadog_action_connection} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection datadog_action_connection} Data Source.
 func NewDataDatadogActionConnection(scope constructs.Construct, id *string, config *DataDatadogActionConnectionConfig) DataDatadogActionConnection {
 	_init_.Initialize()
 
@@ -592,7 +620,7 @@ func NewDataDatadogActionConnection(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/data-sources/action_connection datadog_action_connection} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection datadog_action_connection} Data Source.
 func NewDataDatadogActionConnection_Override(d DataDatadogActionConnection, scope constructs.Construct, id *string, config *DataDatadogActionConnectionConfig) {
 	_init_.Initialize()
 
@@ -763,6 +791,17 @@ func DataDatadogActionConnection_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_DataDatadogActionConnection) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_DataDatadogActionConnection) AddOverride(path *string, value interface{}) {
 	if err := d.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -912,6 +951,22 @@ func (d *jsiiProxy_DataDatadogActionConnection) GetStringMapAttribute(terraformA
 		d,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (d *jsiiProxy_DataDatadogActionConnection) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

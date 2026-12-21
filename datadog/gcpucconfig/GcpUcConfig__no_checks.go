@@ -7,6 +7,10 @@ package gcpucconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GcpUcConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GcpUcConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (g *jsiiProxy_GcpUcConfig) validateImportFromParameters(id *string) error {
 	return nil
 }
 
+func (g *jsiiProxy_GcpUcConfig) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (g *jsiiProxy_GcpUcConfig) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -76,6 +84,10 @@ func (g *jsiiProxy_GcpUcConfig) validateMoveToIdParameters(id *string) error {
 }
 
 func (g *jsiiProxy_GcpUcConfig) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GcpUcConfig) validatePutCudMetadataConfigParameters(value *GcpUcConfigCudMetadataConfig) error {
 	return nil
 }
 

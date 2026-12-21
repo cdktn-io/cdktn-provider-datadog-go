@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionOutputReference) validatePutRe
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetChangeDefinitionTime) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

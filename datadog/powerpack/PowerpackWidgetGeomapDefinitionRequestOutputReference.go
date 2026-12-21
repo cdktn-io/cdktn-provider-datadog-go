@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,20 +28,20 @@ type PowerpackWidgetGeomapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() PowerpackWidgetGeomapDefinitionRequestFormulaList
+	Formula() PowerpackWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackWidgetGeomapDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackWidgetGeomapDefinitionRequestLogQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackWidgetGeomapDefinitionRequestQueryList
+	Query() PowerpackWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackWidgetGeomapDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackWidgetGeomapDefinitionRequestRumQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -129,8 +129,8 @@ func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Creati
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Formula() PowerpackWidgetGeomapDefinitionRequestFormulaList {
-	var returns PowerpackWidgetGeomapDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Formula() PowerpackWidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -169,8 +169,8 @@ func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Intern
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) LogQuery() PowerpackWidgetGeomapDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackWidgetGeomapDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -209,8 +209,8 @@ func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) QInput
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Query() PowerpackWidgetGeomapDefinitionRequestQueryList {
-	var returns PowerpackWidgetGeomapDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) Query() PowerpackWidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) QueryI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) RumQuery() PowerpackWidgetGeomapDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackWidgetGeomapDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetGeomapDefinitionRequestOutputReference) RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",

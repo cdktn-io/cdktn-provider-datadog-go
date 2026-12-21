@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,16 +31,25 @@ type DashboardWidgetManageStatusDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	DisplayFormat() *string
 	SetDisplayFormat(val *string)
 	DisplayFormatInput() *string
 	// Experimental.
 	Fqn() *string
+	HideIncompleteCostData() interface{}
+	SetHideIncompleteCostData(val interface{})
+	HideIncompleteCostDataInput() interface{}
 	HideZeroCounts() interface{}
 	SetHideZeroCounts(val interface{})
 	HideZeroCountsInput() interface{}
 	InternalValue() *DashboardWidgetManageStatusDefinition
 	SetInternalValue(val *DashboardWidgetManageStatusDefinition)
+	LiveSpan() *string
+	SetLiveSpan(val *string)
+	LiveSpanInput() *string
 	Query() *string
 	SetQuery(val *string)
 	QueryInput() *string
@@ -64,6 +73,8 @@ type DashboardWidgetManageStatusDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetManageStatusDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -97,13 +108,18 @@ type DashboardWidgetManageStatusDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetManageStatusDefinitionTime)
 	ResetColorPreference()
+	ResetDescription()
 	ResetDisplayFormat()
+	ResetHideIncompleteCostData()
 	ResetHideZeroCounts()
+	ResetLiveSpan()
 	ResetShowLastTriggered()
 	ResetShowPriority()
 	ResetSort()
 	ResetSummaryType()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -172,6 +188,26 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Creatio
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) DisplayFormat() *string {
 	var returns *string
 	_jsii_.Get(
@@ -202,6 +238,26 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Fqn() *
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) HideIncompleteCostData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) HideIncompleteCostDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"hideIncompleteCostDataInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) HideZeroCounts() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -227,6 +283,26 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Interna
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) LiveSpan() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpan",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) LiveSpanInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"liveSpanInput",
 		&returns,
 	)
 	return returns
@@ -347,6 +423,26 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Terrafo
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) TimeInput() *DashboardWidgetManageStatusDefinitionTime {
+	var returns *DashboardWidgetManageStatusDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -473,6 +569,17 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetCompl
 	)
 }
 
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetDisplayFormat(val *string) {
 	if err := j.validateSetDisplayFormatParameters(val); err != nil {
 		panic(err)
@@ -480,6 +587,17 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetDispl
 	_jsii_.Set(
 		j,
 		"displayFormat",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetHideIncompleteCostData(val interface{}) {
+	if err := j.validateSetHideIncompleteCostDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"hideIncompleteCostData",
 		val,
 	)
 }
@@ -502,6 +620,17 @@ func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetInter
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference)SetLiveSpan(val *string) {
+	if err := j.validateSetLiveSpanParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"liveSpan",
 		val,
 	)
 }
@@ -802,10 +931,29 @@ func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) Interpo
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) PutTime(value *DashboardWidgetManageStatusDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetColorPreference() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetColorPreference",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDescription",
 		nil, // no parameters
 	)
 }
@@ -818,10 +966,26 @@ func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetDi
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetHideIncompleteCostData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetHideIncompleteCostData",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetHideZeroCounts() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetHideZeroCounts",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetLiveSpan() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLiveSpan",
 		nil, // no parameters
 	)
 }
@@ -854,6 +1018,14 @@ func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetSu
 	_jsii_.InvokeVoid(
 		d,
 		"resetSummaryType",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetManageStatusDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -55,6 +55,8 @@ type DashboardWidgetEventTimelineDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetEventTimelineDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -88,10 +90,12 @@ type DashboardWidgetEventTimelineDefinitionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutTime(value *DashboardWidgetEventTimelineDefinitionTime)
 	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
 	ResetTagsExecution()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -275,6 +279,26 @@ func (j *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) Terraf
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) TimeInput() *DashboardWidgetEventTimelineDefinitionTime {
+	var returns *DashboardWidgetEventTimelineDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -697,6 +721,17 @@ func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) Interp
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) PutTime(value *DashboardWidgetEventTimelineDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) ResetDescription() {
 	_jsii_.InvokeVoid(
 		d,
@@ -725,6 +760,14 @@ func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) ResetT
 	_jsii_.InvokeVoid(
 		d,
 		"resetTagsExecution",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetEventTimelineDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

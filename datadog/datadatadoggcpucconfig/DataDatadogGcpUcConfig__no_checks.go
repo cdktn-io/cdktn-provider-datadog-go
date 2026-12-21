@@ -7,6 +7,10 @@ package datadatadoggcpucconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogGcpUcConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogGcpUcConfig) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogGcpUcConfig) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataDatadogGcpUcConfig) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogGcpUcConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

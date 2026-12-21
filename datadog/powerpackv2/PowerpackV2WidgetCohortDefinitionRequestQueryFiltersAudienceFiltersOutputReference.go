@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference interface {
 	cdktn.ComplexObject
-	Account() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersAccountList
+	Account() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersUserList
 	AccountInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -95,8 +95,8 @@ type jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFilte
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference) Account() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersAccountList {
-	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersAccountList
+func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersOutputReference) Account() PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersUserList {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryFiltersAudienceFiltersUserList
 	_jsii_.Get(
 		j,
 		"account",

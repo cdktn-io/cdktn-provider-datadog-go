@@ -93,6 +93,17 @@ func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateI
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetAlertGraphDefinitionTime) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")
@@ -167,6 +178,14 @@ func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateS
 }
 
 func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertGraphDefinitionOutputReference) validateSetDescriptionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

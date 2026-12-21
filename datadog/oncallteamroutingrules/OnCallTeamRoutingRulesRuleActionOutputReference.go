@@ -5,9 +5,9 @@ package oncallteamroutingrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/oncallteamroutingrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallteamroutingrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,6 +34,8 @@ type OnCallTeamRoutingRulesRuleActionOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	RerouteToTeam() OnCallTeamRoutingRulesRuleActionRerouteToTeamOutputReference
+	RerouteToTeamInput() interface{}
 	SendSlackMessage() OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference
 	SendSlackMessageInput() interface{}
 	SendTeamsMessage() OnCallTeamRoutingRulesRuleActionSendTeamsMessageOutputReference
@@ -73,10 +75,12 @@ type OnCallTeamRoutingRulesRuleActionOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutEscalationPolicy(value *OnCallTeamRoutingRulesRuleActionEscalationPolicy)
+	PutRerouteToTeam(value *OnCallTeamRoutingRulesRuleActionRerouteToTeam)
 	PutSendSlackMessage(value *OnCallTeamRoutingRulesRuleActionSendSlackMessage)
 	PutSendTeamsMessage(value *OnCallTeamRoutingRulesRuleActionSendTeamsMessage)
 	PutTriggerWorkflowAutomation(value *OnCallTeamRoutingRulesRuleActionTriggerWorkflowAutomation)
 	ResetEscalationPolicy()
+	ResetRerouteToTeam()
 	ResetSendSlackMessage()
 	ResetSendTeamsMessage()
 	ResetTriggerWorkflowAutomation()
@@ -160,6 +164,26 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) InternalValu
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) RerouteToTeam() OnCallTeamRoutingRulesRuleActionRerouteToTeamOutputReference {
+	var returns OnCallTeamRoutingRulesRuleActionRerouteToTeamOutputReference
+	_jsii_.Get(
+		j,
+		"rerouteToTeam",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) RerouteToTeamInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"rerouteToTeamInput",
 		&returns,
 	)
 	return returns
@@ -525,6 +549,17 @@ func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) PutEscalatio
 	)
 }
 
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) PutRerouteToTeam(value *OnCallTeamRoutingRulesRuleActionRerouteToTeam) {
+	if err := o.validatePutRerouteToTeamParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putRerouteToTeam",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) PutSendSlackMessage(value *OnCallTeamRoutingRulesRuleActionSendSlackMessage) {
 	if err := o.validatePutSendSlackMessageParameters(value); err != nil {
 		panic(err)
@@ -562,6 +597,14 @@ func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) ResetEscalat
 	_jsii_.InvokeVoid(
 		o,
 		"resetEscalationPolicy",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionOutputReference) ResetRerouteToTeam() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetRerouteToTeam",
 		nil, // no parameters
 	)
 }

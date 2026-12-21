@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type DashboardWidgetScatterplotDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetScatterplotDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -56,6 +56,8 @@ type DashboardWidgetScatterplotDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetScatterplotDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -65,9 +67,9 @@ type DashboardWidgetScatterplotDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Xaxis() DashboardWidgetScatterplotDefinitionXaxisOutputReference
+	Xaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	XaxisInput() *DashboardWidgetScatterplotDefinitionXaxis
-	Yaxis() DashboardWidgetScatterplotDefinitionYaxisOutputReference
+	Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardWidgetScatterplotDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -95,6 +97,7 @@ type DashboardWidgetScatterplotDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutRequest(value *DashboardWidgetScatterplotDefinitionRequest)
+	PutTime(value *DashboardWidgetScatterplotDefinitionTime)
 	PutXaxis(value *DashboardWidgetScatterplotDefinitionXaxis)
 	PutYaxis(value *DashboardWidgetScatterplotDefinitionYaxis)
 	ResetColorByGroups()
@@ -103,6 +106,7 @@ type DashboardWidgetScatterplotDefinitionOutputReference interface {
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
 	ResetRequest()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -173,8 +177,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) CustomLink() DashboardWidgetScatterplotDefinitionCustomLinkList {
-	var returns DashboardWidgetScatterplotDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -313,6 +317,26 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Terrafor
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) TimeInput() *DashboardWidgetScatterplotDefinitionTime {
+	var returns *DashboardWidgetScatterplotDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Title() *string {
 	var returns *string
 	_jsii_.Get(
@@ -373,8 +397,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) TitleSiz
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Xaxis() DashboardWidgetScatterplotDefinitionXaxisOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionXaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Xaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"xaxis",
@@ -393,8 +417,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) XaxisInp
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Yaxis() DashboardWidgetScatterplotDefinitionYaxisOutputReference {
-	var returns DashboardWidgetScatterplotDefinitionYaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",
@@ -781,6 +805,17 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) PutReque
 	)
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) PutTime(value *DashboardWidgetScatterplotDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) PutXaxis(value *DashboardWidgetScatterplotDefinitionXaxis) {
 	if err := d.validatePutXaxisParameters(value); err != nil {
 		panic(err)
@@ -847,6 +882,14 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) ResetReq
 	_jsii_.InvokeVoid(
 		d,
 		"resetRequest",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

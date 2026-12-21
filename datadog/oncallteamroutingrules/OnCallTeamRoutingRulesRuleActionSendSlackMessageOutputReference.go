@@ -5,9 +5,9 @@ package oncallteamroutingrules
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/oncallteamroutingrules/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallteamroutingrules/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -33,8 +33,17 @@ type OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IncludeDescription() interface{}
+	SetIncludeDescription(val interface{})
+	IncludeDescriptionInput() interface{}
+	IncludeSource() interface{}
+	SetIncludeSource(val interface{})
+	IncludeSourceInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MirrorReplies() interface{}
+	SetMirrorReplies(val interface{})
+	MirrorRepliesInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -71,6 +80,9 @@ type OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetChannel()
+	ResetIncludeDescription()
+	ResetIncludeSource()
+	ResetMirrorReplies()
 	ResetWorkspace()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -147,11 +159,71 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReferen
 	return returns
 }
 
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) IncludeDescription() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeDescription",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) IncludeDescriptionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeDescriptionInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) IncludeSource() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeSource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) IncludeSourceInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"includeSourceInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) InternalValue() interface{} {
 	var returns interface{}
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) MirrorReplies() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"mirrorReplies",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) MirrorRepliesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"mirrorRepliesInput",
 		&returns,
 	)
 	return returns
@@ -258,6 +330,28 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReferen
 	)
 }
 
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference)SetIncludeDescription(val interface{}) {
+	if err := j.validateSetIncludeDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"includeDescription",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference)SetIncludeSource(val interface{}) {
+	if err := j.validateSetIncludeSourceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"includeSource",
+		val,
+	)
+}
+
 func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference)SetInternalValue(val interface{}) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -265,6 +359,17 @@ func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReferen
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference)SetMirrorReplies(val interface{}) {
+	if err := j.validateSetMirrorRepliesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"mirrorReplies",
 		val,
 	)
 }
@@ -492,6 +597,30 @@ func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReferen
 	_jsii_.InvokeVoid(
 		o,
 		"resetChannel",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) ResetIncludeDescription() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetIncludeDescription",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) ResetIncludeSource() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetIncludeSource",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OnCallTeamRoutingRulesRuleActionSendSlackMessageOutputReference) ResetMirrorReplies() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetMirrorReplies",
 		nil, // no parameters
 	)
 }

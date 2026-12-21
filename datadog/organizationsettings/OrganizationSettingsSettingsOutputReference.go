@@ -5,9 +5,9 @@ package organizationsettings
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/organizationsettings/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/organizationsettings/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -43,12 +43,12 @@ type OrganizationSettingsSettingsOutputReference interface {
 	SamlAutocreateUsersDomainsInput() *OrganizationSettingsSettingsSamlAutocreateUsersDomains
 	SamlCanBeEnabled() cdktn.IResolvable
 	SamlIdpEndpoint() *string
-	SamlIdpInitiatedLogin() OrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference
+	SamlIdpInitiatedLogin() OrganizationSettingsSettingsSamlOutputReference
 	SamlIdpInitiatedLoginInput() *OrganizationSettingsSettingsSamlIdpInitiatedLogin
 	SamlIdpMetadataUploaded() cdktn.IResolvable
 	SamlInput() *OrganizationSettingsSettingsSaml
 	SamlLoginUrl() *string
-	SamlStrictMode() OrganizationSettingsSettingsSamlStrictModeOutputReference
+	SamlStrictMode() OrganizationSettingsSettingsSamlOutputReference
 	SamlStrictModeInput() *OrganizationSettingsSettingsSamlStrictMode
 	// Experimental.
 	TerraformAttribute() *string
@@ -243,8 +243,8 @@ func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlIdpEndpoint(
 	return returns
 }
 
-func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlIdpInitiatedLogin() OrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference {
-	var returns OrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference
+func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlIdpInitiatedLogin() OrganizationSettingsSettingsSamlOutputReference {
+	var returns OrganizationSettingsSettingsSamlOutputReference
 	_jsii_.Get(
 		j,
 		"samlIdpInitiatedLogin",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlLoginUrl() *
 	return returns
 }
 
-func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlStrictMode() OrganizationSettingsSettingsSamlStrictModeOutputReference {
-	var returns OrganizationSettingsSettingsSamlStrictModeOutputReference
+func (j *jsiiProxy_OrganizationSettingsSettingsOutputReference) SamlStrictMode() OrganizationSettingsSettingsSamlOutputReference {
+	var returns OrganizationSettingsSettingsSamlOutputReference
 	_jsii_.Get(
 		j,
 		"samlStrictMode",

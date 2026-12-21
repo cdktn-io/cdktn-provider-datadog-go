@@ -5,22 +5,22 @@ package customallocationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/customallocationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type CustomAllocationRuleStrategyOutputReference interface {
 	cdktn.ComplexObject
 	AllocatedBy() CustomAllocationRuleStrategyAllocatedByList
-	AllocatedByFilters() CustomAllocationRuleStrategyAllocatedByFiltersList
+	AllocatedByFilters() CustomAllocationRuleCostsToAllocateList
 	AllocatedByFiltersInput() interface{}
 	AllocatedByInput() interface{}
 	AllocatedByTagKeys() *[]*string
 	SetAllocatedByTagKeys(val *[]*string)
 	AllocatedByTagKeysInput() *[]*string
-	BasedOnCosts() CustomAllocationRuleStrategyBasedOnCostsList
+	BasedOnCosts() CustomAllocationRuleCostsToAllocateList
 	BasedOnCostsInput() interface{}
 	BasedOnTimeseries() CustomAllocationRuleStrategyBasedOnTimeseriesOutputReference
 	BasedOnTimeseriesInput() interface{}
@@ -39,7 +39,7 @@ type CustomAllocationRuleStrategyOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	EvaluateGroupedByFilters() CustomAllocationRuleStrategyEvaluateGroupedByFiltersList
+	EvaluateGroupedByFilters() CustomAllocationRuleCostsToAllocateList
 	EvaluateGroupedByFiltersInput() interface{}
 	EvaluateGroupedByTagKeys() *[]*string
 	SetEvaluateGroupedByTagKeys(val *[]*string)
@@ -125,8 +125,8 @@ func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) AllocatedBy() Cu
 	return returns
 }
 
-func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) AllocatedByFilters() CustomAllocationRuleStrategyAllocatedByFiltersList {
-	var returns CustomAllocationRuleStrategyAllocatedByFiltersList
+func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) AllocatedByFilters() CustomAllocationRuleCostsToAllocateList {
+	var returns CustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"allocatedByFilters",
@@ -175,8 +175,8 @@ func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) AllocatedByTagKe
 	return returns
 }
 
-func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) BasedOnCosts() CustomAllocationRuleStrategyBasedOnCostsList {
-	var returns CustomAllocationRuleStrategyBasedOnCostsList
+func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) BasedOnCosts() CustomAllocationRuleCostsToAllocateList {
+	var returns CustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"basedOnCosts",
@@ -245,8 +245,8 @@ func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) CreationStack() 
 	return returns
 }
 
-func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) EvaluateGroupedByFilters() CustomAllocationRuleStrategyEvaluateGroupedByFiltersList {
-	var returns CustomAllocationRuleStrategyEvaluateGroupedByFiltersList
+func (j *jsiiProxy_CustomAllocationRuleStrategyOutputReference) EvaluateGroupedByFilters() CustomAllocationRuleCostsToAllocateList {
+	var returns CustomAllocationRuleCostsToAllocateList
 	_jsii_.Get(
 		j,
 		"evaluateGroupedByFilters",

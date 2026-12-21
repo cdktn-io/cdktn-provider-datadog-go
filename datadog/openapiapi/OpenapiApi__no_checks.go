@@ -7,6 +7,10 @@ package openapiapi
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OpenapiApi) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OpenapiApi) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OpenapiApi) validateGetStringMapAttributeParameters(terraform
 }
 
 func (o *jsiiProxy_OpenapiApi) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OpenapiApi) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

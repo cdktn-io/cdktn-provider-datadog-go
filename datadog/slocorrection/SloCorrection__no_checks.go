@@ -7,6 +7,10 @@ package slocorrection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SloCorrection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SloCorrection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SloCorrection) validateGetStringMapAttributeParameters(terraf
 }
 
 func (s *jsiiProxy_SloCorrection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SloCorrection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -140,6 +148,10 @@ func (j *jsiiProxy_SloCorrection) validateSetRruleParameters(val *string) error 
 }
 
 func (j *jsiiProxy_SloCorrection) validateSetSloIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_SloCorrection) validateSetSloQueryParameters(val *string) error {
 	return nil
 }
 

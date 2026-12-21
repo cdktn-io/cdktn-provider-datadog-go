@@ -5,9 +5,9 @@ package monitor
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitor/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,6 +44,8 @@ type MonitorVariablesOutputReference interface {
 	Fqn() *string
 	InternalValue() *MonitorVariables
 	SetInternalValue(val *MonitorVariables)
+	MetricQuery() MonitorVariablesMetricQueryList
+	MetricQueryInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -82,12 +84,14 @@ type MonitorVariablesOutputReference interface {
 	PutDataJobsQuery(value interface{})
 	PutDataQualityQuery(value interface{})
 	PutEventQuery(value interface{})
+	PutMetricQuery(value interface{})
 	ResetAggregateAugmentedQuery()
 	ResetAggregateFilteredQuery()
 	ResetCloudCostQuery()
 	ResetDataJobsQuery()
 	ResetDataQualityQuery()
 	ResetEventQuery()
+	ResetMetricQuery()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -268,6 +272,26 @@ func (j *jsiiProxy_MonitorVariablesOutputReference) InternalValue() *MonitorVari
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesOutputReference) MetricQuery() MonitorVariablesMetricQueryList {
+	var returns MonitorVariablesMetricQueryList
+	_jsii_.Get(
+		j,
+		"metricQuery",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesOutputReference) MetricQueryInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"metricQueryInput",
 		&returns,
 	)
 	return returns
@@ -628,6 +652,17 @@ func (m *jsiiProxy_MonitorVariablesOutputReference) PutEventQuery(value interfac
 	)
 }
 
+func (m *jsiiProxy_MonitorVariablesOutputReference) PutMetricQuery(value interface{}) {
+	if err := m.validatePutMetricQueryParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putMetricQuery",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_MonitorVariablesOutputReference) ResetAggregateAugmentedQuery() {
 	_jsii_.InvokeVoid(
 		m,
@@ -672,6 +707,14 @@ func (m *jsiiProxy_MonitorVariablesOutputReference) ResetEventQuery() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetEventQuery",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesOutputReference) ResetMetricQuery() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetMetricQuery",
 		nil, // no parameters
 	)
 }

@@ -5,9 +5,9 @@ package actionconnection
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/actionconnection/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/actionconnection/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -46,7 +46,7 @@ type ActionConnectionHttpTokenAuthOutputReference interface {
 	SetTerraformResource(val cdktn.IInterpolatingParent)
 	Token() ActionConnectionHttpTokenAuthTokenList
 	TokenInput() interface{}
-	UrlParameter() ActionConnectionHttpTokenAuthUrlParameterList
+	UrlParameter() ActionConnectionHttpTokenAuthHeaderList
 	UrlParameterInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -225,8 +225,8 @@ func (j *jsiiProxy_ActionConnectionHttpTokenAuthOutputReference) TokenInput() in
 	return returns
 }
 
-func (j *jsiiProxy_ActionConnectionHttpTokenAuthOutputReference) UrlParameter() ActionConnectionHttpTokenAuthUrlParameterList {
-	var returns ActionConnectionHttpTokenAuthUrlParameterList
+func (j *jsiiProxy_ActionConnectionHttpTokenAuthOutputReference) UrlParameter() ActionConnectionHttpTokenAuthHeaderList {
+	var returns ActionConnectionHttpTokenAuthHeaderList
 	_jsii_.Get(
 		j,
 		"urlParameter",

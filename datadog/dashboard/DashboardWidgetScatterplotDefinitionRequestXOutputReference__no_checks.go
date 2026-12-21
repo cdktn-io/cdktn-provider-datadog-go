@@ -51,11 +51,19 @@ func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutFormulaParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutLogQueryParameters(value *DashboardWidgetScatterplotDefinitionRequestXLogQuery) error {
 	return nil
 }
 
 func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutProcessQueryParameters(value *DashboardWidgetScatterplotDefinitionRequestXProcessQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validatePutQueryParameters(value interface{}) error {
 	return nil
 }
 
@@ -83,7 +91,7 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validateSetInternalValueParameters(val interface{}) error {
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) validateSetInternalValueParameters(val *DashboardWidgetScatterplotDefinitionRequestX) error {
 	return nil
 }
 
@@ -99,7 +107,7 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestXOutputReference) 
 	return nil
 }
 
-func validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetScatterplotDefinitionRequestXOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }
 

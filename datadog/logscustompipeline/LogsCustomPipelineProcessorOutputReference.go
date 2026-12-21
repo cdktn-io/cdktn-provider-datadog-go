@@ -5,9 +5,9 @@ package logscustompipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/logscustompipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/logscustompipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -54,7 +54,7 @@ type LogsCustomPipelineProcessorOutputReference interface {
 	SetInternalValue(val interface{})
 	LookupProcessor() LogsCustomPipelineProcessorLookupProcessorOutputReference
 	LookupProcessorInput() *LogsCustomPipelineProcessorLookupProcessor
-	MessageRemapper() LogsCustomPipelineProcessorMessageRemapperOutputReference
+	MessageRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	MessageRemapperInput() *LogsCustomPipelineProcessorMessageRemapper
 	Pipeline() LogsCustomPipelineProcessorPipelineOutputReference
 	PipelineInput() *LogsCustomPipelineProcessorPipeline
@@ -62,11 +62,11 @@ type LogsCustomPipelineProcessorOutputReference interface {
 	ReferenceTableLookupProcessorInput() *LogsCustomPipelineProcessorReferenceTableLookupProcessor
 	SchemaProcessor() LogsCustomPipelineProcessorSchemaProcessorOutputReference
 	SchemaProcessorInput() *LogsCustomPipelineProcessorSchemaProcessor
-	ServiceRemapper() LogsCustomPipelineProcessorServiceRemapperOutputReference
+	ServiceRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	ServiceRemapperInput() *LogsCustomPipelineProcessorServiceRemapper
-	SpanIdRemapper() LogsCustomPipelineProcessorSpanIdRemapperOutputReference
+	SpanIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	SpanIdRemapperInput() *LogsCustomPipelineProcessorSpanIdRemapper
-	StatusRemapper() LogsCustomPipelineProcessorStatusRemapperOutputReference
+	StatusRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	StatusRemapperInput() *LogsCustomPipelineProcessorStatusRemapper
 	StringBuilderProcessor() LogsCustomPipelineProcessorStringBuilderProcessorOutputReference
 	StringBuilderProcessorInput() *LogsCustomPipelineProcessorStringBuilderProcessor
@@ -78,7 +78,7 @@ type LogsCustomPipelineProcessorOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TraceIdRemapper() LogsCustomPipelineProcessorTraceIdRemapperOutputReference
+	TraceIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference
 	TraceIdRemapperInput() *LogsCustomPipelineProcessorTraceIdRemapper
 	UrlParser() LogsCustomPipelineProcessorUrlParserOutputReference
 	UrlParserInput() *LogsCustomPipelineProcessorUrlParser
@@ -437,8 +437,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) LookupProcessorIn
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) MessageRemapper() LogsCustomPipelineProcessorMessageRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorMessageRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) MessageRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"messageRemapper",
@@ -517,8 +517,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) SchemaProcessorIn
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) ServiceRemapper() LogsCustomPipelineProcessorServiceRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorServiceRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) ServiceRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"serviceRemapper",
@@ -537,8 +537,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) ServiceRemapperIn
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) SpanIdRemapper() LogsCustomPipelineProcessorSpanIdRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorSpanIdRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) SpanIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"spanIdRemapper",
@@ -557,8 +557,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) SpanIdRemapperInp
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) StatusRemapper() LogsCustomPipelineProcessorStatusRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorStatusRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) StatusRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"statusRemapper",
@@ -617,8 +617,8 @@ func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) TerraformResource
 	return returns
 }
 
-func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) TraceIdRemapper() LogsCustomPipelineProcessorTraceIdRemapperOutputReference {
-	var returns LogsCustomPipelineProcessorTraceIdRemapperOutputReference
+func (j *jsiiProxy_LogsCustomPipelineProcessorOutputReference) TraceIdRemapper() LogsCustomPipelineProcessorDateRemapperOutputReference {
+	var returns LogsCustomPipelineProcessorDateRemapperOutputReference
 	_jsii_.Get(
 		j,
 		"traceIdRemapper",

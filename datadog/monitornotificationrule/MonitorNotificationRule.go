@@ -5,16 +5,18 @@ package monitornotificationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/monitornotificationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitornotificationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}.
 type MonitorNotificationRule interface {
 	cdktn.TerraformResource
+	BundleConfig() MonitorNotificationRuleBundleConfigOutputReference
+	BundleConfigInput() interface{}
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
 	ConditionalRecipients() MonitorNotificationRuleConditionalRecipientsOutputReference
@@ -66,12 +68,17 @@ type MonitorNotificationRule interface {
 	Recipients() *[]*string
 	SetRecipients(val *[]*string)
 	RecipientsInput() *[]*string
+	RuleOptions() MonitorNotificationRuleRuleOptionsOutputReference
+	RuleOptionsInput() interface{}
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -99,6 +106,9 @@ type MonitorNotificationRule interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -151,8 +161,10 @@ type MonitorNotificationRule interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutBundleConfig(value *MonitorNotificationRuleBundleConfig)
 	PutConditionalRecipients(value *MonitorNotificationRuleConditionalRecipients)
 	PutFilter(value *MonitorNotificationRuleFilter)
+	PutRuleOptions(value *MonitorNotificationRuleRuleOptions)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -166,12 +178,14 @@ type MonitorNotificationRule interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetBundleConfig()
 	ResetConditionalRecipients()
 	ResetFilter()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetRecipients()
+	ResetRuleOptions()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -197,6 +211,26 @@ type MonitorNotificationRule interface {
 // The jsii proxy struct for MonitorNotificationRule
 type jsiiProxy_MonitorNotificationRule struct {
 	internal.Type__cdktnTerraformResource
+}
+
+func (j *jsiiProxy_MonitorNotificationRule) BundleConfig() MonitorNotificationRuleBundleConfigOutputReference {
+	var returns MonitorNotificationRuleBundleConfigOutputReference
+	_jsii_.Get(
+		j,
+		"bundleConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorNotificationRule) BundleConfigInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"bundleConfigInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_MonitorNotificationRule) CdktfStack() cdktn.TerraformStack {
@@ -419,6 +453,26 @@ func (j *jsiiProxy_MonitorNotificationRule) RecipientsInput() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_MonitorNotificationRule) RuleOptions() MonitorNotificationRuleRuleOptionsOutputReference {
+	var returns MonitorNotificationRuleRuleOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"ruleOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorNotificationRule) RuleOptionsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ruleOptionsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_MonitorNotificationRule) TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata {
 	var returns *cdktn.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -450,7 +504,7 @@ func (j *jsiiProxy_MonitorNotificationRule) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
 func NewMonitorNotificationRule(scope constructs.Construct, id *string, config *MonitorNotificationRuleConfig) MonitorNotificationRule {
 	_init_.Initialize()
 
@@ -468,7 +522,7 @@ func NewMonitorNotificationRule(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
 func NewMonitorNotificationRule_Override(m MonitorNotificationRule, scope constructs.Construct, id *string, config *MonitorNotificationRuleConfig) {
 	_init_.Initialize()
 
@@ -672,6 +726,17 @@ func MonitorNotificationRule_TfResourceType() *string {
 	return returns
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := m.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) AddMoveTarget(moveTarget *string) {
 	if err := m.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -862,6 +927,22 @@ func (m *jsiiProxy_MonitorNotificationRule) ImportFrom(id *string, provider cdkt
 	)
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) InstanceFqn(key interface{}) *string {
+	if err := m.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		m,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := m.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -938,6 +1019,17 @@ func (m *jsiiProxy_MonitorNotificationRule) OverrideLogicalId(newLogicalId *stri
 	)
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) PutBundleConfig(value *MonitorNotificationRuleBundleConfig) {
+	if err := m.validatePutBundleConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putBundleConfig",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) PutConditionalRecipients(value *MonitorNotificationRuleConditionalRecipients) {
 	if err := m.validatePutConditionalRecipientsParameters(value); err != nil {
 		panic(err)
@@ -960,6 +1052,17 @@ func (m *jsiiProxy_MonitorNotificationRule) PutFilter(value *MonitorNotification
 	)
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) PutRuleOptions(value *MonitorNotificationRuleRuleOptions) {
+	if err := m.validatePutRuleOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putRuleOptions",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := m.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -968,6 +1071,14 @@ func (m *jsiiProxy_MonitorNotificationRule) RegisterProviderFeatureUsage(feature
 		m,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (m *jsiiProxy_MonitorNotificationRule) ResetBundleConfig() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetBundleConfig",
+		nil, // no parameters
 	)
 }
 
@@ -999,6 +1110,14 @@ func (m *jsiiProxy_MonitorNotificationRule) ResetRecipients() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetRecipients",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorNotificationRule) ResetRuleOptions() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetRuleOptions",
 		nil, // no parameters
 	)
 }

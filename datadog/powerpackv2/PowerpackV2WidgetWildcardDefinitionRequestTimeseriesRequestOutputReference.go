@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference
+	ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -33,28 +33,28 @@ type PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference 
 	DisplayType() *string
 	SetDisplayType(val *string)
 	DisplayTypeInput() *string
-	Formula() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList
+	Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequest
 	SetInternalValue(val *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequest)
-	LogQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference
+	LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQuery
-	ProcessQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList
+	Query() PowerpackV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference
+	RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQuery
-	SecurityQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQuery
-	Sort() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference
+	Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	SortInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSort
-	Style() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference
+	Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -123,8 +123,8 @@ type jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutput
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ApmQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ApmQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Formula() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestFormulaList
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Formula() PowerpackV2WidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) LogQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) LogQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ProcessQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) ProcessQuery() PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -293,8 +293,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Query() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryList
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Query() PowerpackV2WidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -313,8 +313,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) RumQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) RumQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -333,8 +333,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) SecurityQuery() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) SecurityQuery() PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",
@@ -353,8 +353,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Sort() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestSortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Sort() PowerpackV2WidgetToplistDefinitionRequestSortOutputReference {
+	var returns PowerpackV2WidgetToplistDefinitionRequestSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -373,8 +373,8 @@ func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Style() PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference {
-	var returns PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestStyleOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestOutputReference) Style() PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionRequestStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

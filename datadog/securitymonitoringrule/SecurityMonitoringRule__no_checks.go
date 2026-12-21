@@ -7,6 +7,10 @@ package securitymonitoringrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityMonitoringRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityMonitoringRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityMonitoringRule) validateGetStringMapAttributeParamete
 }
 
 func (s *jsiiProxy_SecurityMonitoringRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityMonitoringRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

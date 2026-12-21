@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -19,6 +19,8 @@ type DashboardWidgetChangeDefinitionRequestFormulaOutputReference interface {
 	CellDisplayMode() *string
 	SetCellDisplayMode(val *string)
 	CellDisplayModeInput() *string
+	CellDisplayModeOptions() DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptionsOutputReference
+	CellDisplayModeOptionsInput() *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -29,7 +31,7 @@ type DashboardWidgetChangeDefinitionRequestFormulaOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() DashboardWidgetChangeDefinitionRequestFormulaConditionalFormatsList
+	ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -81,12 +83,14 @@ type DashboardWidgetChangeDefinitionRequestFormulaOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutCellDisplayModeOptions(value *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions)
 	PutConditionalFormats(value interface{})
 	PutLimit(value *DashboardWidgetChangeDefinitionRequestFormulaLimit)
 	PutNumberFormat(value *DashboardWidgetChangeDefinitionRequestFormulaNumberFormat)
 	PutStyle(value *DashboardWidgetChangeDefinitionRequestFormulaStyle)
 	ResetAlias()
 	ResetCellDisplayMode()
+	ResetCellDisplayModeOptions()
 	ResetConditionalFormats()
 	ResetLimit()
 	ResetNumberFormat()
@@ -146,6 +150,26 @@ func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) CellDisplayModeOptions() DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptionsOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"cellDisplayModeOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) CellDisplayModeOptionsInput() *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions {
+	var returns *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions
+	_jsii_.Get(
+		j,
+		"cellDisplayModeOptionsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -166,8 +190,8 @@ func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference)
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) ConditionalFormats() DashboardWidgetChangeDefinitionRequestFormulaConditionalFormatsList {
-	var returns DashboardWidgetChangeDefinitionRequestFormulaConditionalFormatsList
+func (j *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) ConditionalFormats() DashboardWidgetHostmapDefinitionRequestConditionalFormatsList {
+	var returns DashboardWidgetHostmapDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -618,6 +642,17 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference)
 	return returns
 }
 
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) PutCellDisplayModeOptions(value *DashboardWidgetChangeDefinitionRequestFormulaCellDisplayModeOptions) {
+	if err := d.validatePutCellDisplayModeOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putCellDisplayModeOptions",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) PutConditionalFormats(value interface{}) {
 	if err := d.validatePutConditionalFormatsParameters(value); err != nil {
 		panic(err)
@@ -674,6 +709,14 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference)
 	_jsii_.InvokeVoid(
 		d,
 		"resetCellDisplayMode",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaOutputReference) ResetCellDisplayModeOptions() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCellDisplayModeOptions",
 		nil, // no parameters
 	)
 }

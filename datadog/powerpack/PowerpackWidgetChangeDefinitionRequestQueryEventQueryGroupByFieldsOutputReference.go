@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,7 +38,7 @@ type PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsOutputRef
 	Limit() *float64
 	SetLimit(val *float64)
 	LimitInput() *float64
-	Sort() PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsSortOutputReference
+	Sort() PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	SortInput() *PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsSort
 	// Experimental.
 	TerraformAttribute() *string
@@ -180,8 +180,8 @@ func (j *jsiiProxy_PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByF
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsOutputReference) Sort() PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsSortOutputReference {
-	var returns PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsSortOutputReference
+func (j *jsiiProxy_PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupByFieldsOutputReference) Sort() PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -32,7 +32,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOut
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Metric() ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsMetricList
+	Metric() ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList
 	MetricInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -133,8 +133,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateDat
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference) Metric() ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsMetricList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsMetricList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference) Metric() ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList
 	_jsii_.Get(
 		j,
 		"metric",

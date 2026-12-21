@@ -59,6 +59,10 @@ func (j *jsiiProxy_DashboardTabOutputReference) validateSetComplexObjectIsFromSe
 	return nil
 }
 
+func (j *jsiiProxy_DashboardTabOutputReference) validateSetIdParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardTabOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }

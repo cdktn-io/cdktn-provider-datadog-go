@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,7 +44,7 @@ type PowerpackWidgetScatterplotDefinitionRequestOutputReference interface {
 	SetTerraformResource(val cdktn.IInterpolatingParent)
 	X() PowerpackWidgetScatterplotDefinitionRequestXList
 	XInput() interface{}
-	Y() PowerpackWidgetScatterplotDefinitionRequestYList
+	Y() PowerpackWidgetScatterplotDefinitionRequestXList
 	YInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -201,8 +201,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestOutputReference) X
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestOutputReference) Y() PowerpackWidgetScatterplotDefinitionRequestYList {
-	var returns PowerpackWidgetScatterplotDefinitionRequestYList
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestOutputReference) Y() PowerpackWidgetScatterplotDefinitionRequestXList {
+	var returns PowerpackWidgetScatterplotDefinitionRequestXList
 	_jsii_.Get(
 		j,
 		"y",

@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -58,7 +58,7 @@ type PowerpackV2WidgetAlertValueDefinitionOutputReference interface {
 	TextAlign() *string
 	SetTextAlign(val *string)
 	TextAlignInput() *string
-	Time() PowerpackV2WidgetAlertValueDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetAlertValueDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -312,8 +312,8 @@ func (j *jsiiProxy_PowerpackV2WidgetAlertValueDefinitionOutputReference) TextAli
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetAlertValueDefinitionOutputReference) Time() PowerpackV2WidgetAlertValueDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetAlertValueDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetAlertValueDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

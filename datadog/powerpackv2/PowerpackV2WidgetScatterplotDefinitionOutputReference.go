@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type PowerpackV2WidgetScatterplotDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetScatterplotDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -56,7 +56,7 @@ type PowerpackV2WidgetScatterplotDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetScatterplotDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetScatterplotDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -67,9 +67,9 @@ type PowerpackV2WidgetScatterplotDefinitionOutputReference interface {
 	TitleSize() *string
 	SetTitleSize(val *string)
 	TitleSizeInput() *string
-	Xaxis() PowerpackV2WidgetScatterplotDefinitionXaxisOutputReference
+	Xaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	XaxisInput() *PowerpackV2WidgetScatterplotDefinitionXaxis
-	Yaxis() PowerpackV2WidgetScatterplotDefinitionYaxisOutputReference
+	Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *PowerpackV2WidgetScatterplotDefinitionYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -177,8 +177,8 @@ func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Creati
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) CustomLink() PowerpackV2WidgetScatterplotDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetScatterplotDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -317,8 +317,8 @@ func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Terraf
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Time() PowerpackV2WidgetScatterplotDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetScatterplotDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",
@@ -397,8 +397,8 @@ func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) TitleS
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Xaxis() PowerpackV2WidgetScatterplotDefinitionXaxisOutputReference {
-	var returns PowerpackV2WidgetScatterplotDefinitionXaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Xaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"xaxis",
@@ -417,8 +417,8 @@ func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) XaxisI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Yaxis() PowerpackV2WidgetScatterplotDefinitionYaxisOutputReference {
-	var returns PowerpackV2WidgetScatterplotDefinitionYaxisOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetScatterplotDefinitionOutputReference) Yaxis() PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference {
+	var returns PowerpackV2WidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

@@ -7,6 +7,10 @@ package datadatadogcostcustomforecast
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatadogCostCustomForecast) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatadogCostCustomForecast) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatadogCostCustomForecast) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataDatadogCostCustomForecast) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatadogCostCustomForecast) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

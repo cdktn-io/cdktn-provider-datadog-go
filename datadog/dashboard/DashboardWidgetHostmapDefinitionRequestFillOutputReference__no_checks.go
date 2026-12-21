@@ -51,11 +51,19 @@ func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutFormulaParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutLogQueryParameters(value *DashboardWidgetHostmapDefinitionRequestFillLogQuery) error {
 	return nil
 }
 
 func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutProcessQueryParameters(value *DashboardWidgetHostmapDefinitionRequestFillProcessQuery) error {
+	return nil
+}
+
+func (d *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validatePutQueryParameters(value interface{}) error {
 	return nil
 }
 
@@ -79,7 +87,7 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validateSetInternalValueParameters(val interface{}) error {
+func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) validateSetInternalValueParameters(val *DashboardWidgetHostmapDefinitionRequestFill) error {
 	return nil
 }
 
@@ -95,7 +103,7 @@ func (j *jsiiProxy_DashboardWidgetHostmapDefinitionRequestFillOutputReference) v
 	return nil
 }
 
-func validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetHostmapDefinitionRequestFillOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }
 

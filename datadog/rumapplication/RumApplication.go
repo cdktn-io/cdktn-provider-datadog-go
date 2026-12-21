@@ -5,14 +5,14 @@ package rumapplication
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/rumapplication/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumapplication/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_application datadog_rum_application}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_application datadog_rum_application}.
 type RumApplication interface {
 	cdktn.TerraformResource
 	ApiKeyId() *float64
@@ -29,6 +29,9 @@ type RumApplication interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CreateDefaultRetentionFilters() interface{}
+	SetCreateDefaultRetentionFilters(val interface{})
+	CreateDefaultRetentionFiltersInput() interface{}
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -76,6 +79,9 @@ type RumApplication interface {
 	Type() *string
 	SetType(val *string)
 	TypeInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -103,6 +109,9 @@ type RumApplication interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -168,6 +177,7 @@ type RumApplication interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetCreateDefaultRetentionFilters()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -256,6 +266,26 @@ func (j *jsiiProxy_RumApplication) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RumApplication) CreateDefaultRetentionFilters() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"createDefaultRetentionFilters",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_RumApplication) CreateDefaultRetentionFiltersInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"createDefaultRetentionFiltersInput",
 		&returns,
 	)
 	return returns
@@ -472,7 +502,7 @@ func (j *jsiiProxy_RumApplication) TypeInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_application datadog_rum_application} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_application datadog_rum_application} Resource.
 func NewRumApplication(scope constructs.Construct, id *string, config *RumApplicationConfig) RumApplication {
 	_init_.Initialize()
 
@@ -490,7 +520,7 @@ func NewRumApplication(scope constructs.Construct, id *string, config *RumApplic
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_application datadog_rum_application} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_application datadog_rum_application} Resource.
 func NewRumApplication_Override(r RumApplication, scope constructs.Construct, id *string, config *RumApplicationConfig) {
 	_init_.Initialize()
 
@@ -519,6 +549,17 @@ func (j *jsiiProxy_RumApplication)SetCount(val interface{}) {
 	_jsii_.Set(
 		j,
 		"count",
+		val,
+	)
+}
+
+func (j *jsiiProxy_RumApplication)SetCreateDefaultRetentionFilters(val interface{}) {
+	if err := j.validateSetCreateDefaultRetentionFiltersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"createDefaultRetentionFilters",
 		val,
 	)
 }
@@ -716,6 +757,17 @@ func RumApplication_TfResourceType() *string {
 	return returns
 }
 
+func (r *jsiiProxy_RumApplication) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := r.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (r *jsiiProxy_RumApplication) AddMoveTarget(moveTarget *string) {
 	if err := r.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -906,6 +958,22 @@ func (r *jsiiProxy_RumApplication) ImportFrom(id *string, provider cdktn.Terrafo
 	)
 }
 
+func (r *jsiiProxy_RumApplication) InstanceFqn(key interface{}) *string {
+	if err := r.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		r,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (r *jsiiProxy_RumApplication) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := r.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -990,6 +1058,14 @@ func (r *jsiiProxy_RumApplication) RegisterProviderFeatureUsage(feature cdktn.Pr
 		r,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (r *jsiiProxy_RumApplication) ResetCreateDefaultRetentionFilters() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetCreateDefaultRetentionFilters",
+		nil, // no parameters
 	)
 }
 

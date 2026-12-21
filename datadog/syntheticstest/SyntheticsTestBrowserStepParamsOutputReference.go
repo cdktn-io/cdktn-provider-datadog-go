@@ -5,9 +5,9 @@ package syntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/syntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/syntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -67,8 +67,14 @@ type SyntheticsTestBrowserStepParamsOutputReference interface {
 	FilesInput() *string
 	// Experimental.
 	Fqn() *string
+	FreezeThreshold() *float64
+	SetFreezeThreshold(val *float64)
+	FreezeThresholdInput() *float64
 	InternalValue() *SyntheticsTestBrowserStepParams
 	SetInternalValue(val *SyntheticsTestBrowserStepParams)
+	KeepPlayingFor() *float64
+	SetKeepPlayingFor(val *float64)
+	KeepPlayingForInput() *float64
 	Modifiers() *[]*string
 	SetModifiers(val *[]*string)
 	ModifiersInput() *[]*string
@@ -149,6 +155,8 @@ type SyntheticsTestBrowserStepParamsOutputReference interface {
 	ResetEmail()
 	ResetFile()
 	ResetFiles()
+	ResetFreezeThreshold()
+	ResetKeepPlayingFor()
 	ResetModifiers()
 	ResetPattern()
 	ResetPlayingTabId()
@@ -475,11 +483,51 @@ func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) Fqn() *string
 	return returns
 }
 
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) FreezeThreshold() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"freezeThreshold",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) FreezeThresholdInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"freezeThresholdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) InternalValue() *SyntheticsTestBrowserStepParams {
 	var returns *SyntheticsTestBrowserStepParams
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) KeepPlayingFor() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"keepPlayingFor",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) KeepPlayingForInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"keepPlayingForInput",
 		&returns,
 	)
 	return returns
@@ -896,6 +944,17 @@ func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference)SetFiles(val *
 	)
 }
 
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference)SetFreezeThreshold(val *float64) {
+	if err := j.validateSetFreezeThresholdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"freezeThreshold",
+		val,
+	)
+}
+
 func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference)SetInternalValue(val *SyntheticsTestBrowserStepParams) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -903,6 +962,17 @@ func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference)SetInternalVal
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference)SetKeepPlayingFor(val *float64) {
+	if err := j.validateSetKeepPlayingForParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"keepPlayingFor",
 		val,
 	)
 }
@@ -1358,6 +1428,22 @@ func (s *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) ResetFiles() 
 	_jsii_.InvokeVoid(
 		s,
 		"resetFiles",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) ResetFreezeThreshold() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetFreezeThreshold",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SyntheticsTestBrowserStepParamsOutputReference) ResetKeepPlayingFor() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetKeepPlayingFor",
 		nil, // no parameters
 	)
 }

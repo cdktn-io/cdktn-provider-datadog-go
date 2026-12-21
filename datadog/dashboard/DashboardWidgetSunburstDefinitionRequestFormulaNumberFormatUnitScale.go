@@ -5,7 +5,9 @@ package dashboard
 
 
 type DashboardWidgetSunburstDefinitionRequestFormulaNumberFormatUnitScale struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#unit_name Dashboard#unit_name}.
+	// The name of the unit.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#unit_name Dashboard#unit_name}
 	UnitName *string `field:"required" json:"unitName" yaml:"unitName"`
 }
 

@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -31,7 +31,7 @@ type PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference interface 
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ConditionalFormats() PowerpackWidgetQueryTableDefinitionRequestFormulaConditionalFormatsList
+	ConditionalFormats() PowerpackWidgetToplistDefinitionRequestConditionalFormatsList
 	ConditionalFormatsInput() interface{}
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -45,11 +45,11 @@ type PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference interface 
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Limit() PowerpackWidgetQueryTableDefinitionRequestFormulaLimitOutputReference
+	Limit() PowerpackWidgetChangeDefinitionRequestFormulaLimitOutputReference
 	LimitInput() *PowerpackWidgetQueryTableDefinitionRequestFormulaLimit
-	NumberFormat() PowerpackWidgetQueryTableDefinitionRequestFormulaNumberFormatOutputReference
+	NumberFormat() PowerpackWidgetChangeDefinitionRequestFormulaNumberFormatOutputReference
 	NumberFormatInput() *PowerpackWidgetQueryTableDefinitionRequestFormulaNumberFormat
-	Style() PowerpackWidgetQueryTableDefinitionRequestFormulaStyleOutputReference
+	Style() PowerpackWidgetChangeDefinitionRequestFormulaStyleOutputReference
 	StyleInput() *PowerpackWidgetQueryTableDefinitionRequestFormulaStyle
 	// Experimental.
 	TerraformAttribute() *string
@@ -190,8 +190,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputRefere
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) ConditionalFormats() PowerpackWidgetQueryTableDefinitionRequestFormulaConditionalFormatsList {
-	var returns PowerpackWidgetQueryTableDefinitionRequestFormulaConditionalFormatsList
+func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) ConditionalFormats() PowerpackWidgetToplistDefinitionRequestConditionalFormatsList {
+	var returns PowerpackWidgetToplistDefinitionRequestConditionalFormatsList
 	_jsii_.Get(
 		j,
 		"conditionalFormats",
@@ -260,8 +260,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputRefere
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) Limit() PowerpackWidgetQueryTableDefinitionRequestFormulaLimitOutputReference {
-	var returns PowerpackWidgetQueryTableDefinitionRequestFormulaLimitOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) Limit() PowerpackWidgetChangeDefinitionRequestFormulaLimitOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaLimitOutputReference
 	_jsii_.Get(
 		j,
 		"limit",
@@ -280,8 +280,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputRefere
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) NumberFormat() PowerpackWidgetQueryTableDefinitionRequestFormulaNumberFormatOutputReference {
-	var returns PowerpackWidgetQueryTableDefinitionRequestFormulaNumberFormatOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) NumberFormat() PowerpackWidgetChangeDefinitionRequestFormulaNumberFormatOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaNumberFormatOutputReference
 	_jsii_.Get(
 		j,
 		"numberFormat",
@@ -300,8 +300,8 @@ func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputRefere
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) Style() PowerpackWidgetQueryTableDefinitionRequestFormulaStyleOutputReference {
-	var returns PowerpackWidgetQueryTableDefinitionRequestFormulaStyleOutputReference
+func (j *jsiiProxy_PowerpackWidgetQueryTableDefinitionRequestFormulaOutputReference) Style() PowerpackWidgetChangeDefinitionRequestFormulaStyleOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",

@@ -5,25 +5,25 @@ package dashboard
 
 
 type DashboardWidgetDistributionDefinitionYaxis struct {
-	// Always include zero or fit the axis to the data range.
+	// True includes zero.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#include_zero Dashboard#include_zero}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#include_zero Dashboard#include_zero}
 	IncludeZero interface{} `field:"optional" json:"includeZero" yaml:"includeZero"`
 	// The label of the axis to display on the graph.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#label Dashboard#label}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#label Dashboard#label}
 	Label *string `field:"optional" json:"label" yaml:"label"`
-	// Specify the maximum value to show on the Y-axis.
+	// Specifies the maximum value to show on the y-axis. It takes a number, or auto for default behavior.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#max Dashboard#max}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#max Dashboard#max}
 	Max *string `field:"optional" json:"max" yaml:"max"`
-	// Specify the minimum value to show on the Y-axis.
+	// Specifies minimum value to show on the y-axis. It takes a number, or auto for default behavior.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#min Dashboard#min}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#min Dashboard#min}
 	Min *string `field:"optional" json:"min" yaml:"min"`
-	// Specify the scale type, options: `linear`, `log`, `pow`, `sqrt`.
+	// Specifies the scale type. Possible values are `linear` or `log`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#scale Dashboard#scale}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#scale Dashboard#scale}
 	Scale *string `field:"optional" json:"scale" yaml:"scale"`
 }
 

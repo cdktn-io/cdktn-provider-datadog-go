@@ -5,14 +5,14 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard_v2 datadog_dashboard_v2}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2 datadog_dashboard_v2}.
 type DashboardV2 interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -33,6 +33,8 @@ type DashboardV2 interface {
 	DashboardListsRemoved() *[]*float64
 	SetDashboardListsRemoved(val *[]*float64)
 	DashboardListsRemovedInput() *[]*float64
+	DefaultTimeframe() DashboardV2DefaultTimeframeOutputReference
+	DefaultTimeframeInput() *DashboardV2DefaultTimeframe
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -103,8 +105,14 @@ type DashboardV2 interface {
 	Url() *string
 	SetUrl(val *string)
 	UrlInput() *string
+	Validate() interface{}
+	SetValidate(val interface{})
+	ValidateInput() interface{}
 	Widget() DashboardV2WidgetList
 	WidgetInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -132,6 +140,9 @@ type DashboardV2 interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -184,6 +195,7 @@ type DashboardV2 interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutDefaultTimeframe(value *DashboardV2DefaultTimeframe)
 	PutTab(value interface{})
 	PutTemplateVariable(value interface{})
 	PutTemplateVariablePreset(value interface{})
@@ -203,6 +215,7 @@ type DashboardV2 interface {
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetDashboardLists()
 	ResetDashboardListsRemoved()
+	ResetDefaultTimeframe()
 	ResetDescription()
 	ResetId()
 	ResetIsReadOnly()
@@ -217,6 +230,7 @@ type DashboardV2 interface {
 	ResetTemplateVariable()
 	ResetTemplateVariablePreset()
 	ResetUrl()
+	ResetValidate()
 	ResetWidget()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -320,6 +334,26 @@ func (j *jsiiProxy_DashboardV2) DashboardListsRemovedInput() *[]*float64 {
 	_jsii_.Get(
 		j,
 		"dashboardListsRemovedInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardV2) DefaultTimeframe() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"defaultTimeframe",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardV2) DefaultTimeframeInput() *DashboardV2DefaultTimeframe {
+	var returns *DashboardV2DefaultTimeframe
+	_jsii_.Get(
+		j,
+		"defaultTimeframeInput",
 		&returns,
 	)
 	return returns
@@ -705,6 +739,26 @@ func (j *jsiiProxy_DashboardV2) UrlInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DashboardV2) Validate() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"validate",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardV2) ValidateInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"validateInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DashboardV2) Widget() DashboardV2WidgetList {
 	var returns DashboardV2WidgetList
 	_jsii_.Get(
@@ -726,7 +780,7 @@ func (j *jsiiProxy_DashboardV2) WidgetInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard_v2 datadog_dashboard_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2 datadog_dashboard_v2} Resource.
 func NewDashboardV2(scope constructs.Construct, id *string, config *DashboardV2Config) DashboardV2 {
 	_init_.Initialize()
 
@@ -744,7 +798,7 @@ func NewDashboardV2(scope constructs.Construct, id *string, config *DashboardV2C
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard_v2 datadog_dashboard_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2 datadog_dashboard_v2} Resource.
 func NewDashboardV2_Override(d DashboardV2, scope constructs.Construct, id *string, config *DashboardV2Config) {
 	_init_.Initialize()
 
@@ -955,6 +1009,17 @@ func (j *jsiiProxy_DashboardV2)SetUrl(val *string) {
 	)
 }
 
+func (j *jsiiProxy_DashboardV2)SetValidate(val interface{}) {
+	if err := j.validateSetValidateParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"validate",
+		val,
+	)
+}
+
 // Generates CDKTN code for importing a DashboardV2 resource upon running "cdktn plan <stack-name>".
 func DashboardV2_GenerateConfigForImport(scope constructs.Construct, importToId *string, importFromId *string, provider cdktn.TerraformProvider) cdktn.ImportableResource {
 	_init_.Initialize()
@@ -1056,6 +1121,17 @@ func DashboardV2_TfResourceType() *string {
 		&returns,
 	)
 	return returns
+}
+
+func (d *jsiiProxy_DashboardV2) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (d *jsiiProxy_DashboardV2) AddMoveTarget(moveTarget *string) {
@@ -1248,6 +1324,22 @@ func (d *jsiiProxy_DashboardV2) ImportFrom(id *string, provider cdktn.TerraformP
 	)
 }
 
+func (d *jsiiProxy_DashboardV2) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (d *jsiiProxy_DashboardV2) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := d.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1324,6 +1416,17 @@ func (d *jsiiProxy_DashboardV2) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (d *jsiiProxy_DashboardV2) PutDefaultTimeframe(value *DashboardV2DefaultTimeframe) {
+	if err := d.validatePutDefaultTimeframeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putDefaultTimeframe",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DashboardV2) PutTab(value interface{}) {
 	if err := d.validatePutTabParameters(value); err != nil {
 		panic(err)
@@ -1391,6 +1494,14 @@ func (d *jsiiProxy_DashboardV2) ResetDashboardListsRemoved() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetDashboardListsRemoved",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardV2) ResetDefaultTimeframe() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDefaultTimeframe",
 		nil, // no parameters
 	)
 }
@@ -1487,6 +1598,14 @@ func (d *jsiiProxy_DashboardV2) ResetUrl() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetUrl",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardV2) ResetValidate() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetValidate",
 		nil, // no parameters
 	)
 }

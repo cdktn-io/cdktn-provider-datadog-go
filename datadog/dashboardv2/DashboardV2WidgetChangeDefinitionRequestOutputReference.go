@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -45,7 +45,7 @@ type DashboardV2WidgetChangeDefinitionRequestOutputReference interface {
 	IncreaseGoodInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardV2WidgetChangeDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardV2WidgetChangeDefinitionRequestLogQuery
 	OrderBy() *string
 	SetOrderBy(val *string)
@@ -60,9 +60,9 @@ type DashboardV2WidgetChangeDefinitionRequestOutputReference interface {
 	QInput() *string
 	Query() DashboardV2WidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardV2WidgetChangeDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardV2WidgetChangeDefinitionRequestRumQuery
-	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *DashboardV2WidgetChangeDefinitionRequestSecurityQuery
 	ShowPresent() interface{}
 	SetShowPresent(val interface{})
@@ -285,8 +285,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) Inte
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestLogQueryOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) LogQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -405,8 +405,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) Quer
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestRumQueryOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) RumQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -425,8 +425,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) RumQ
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestSecurityQueryOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestOutputReference) SecurityQuery() DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

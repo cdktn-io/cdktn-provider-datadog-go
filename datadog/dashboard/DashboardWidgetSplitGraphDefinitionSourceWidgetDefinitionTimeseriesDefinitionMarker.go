@@ -5,19 +5,25 @@ package dashboard
 
 
 type DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionTimeseriesDefinitionMarker struct {
-	// A mathematical expression describing the marker, for example: `y > 1`, `-5 < y < 0`, `y = 19`.
+	// Value to apply.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#value Dashboard#value}
+	// Can be a single value `y = 15` or a range of values `0 < y < 10`. For Distribution widgets with `display_type` set to `percentile`, this should be a numeric percentile value (for example, `90` for P90).
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#value Dashboard#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
-	// How the marker lines are displayed, options are one of {`error`, `warning`, `info`, `ok`} combined with one of {`dashed`, `solid`, `bold`}.
+	// Combination of a severity (`error`, `warning`, `ok`, or `info`) and a line type (`dashed`, `solid`, or `bold`).
 	//
-	// Example: `error dashed`.
+	// For Distribution widgets, this can be set to `percentile`. Example: `error dashed`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#display_type Dashboard#display_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#display_type Dashboard#display_type}
 	DisplayType *string `field:"optional" json:"displayType" yaml:"displayType"`
-	// A label for the line or range.
+	// Label to display over the marker.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#label Dashboard#label}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#label Dashboard#label}
 	Label *string `field:"optional" json:"label" yaml:"label"`
+	// Timestamp for the marker position.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#time Dashboard#time}
+	Time *string `field:"optional" json:"time" yaml:"time"`
 }
 

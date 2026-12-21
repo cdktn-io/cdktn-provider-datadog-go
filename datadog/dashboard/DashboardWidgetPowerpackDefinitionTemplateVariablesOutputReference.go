@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type DashboardWidgetPowerpackDefinitionTemplateVariablesOutputReference interfac
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	ControlledByPowerpack() DashboardWidgetPowerpackDefinitionTemplateVariablesControlledByPowerpackList
+	ControlledByPowerpack() DashboardWidgetPowerpackDefinitionTemplateVariablesControlledExternallyList
 	ControlledByPowerpackInput() interface{}
 	ControlledExternally() DashboardWidgetPowerpackDefinitionTemplateVariablesControlledExternallyList
 	ControlledExternallyInput() interface{}
@@ -107,8 +107,8 @@ func (j *jsiiProxy_DashboardWidgetPowerpackDefinitionTemplateVariablesOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetPowerpackDefinitionTemplateVariablesOutputReference) ControlledByPowerpack() DashboardWidgetPowerpackDefinitionTemplateVariablesControlledByPowerpackList {
-	var returns DashboardWidgetPowerpackDefinitionTemplateVariablesControlledByPowerpackList
+func (j *jsiiProxy_DashboardWidgetPowerpackDefinitionTemplateVariablesOutputReference) ControlledByPowerpack() DashboardWidgetPowerpackDefinitionTemplateVariablesControlledExternallyList {
+	var returns DashboardWidgetPowerpackDefinitionTemplateVariablesControlledExternallyList
 	_jsii_.Get(
 		j,
 		"controlledByPowerpack",

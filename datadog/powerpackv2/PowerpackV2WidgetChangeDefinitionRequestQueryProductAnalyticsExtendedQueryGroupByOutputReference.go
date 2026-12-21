@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,7 +41,7 @@ type PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryG
 	ShouldExcludeMissing() interface{}
 	SetShouldExcludeMissing(val interface{})
 	ShouldExcludeMissingInput() interface{}
-	Sort() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference
+	Sort() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	SortInput() *PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySort
 	// Experimental.
 	TerraformAttribute() *string
@@ -204,8 +204,8 @@ func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalytics
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupByOutputReference) Sort() PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference {
-	var returns PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupBySortOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetChangeDefinitionRequestQueryProductAnalyticsExtendedQueryGroupByOutputReference) Sort() PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

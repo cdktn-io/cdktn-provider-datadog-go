@@ -5,15 +5,15 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackWidgetHostmapDefinitionRequestFillOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackWidgetHostmapDefinitionRequestFillApmQueryOutputReference
+	ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackWidgetHostmapDefinitionRequestFillApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -34,16 +34,16 @@ type PowerpackWidgetHostmapDefinitionRequestFillOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackWidgetHostmapDefinitionRequestFillLogQueryOutputReference
+	LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackWidgetHostmapDefinitionRequestFillLogQuery
-	ProcessQuery() PowerpackWidgetHostmapDefinitionRequestFillProcessQueryOutputReference
+	ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackWidgetHostmapDefinitionRequestFillProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	RumQuery() PowerpackWidgetHostmapDefinitionRequestFillRumQueryOutputReference
+	RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackWidgetHostmapDefinitionRequestFillRumQuery
-	SecurityQuery() PowerpackWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference
+	SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackWidgetHostmapDefinitionRequestFillSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -103,8 +103,8 @@ type jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference struct
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) ApmQuery() PowerpackWidgetHostmapDefinitionRequestFillApmQueryOutputReference {
-	var returns PowerpackWidgetHostmapDefinitionRequestFillApmQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -173,8 +173,8 @@ func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) I
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) LogQuery() PowerpackWidgetHostmapDefinitionRequestFillLogQueryOutputReference {
-	var returns PowerpackWidgetHostmapDefinitionRequestFillLogQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -193,8 +193,8 @@ func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) L
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) ProcessQuery() PowerpackWidgetHostmapDefinitionRequestFillProcessQueryOutputReference {
-	var returns PowerpackWidgetHostmapDefinitionRequestFillProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -233,8 +233,8 @@ func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) Q
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) RumQuery() PowerpackWidgetHostmapDefinitionRequestFillRumQueryOutputReference {
-	var returns PowerpackWidgetHostmapDefinitionRequestFillRumQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -253,8 +253,8 @@ func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) R
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) SecurityQuery() PowerpackWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference {
-	var returns PowerpackWidgetHostmapDefinitionRequestFillSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetHostmapDefinitionRequestFillOutputReference) SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

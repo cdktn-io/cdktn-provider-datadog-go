@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardV2WidgetQueryTableDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardV2WidgetQueryTableDefinitionCustomLinkList
+	CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -56,7 +56,7 @@ type DashboardV2WidgetQueryTableDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() DashboardV2WidgetQueryTableDefinitionTimeOutputReference
+	Time() DashboardV2DefaultTimeframeOutputReference
 	TimeInput() *DashboardV2WidgetQueryTableDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -149,8 +149,8 @@ func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) Creatio
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) CustomLink() DashboardV2WidgetQueryTableDefinitionCustomLinkList {
-	var returns DashboardV2WidgetQueryTableDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) CustomLink() DashboardV2WidgetChangeDefinitionCustomLinkList {
+	var returns DashboardV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) Terrafo
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) Time() DashboardV2WidgetQueryTableDefinitionTimeOutputReference {
-	var returns DashboardV2WidgetQueryTableDefinitionTimeOutputReference
+func (j *jsiiProxy_DashboardV2WidgetQueryTableDefinitionOutputReference) Time() DashboardV2DefaultTimeframeOutputReference {
+	var returns DashboardV2DefaultTimeframeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

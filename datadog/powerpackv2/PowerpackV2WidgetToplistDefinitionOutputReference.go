@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type PowerpackV2WidgetToplistDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() PowerpackV2WidgetToplistDefinitionCustomLinkList
+	CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -55,7 +55,7 @@ type PowerpackV2WidgetToplistDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Time() PowerpackV2WidgetToplistDefinitionTimeOutputReference
+	Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	TimeInput() *PowerpackV2WidgetToplistDefinitionTime
 	Title() *string
 	SetTitle(val *string)
@@ -149,8 +149,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) CreationSt
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) CustomLink() PowerpackV2WidgetToplistDefinitionCustomLinkList {
-	var returns PowerpackV2WidgetToplistDefinitionCustomLinkList
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) CustomLink() PowerpackV2WidgetChangeDefinitionCustomLinkList {
+	var returns PowerpackV2WidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -309,8 +309,8 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) TerraformR
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) Time() PowerpackV2WidgetToplistDefinitionTimeOutputReference {
-	var returns PowerpackV2WidgetToplistDefinitionTimeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionOutputReference) Time() PowerpackV2WidgetNoteDefinitionTimeOutputReference {
+	var returns PowerpackV2WidgetNoteDefinitionTimeOutputReference
 	_jsii_.Get(
 		j,
 		"time",

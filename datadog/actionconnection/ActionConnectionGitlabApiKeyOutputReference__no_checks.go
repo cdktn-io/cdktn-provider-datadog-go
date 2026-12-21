@@ -47,6 +47,10 @@ func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validateInterpol
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validatePutApiTokenAwsSecretsManagerParameters(value *ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

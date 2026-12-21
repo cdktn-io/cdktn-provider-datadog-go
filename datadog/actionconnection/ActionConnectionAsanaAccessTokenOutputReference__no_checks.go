@@ -47,6 +47,10 @@ func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) validateInte
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) validatePutAccessTokenAwsSecretsManagerParameters(value *ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionAsanaAccessTokenOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

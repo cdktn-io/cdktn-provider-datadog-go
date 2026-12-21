@@ -5,14 +5,14 @@ package gcpucconfig
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/gcpucconfig/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/gcpucconfig/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/gcp_uc_config datadog_gcp_uc_config}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config datadog_gcp_uc_config}.
 type GcpUcConfig interface {
 	cdktn.TerraformResource
 	BillingAccountId() *string
@@ -34,6 +34,11 @@ type GcpUcConfig interface {
 	// Experimental.
 	SetCount(val interface{})
 	CreatedAt() *string
+	CudMetadataConfig() GcpUcConfigCudMetadataConfigOutputReference
+	CudMetadataConfigInput() interface{}
+	CudMetadataErrorCodes() *[]*float64
+	CudMetadataState() *string
+	CudMetadataStatusUpdatedAt() *string
 	Dataset() *string
 	// Experimental.
 	DependsOn() *[]*string
@@ -87,6 +92,9 @@ type GcpUcConfig interface {
 	// Experimental.
 	TerraformResourceType() *string
 	UpdatedAt() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -114,6 +122,9 @@ type GcpUcConfig interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -166,6 +177,7 @@ type GcpUcConfig interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutCudMetadataConfig(value *GcpUcConfigCudMetadataConfig)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -179,6 +191,7 @@ type GcpUcConfig interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetCudMetadataConfig()
 	ResetExportPrefix()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -295,6 +308,56 @@ func (j *jsiiProxy_GcpUcConfig) CreatedAt() *string {
 	_jsii_.Get(
 		j,
 		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GcpUcConfig) CudMetadataConfig() GcpUcConfigCudMetadataConfigOutputReference {
+	var returns GcpUcConfigCudMetadataConfigOutputReference
+	_jsii_.Get(
+		j,
+		"cudMetadataConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GcpUcConfig) CudMetadataConfigInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"cudMetadataConfigInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GcpUcConfig) CudMetadataErrorCodes() *[]*float64 {
+	var returns *[]*float64
+	_jsii_.Get(
+		j,
+		"cudMetadataErrorCodes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GcpUcConfig) CudMetadataState() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cudMetadataState",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GcpUcConfig) CudMetadataStatusUpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cudMetadataStatusUpdatedAt",
 		&returns,
 	)
 	return returns
@@ -571,7 +634,7 @@ func (j *jsiiProxy_GcpUcConfig) UpdatedAt() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource.
 func NewGcpUcConfig(scope constructs.Construct, id *string, config *GcpUcConfigConfig) GcpUcConfig {
 	_init_.Initialize()
 
@@ -589,7 +652,7 @@ func NewGcpUcConfig(scope constructs.Construct, id *string, config *GcpUcConfigC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource.
 func NewGcpUcConfig_Override(g GcpUcConfig, scope constructs.Construct, id *string, config *GcpUcConfigConfig) {
 	_init_.Initialize()
 
@@ -837,6 +900,17 @@ func GcpUcConfig_TfResourceType() *string {
 	return returns
 }
 
+func (g *jsiiProxy_GcpUcConfig) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := g.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (g *jsiiProxy_GcpUcConfig) AddMoveTarget(moveTarget *string) {
 	if err := g.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1027,6 +1101,22 @@ func (g *jsiiProxy_GcpUcConfig) ImportFrom(id *string, provider cdktn.TerraformP
 	)
 }
 
+func (g *jsiiProxy_GcpUcConfig) InstanceFqn(key interface{}) *string {
+	if err := g.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		g,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
+}
+
 func (g *jsiiProxy_GcpUcConfig) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
 	if err := g.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
@@ -1103,6 +1193,17 @@ func (g *jsiiProxy_GcpUcConfig) OverrideLogicalId(newLogicalId *string) {
 	)
 }
 
+func (g *jsiiProxy_GcpUcConfig) PutCudMetadataConfig(value *GcpUcConfigCudMetadataConfig) {
+	if err := g.validatePutCudMetadataConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putCudMetadataConfig",
+		[]interface{}{value},
+	)
+}
+
 func (g *jsiiProxy_GcpUcConfig) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := g.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1111,6 +1212,14 @@ func (g *jsiiProxy_GcpUcConfig) RegisterProviderFeatureUsage(feature cdktn.Provi
 		g,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (g *jsiiProxy_GcpUcConfig) ResetCudMetadataConfig() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetCudMetadataConfig",
+		nil, // no parameters
 	)
 }
 

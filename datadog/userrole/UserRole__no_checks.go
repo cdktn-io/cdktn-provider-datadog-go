@@ -7,6 +7,10 @@ package userrole
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserRole) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserRole) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserRole) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (u *jsiiProxy_UserRole) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserRole) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryOutputReference 
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryComputeOutputReference
+	Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	ComputeInput() *PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryCompute
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -127,8 +127,8 @@ func (j *jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryOu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryOutputReference) Compute() PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryComputeOutputReference {
-	var returns PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryComputeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetSankeyDefinitionRequestNetworkRequestQueryOutputReference) Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	_jsii_.Get(
 		j,
 		"compute",

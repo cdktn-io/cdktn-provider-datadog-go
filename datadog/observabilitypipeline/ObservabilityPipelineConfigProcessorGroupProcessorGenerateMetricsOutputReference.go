@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,6 +28,9 @@ type ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputRefe
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EnabledMetricAggregation() interface{}
+	SetEnabledMetricAggregation(val interface{})
+	EnabledMetricAggregationInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
@@ -67,6 +70,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputRefe
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutMetric(value interface{})
+	ResetEnabledMetricAggregation()
 	ResetMetric()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -108,6 +112,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference) EnabledMetricAggregation() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enabledMetricAggregation",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference) EnabledMetricAggregationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"enabledMetricAggregationInput",
 		&returns,
 	)
 	return returns
@@ -219,6 +243,17 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference)SetEnabledMetricAggregation(val interface{}) {
+	if err := j.validateSetEnabledMetricAggregationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"enabledMetricAggregation",
 		val,
 	)
 }
@@ -450,6 +485,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 		o,
 		"putMetric",
 		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference) ResetEnabledMetricAggregation() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetEnabledMetricAggregation",
+		nil, // no parameters
 	)
 }
 

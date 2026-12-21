@@ -75,6 +75,10 @@ func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) va
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) validateSetNumBucketsParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetDistributionDefinitionXaxisOutputReference) validateSetScaleParameters(val *string) error {
 	return nil
 }

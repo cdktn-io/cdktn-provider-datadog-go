@@ -5,17 +5,17 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackWidgetTimeseriesDefinitionRequestOutputReference interface {
 	cdktn.ComplexObject
-	ApmQuery() PowerpackWidgetTimeseriesDefinitionRequestApmQueryOutputReference
+	ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestApmQuery
-	AuditQuery() PowerpackWidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+	AuditQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	AuditQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestAuditQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -35,31 +35,31 @@ type PowerpackWidgetTimeseriesDefinitionRequestOutputReference interface {
 	DisplayType() *string
 	SetDisplayType(val *string)
 	DisplayTypeInput() *string
-	Formula() PowerpackWidgetTimeseriesDefinitionRequestFormulaList
+	Formula() PowerpackWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackWidgetTimeseriesDefinitionRequestLogQueryOutputReference
+	LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestLogQuery
 	Metadata() PowerpackWidgetTimeseriesDefinitionRequestMetadataList
 	MetadataInput() interface{}
-	NetworkQuery() PowerpackWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+	NetworkQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	NetworkQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestNetworkQuery
 	OnRightYaxis() interface{}
 	SetOnRightYaxis(val interface{})
 	OnRightYaxisInput() interface{}
-	ProcessQuery() PowerpackWidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+	ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() PowerpackWidgetTimeseriesDefinitionRequestQueryList
+	Query() PowerpackWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() PowerpackWidgetTimeseriesDefinitionRequestRumQueryOutputReference
+	RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestRumQuery
-	SecurityQuery() PowerpackWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+	SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackWidgetTimeseriesDefinitionRequestSecurityQuery
 	Style() PowerpackWidgetTimeseriesDefinitionRequestStyleOutputReference
 	StyleInput() *PowerpackWidgetTimeseriesDefinitionRequestStyle
@@ -135,8 +135,8 @@ type jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference struct 
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() PowerpackWidgetTimeseriesDefinitionRequestApmQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestApmQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -155,8 +155,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Ap
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() PowerpackWidgetTimeseriesDefinitionRequestAuditQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestAuditQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) AuditQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"auditQuery",
@@ -225,8 +225,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Di
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Formula() PowerpackWidgetTimeseriesDefinitionRequestFormulaList {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestFormulaList
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Formula() PowerpackWidgetChangeDefinitionRequestFormulaList {
+	var returns PowerpackWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -265,8 +265,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) In
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) LogQuery() PowerpackWidgetTimeseriesDefinitionRequestLogQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -305,8 +305,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Me
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() PowerpackWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestNetworkQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) NetworkQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"networkQuery",
@@ -345,8 +345,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) On
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() PowerpackWidgetTimeseriesDefinitionRequestProcessQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -385,8 +385,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) QI
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Query() PowerpackWidgetTimeseriesDefinitionRequestQueryList {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestQueryList
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Query() PowerpackWidgetChangeDefinitionRequestQueryList {
+	var returns PowerpackWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -405,8 +405,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Qu
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) RumQuery() PowerpackWidgetTimeseriesDefinitionRequestRumQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -425,8 +425,8 @@ func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) Ru
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() PowerpackWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference {
-	var returns PowerpackWidgetTimeseriesDefinitionRequestSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetTimeseriesDefinitionRequestOutputReference) SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

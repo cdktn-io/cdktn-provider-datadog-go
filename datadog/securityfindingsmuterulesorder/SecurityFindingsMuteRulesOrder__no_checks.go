@@ -7,6 +7,10 @@ package securityfindingsmuterulesorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityFindingsMuteRulesOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityFindingsMuteRulesOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityFindingsMuteRulesOrder) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SecurityFindingsMuteRulesOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityFindingsMuteRulesOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

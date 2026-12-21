@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -44,6 +44,9 @@ type PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Type() *string
+	SetType(val *string)
+	TypeInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -72,6 +75,7 @@ type PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference interface {
 	PutStacked(value *PowerpackV2WidgetToplistDefinitionStyleDisplayStacked)
 	ResetFlat()
 	ResetStacked()
+	ResetType()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -197,6 +201,26 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference
 	return returns
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference) Type() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"type",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference) TypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"typeInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewPowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference {
 	_init_.Initialize()
@@ -276,6 +300,17 @@ func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference
 	_jsii_.Set(
 		j,
 		"terraformResource",
+		val,
+	)
+}
+
+func (j *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference)SetType(val *string) {
+	if err := j.validateSetTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"type",
 		val,
 	)
 }
@@ -500,6 +535,14 @@ func (p *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference
 	_jsii_.InvokeVoid(
 		p,
 		"resetStacked",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PowerpackV2WidgetToplistDefinitionStyleDisplayOutputReference) ResetType() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetType",
 		nil, // no parameters
 	)
 }

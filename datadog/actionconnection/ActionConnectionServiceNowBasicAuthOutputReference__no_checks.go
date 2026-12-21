@@ -47,6 +47,18 @@ func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validateI
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutInstanceAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutPasswordAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validatePutUsernameAwsSecretsManagerParameters(value *ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionServiceNowBasicAuthOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

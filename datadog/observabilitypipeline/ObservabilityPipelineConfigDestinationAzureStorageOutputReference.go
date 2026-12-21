@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigDestinationAzureStorageOutputReference interface
 	BlobPrefix() *string
 	SetBlobPrefix(val *string)
 	BlobPrefixInput() *string
-	Buffer() ObservabilityPipelineConfigDestinationAzureStorageBufferList
+	Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList
 	BufferInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -28,6 +28,8 @@ type ObservabilityPipelineConfigDestinationAzureStorageOutputReference interface
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	CompressionInput() interface{}
 	ConnectionStringKey() *string
 	SetConnectionStringKey(val *string)
 	ConnectionStringKeyInput() *string
@@ -76,8 +78,10 @@ type ObservabilityPipelineConfigDestinationAzureStorageOutputReference interface
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutBuffer(value interface{})
+	PutCompression(value interface{})
 	ResetBlobPrefix()
 	ResetBuffer()
+	ResetCompression()
 	ResetConnectionStringKey()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -114,8 +118,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputRefer
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) Buffer() ObservabilityPipelineConfigDestinationAzureStorageBufferList {
-	var returns ObservabilityPipelineConfigDestinationAzureStorageBufferList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) Buffer() ObservabilityPipelineConfigDestinationKafkaBufferList {
+	var returns ObservabilityPipelineConfigDestinationKafkaBufferList
 	_jsii_.Get(
 		j,
 		"buffer",
@@ -149,6 +153,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputRefer
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) Compression() ObservabilityPipelineConfigDestinationAmazonS3CompressionList {
+	var returns ObservabilityPipelineConfigDestinationAmazonS3CompressionList
+	_jsii_.Get(
+		j,
+		"compression",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) CompressionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"compressionInput",
 		&returns,
 	)
 	return returns
@@ -557,6 +581,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputRefer
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) PutCompression(value interface{}) {
+	if err := o.validatePutCompressionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putCompression",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) ResetBlobPrefix() {
 	_jsii_.InvokeVoid(
 		o,
@@ -569,6 +604,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputRefer
 	_jsii_.InvokeVoid(
 		o,
 		"resetBuffer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigDestinationAzureStorageOutputReference) ResetCompression() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetCompression",
 		nil, // no parameters
 	)
 }

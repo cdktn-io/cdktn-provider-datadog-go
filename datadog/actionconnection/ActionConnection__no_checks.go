@@ -7,6 +7,10 @@ package actionconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ActionConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ActionConnection) validateGetStringMapAttributeParameters(ter
 }
 
 func (a *jsiiProxy_ActionConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -112,6 +120,10 @@ func (a *jsiiProxy_ActionConnection) validatePutConfigCatParameters(value *Actio
 }
 
 func (a *jsiiProxy_ActionConnection) validatePutDatadogParameters(value *ActionConnectionDatadog) error {
+	return nil
+}
+
+func (a *jsiiProxy_ActionConnection) validatePutExternalSecretsManagerParameters(value *ActionConnectionExternalSecretsManager) error {
 	return nil
 }
 
@@ -212,6 +224,10 @@ func (j *jsiiProxy_ActionConnection) validateSetNameParameters(val *string) erro
 }
 
 func (j *jsiiProxy_ActionConnection) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ActionConnection) validateSetTagsParameters(val *[]*string) error {
 	return nil
 }
 

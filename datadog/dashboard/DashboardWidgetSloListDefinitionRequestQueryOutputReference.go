@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,8 +38,8 @@ type DashboardWidgetSloListDefinitionRequestQueryOutputReference interface {
 	QueryString() *string
 	SetQueryString(val *string)
 	QueryStringInput() *string
-	Sort() DashboardWidgetSloListDefinitionRequestQuerySortOutputReference
-	SortInput() *DashboardWidgetSloListDefinitionRequestQuerySort
+	Sort() DashboardWidgetSloListDefinitionRequestQuerySortList
+	SortInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -72,7 +72,7 @@ type DashboardWidgetSloListDefinitionRequestQueryOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	PutSort(value *DashboardWidgetSloListDefinitionRequestQuerySort)
+	PutSort(value interface{})
 	ResetLimit()
 	ResetSort()
 	// Produce the Token's value at resolution time.
@@ -180,8 +180,8 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) Sort() DashboardWidgetSloListDefinitionRequestQuerySortOutputReference {
-	var returns DashboardWidgetSloListDefinitionRequestQuerySortOutputReference
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) Sort() DashboardWidgetSloListDefinitionRequestQuerySortList {
+	var returns DashboardWidgetSloListDefinitionRequestQuerySortList
 	_jsii_.Get(
 		j,
 		"sort",
@@ -190,8 +190,8 @@ func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) SortInput() *DashboardWidgetSloListDefinitionRequestQuerySort {
-	var returns *DashboardWidgetSloListDefinitionRequestQuerySort
+func (j *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) SortInput() interface{} {
+	var returns interface{}
 	_jsii_.Get(
 		j,
 		"sortInput",
@@ -511,7 +511,7 @@ func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) 
 	return returns
 }
 
-func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) PutSort(value *DashboardWidgetSloListDefinitionRequestQuerySort) {
+func (d *jsiiProxy_DashboardWidgetSloListDefinitionRequestQueryOutputReference) PutSort(value interface{}) {
 	if err := d.validatePutSortParameters(value); err != nil {
 		panic(err)
 	}

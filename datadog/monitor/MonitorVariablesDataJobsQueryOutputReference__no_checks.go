@@ -47,6 +47,10 @@ func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validateInterpo
 	return nil
 }
 
+func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validatePutMonitorOptionsParameters(value *MonitorVariablesDataJobsQueryMonitorOptions) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }
@@ -76,6 +80,10 @@ func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validateSetName
 }
 
 func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validateSetQueryDialectParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitorVariablesDataJobsQueryOutputReference) validateSetRunFilterParameters(val *string) error {
 	return nil
 }
 

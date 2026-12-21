@@ -7,6 +7,10 @@ package webhookoauth2clientcredentials
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebhookOauth2ClientCredentials) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebhookOauth2ClientCredentials) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebhookOauth2ClientCredentials) validateGetStringMapAttribute
 }
 
 func (w *jsiiProxy_WebhookOauth2ClientCredentials) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebhookOauth2ClientCredentials) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

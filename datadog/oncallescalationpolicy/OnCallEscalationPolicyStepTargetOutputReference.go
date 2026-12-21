@@ -5,14 +5,16 @@ package oncallescalationpolicy
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/oncallescalationpolicy/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallescalationpolicy/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type OnCallEscalationPolicyStepTargetOutputReference interface {
 	cdktn.ComplexObject
+	Agent() OnCallEscalationPolicyStepTargetAgentOutputReference
+	AgentInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -76,6 +78,8 @@ type OnCallEscalationPolicyStepTargetOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAgent(value *OnCallEscalationPolicyStepTargetAgent)
+	ResetAgent()
 	ResetPosition()
 	ResetSchedule()
 	ResetTeam()
@@ -93,6 +97,26 @@ type OnCallEscalationPolicyStepTargetOutputReference interface {
 // The jsii proxy struct for OnCallEscalationPolicyStepTargetOutputReference
 type jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) Agent() OnCallEscalationPolicyStepTargetAgentOutputReference {
+	var returns OnCallEscalationPolicyStepTargetAgentOutputReference
+	_jsii_.Get(
+		j,
+		"agent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) AgentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"agentInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) ComplexObjectIndex() interface{} {
@@ -556,6 +580,25 @@ func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) Interpolatio
 	)
 
 	return returns
+}
+
+func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) PutAgent(value *OnCallEscalationPolicyStepTargetAgent) {
+	if err := o.validatePutAgentParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putAgent",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) ResetAgent() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetAgent",
+		nil, // no parameters
+	)
 }
 
 func (o *jsiiProxy_OnCallEscalationPolicyStepTargetOutputReference) ResetPosition() {

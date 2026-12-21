@@ -5,9 +5,9 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -23,7 +23,7 @@ type PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReferenc
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
-	Compute() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference
+	Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	ComputeInput() *PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryCompute
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -35,11 +35,11 @@ type PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReferenc
 	DataSourceInput() *string
 	// Experimental.
 	Fqn() *string
-	GroupBy() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList
+	GroupBy() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList
 	GroupByInput() interface{}
 	InternalValue() *PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	SetInternalValue(val *PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuery)
-	Search() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference
+	Search() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference
 	SearchInput() *PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearch
 	SubqueryId() *string
 	SetSubqueryId(val *string)
@@ -117,8 +117,8 @@ func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Compute() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference {
-	var returns PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryComputeOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Compute() PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQueryComputeOutputReference
 	_jsii_.Get(
 		j,
 		"compute",
@@ -177,8 +177,8 @@ func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) GroupBy() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList {
-	var returns PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryGroupByList
+func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) GroupBy() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByList
 	_jsii_.Get(
 		j,
 		"groupBy",
@@ -207,8 +207,8 @@ func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuery
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Search() PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference {
-	var returns PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQuerySearchOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetProductAnalyticsFunnelDefinitionRequestQueryOutputReference) Search() PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference {
+	var returns PowerpackV2WidgetChangeDefinitionRequestQueryUserJourneyQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,7 +28,7 @@ type DashboardWidgetToplistDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	CustomLink() DashboardWidgetToplistDefinitionCustomLinkList
+	CustomLink() DashboardWidgetChangeDefinitionCustomLinkList
 	CustomLinkInput() interface{}
 	Description() *string
 	SetDescription(val *string)
@@ -45,8 +45,8 @@ type DashboardWidgetToplistDefinitionOutputReference interface {
 	LiveSpanInput() *string
 	Request() DashboardWidgetToplistDefinitionRequestList
 	RequestInput() interface{}
-	Style() DashboardWidgetToplistDefinitionStyleList
-	StyleInput() interface{}
+	Style() DashboardWidgetToplistDefinitionStyleOutputReference
+	StyleInput() *DashboardWidgetToplistDefinitionStyle
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -55,6 +55,8 @@ type DashboardWidgetToplistDefinitionOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	Time() DashboardDefaultTimeframeOutputReference
+	TimeInput() *DashboardWidgetToplistDefinitionTime
 	Title() *string
 	SetTitle(val *string)
 	TitleAlign() *string
@@ -90,13 +92,15 @@ type DashboardWidgetToplistDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCustomLink(value interface{})
 	PutRequest(value interface{})
-	PutStyle(value interface{})
+	PutStyle(value *DashboardWidgetToplistDefinitionStyle)
+	PutTime(value *DashboardWidgetToplistDefinitionTime)
 	ResetCustomLink()
 	ResetDescription()
 	ResetHideIncompleteCostData()
 	ResetLiveSpan()
 	ResetRequest()
 	ResetStyle()
+	ResetTime()
 	ResetTitle()
 	ResetTitleAlign()
 	ResetTitleSize()
@@ -145,8 +149,8 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) CreationStac
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) CustomLink() DashboardWidgetToplistDefinitionCustomLinkList {
-	var returns DashboardWidgetToplistDefinitionCustomLinkList
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) CustomLink() DashboardWidgetChangeDefinitionCustomLinkList {
+	var returns DashboardWidgetChangeDefinitionCustomLinkList
 	_jsii_.Get(
 		j,
 		"customLink",
@@ -265,8 +269,8 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) RequestInput
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) Style() DashboardWidgetToplistDefinitionStyleList {
-	var returns DashboardWidgetToplistDefinitionStyleList
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) Style() DashboardWidgetToplistDefinitionStyleOutputReference {
+	var returns DashboardWidgetToplistDefinitionStyleOutputReference
 	_jsii_.Get(
 		j,
 		"style",
@@ -275,8 +279,8 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) Style() Dash
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) StyleInput() interface{} {
-	var returns interface{}
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) StyleInput() *DashboardWidgetToplistDefinitionStyle {
+	var returns *DashboardWidgetToplistDefinitionStyle
 	_jsii_.Get(
 		j,
 		"styleInput",
@@ -300,6 +304,26 @@ func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) TerraformRes
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) Time() DashboardDefaultTimeframeOutputReference {
+	var returns DashboardDefaultTimeframeOutputReference
+	_jsii_.Get(
+		j,
+		"time",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) TimeInput() *DashboardWidgetToplistDefinitionTime {
+	var returns *DashboardWidgetToplistDefinitionTime
+	_jsii_.Get(
+		j,
+		"timeInput",
 		&returns,
 	)
 	return returns
@@ -722,13 +746,24 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) PutRequest(v
 	)
 }
 
-func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) PutStyle(value interface{}) {
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) PutStyle(value *DashboardWidgetToplistDefinitionStyle) {
 	if err := d.validatePutStyleParameters(value); err != nil {
 		panic(err)
 	}
 	_jsii_.InvokeVoid(
 		d,
 		"putStyle",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) PutTime(value *DashboardWidgetToplistDefinitionTime) {
+	if err := d.validatePutTimeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putTime",
 		[]interface{}{value},
 	)
 }
@@ -777,6 +812,14 @@ func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) ResetStyle()
 	_jsii_.InvokeVoid(
 		d,
 		"resetStyle",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetToplistDefinitionOutputReference) ResetTime() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetTime",
 		nil, // no parameters
 	)
 }

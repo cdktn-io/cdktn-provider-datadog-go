@@ -5,9 +5,9 @@ package servicelevelobjective
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/servicelevelobjective/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/servicelevelobjective/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type ServiceLevelObjectiveSliSpecificationTimeSliceQueryOutputReference interfac
 	Fqn() *string
 	InternalValue() *ServiceLevelObjectiveSliSpecificationTimeSliceQuery
 	SetInternalValue(val *ServiceLevelObjectiveSliSpecificationTimeSliceQuery)
-	Query() ServiceLevelObjectiveSliSpecificationTimeSliceQueryQueryList
+	Query() ServiceLevelObjectiveSliSpecificationCountQueriesList
 	QueryInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -155,8 +155,8 @@ func (j *jsiiProxy_ServiceLevelObjectiveSliSpecificationTimeSliceQueryOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ServiceLevelObjectiveSliSpecificationTimeSliceQueryOutputReference) Query() ServiceLevelObjectiveSliSpecificationTimeSliceQueryQueryList {
-	var returns ServiceLevelObjectiveSliSpecificationTimeSliceQueryQueryList
+func (j *jsiiProxy_ServiceLevelObjectiveSliSpecificationTimeSliceQueryOutputReference) Query() ServiceLevelObjectiveSliSpecificationCountQueriesList {
+	var returns ServiceLevelObjectiveSliSpecificationCountQueriesList
 	_jsii_.Get(
 		j,
 		"query",

@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -38,7 +38,7 @@ type PowerpackWidgetSloListDefinitionRequestQueryOutputReference interface {
 	QueryString() *string
 	SetQueryString(val *string)
 	QueryStringInput() *string
-	Sort() PowerpackWidgetSloListDefinitionRequestQuerySortOutputReference
+	Sort() PowerpackWidgetLogStreamDefinitionSortOutputReference
 	SortInput() *PowerpackWidgetSloListDefinitionRequestQuerySort
 	// Experimental.
 	TerraformAttribute() *string
@@ -180,8 +180,8 @@ func (j *jsiiProxy_PowerpackWidgetSloListDefinitionRequestQueryOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetSloListDefinitionRequestQueryOutputReference) Sort() PowerpackWidgetSloListDefinitionRequestQuerySortOutputReference {
-	var returns PowerpackWidgetSloListDefinitionRequestQuerySortOutputReference
+func (j *jsiiProxy_PowerpackWidgetSloListDefinitionRequestQueryOutputReference) Sort() PowerpackWidgetLogStreamDefinitionSortOutputReference {
+	var returns PowerpackWidgetLogStreamDefinitionSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

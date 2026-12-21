@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -49,7 +49,7 @@ type ObservabilityPipelineConfigDestinationKafkaOutputReference interface {
 	KeyField() *string
 	SetKeyField(val *string)
 	KeyFieldInput() *string
-	LibrdkafkaOption() ObservabilityPipelineConfigDestinationKafkaLibrdkafkaOptionList
+	LibrdkafkaOption() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	LibrdkafkaOptionInput() interface{}
 	MessageTimeoutMs() *float64
 	SetMessageTimeoutMs(val *float64)
@@ -60,7 +60,7 @@ type ObservabilityPipelineConfigDestinationKafkaOutputReference interface {
 	RateLimitNum() *float64
 	SetRateLimitNum(val *float64)
 	RateLimitNumInput() *float64
-	Sasl() ObservabilityPipelineConfigDestinationKafkaSaslList
+	Sasl() ObservabilityPipelineConfigSourceKafkaSaslList
 	SaslInput() interface{}
 	SocketTimeoutMs() *float64
 	SetSocketTimeoutMs(val *float64)
@@ -73,7 +73,7 @@ type ObservabilityPipelineConfigDestinationKafkaOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigDestinationKafkaTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	Topic() *string
 	SetTopic(val *string)
@@ -303,8 +303,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) K
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) LibrdkafkaOption() ObservabilityPipelineConfigDestinationKafkaLibrdkafkaOptionList {
-	var returns ObservabilityPipelineConfigDestinationKafkaLibrdkafkaOptionList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) LibrdkafkaOption() ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList {
+	var returns ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList
 	_jsii_.Get(
 		j,
 		"librdkafkaOption",
@@ -383,8 +383,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) R
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) Sasl() ObservabilityPipelineConfigDestinationKafkaSaslList {
-	var returns ObservabilityPipelineConfigDestinationKafkaSaslList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) Sasl() ObservabilityPipelineConfigSourceKafkaSaslList {
+	var returns ObservabilityPipelineConfigSourceKafkaSaslList
 	_jsii_.Get(
 		j,
 		"sasl",
@@ -443,8 +443,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) T
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) Tls() ObservabilityPipelineConfigDestinationKafkaTlsList {
-	var returns ObservabilityPipelineConfigDestinationKafkaTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigDestinationKafkaOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

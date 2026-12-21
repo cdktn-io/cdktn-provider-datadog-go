@@ -5,9 +5,9 @@ package teamnotificationrule
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/teamnotificationrule/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -35,6 +35,9 @@ type TeamNotificationRuleEmailOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	RecipientEmail() *string
+	SetRecipientEmail(val *string)
+	RecipientEmailInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -68,6 +71,7 @@ type TeamNotificationRuleEmailOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetEnabled()
+	ResetRecipientEmail()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -148,6 +152,26 @@ func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) InternalValue() int
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) RecipientEmail() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"recipientEmail",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference) RecipientEmailInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"recipientEmailInput",
 		&returns,
 	)
 	return returns
@@ -241,6 +265,17 @@ func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference)SetInternalValue(val
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_TeamNotificationRuleEmailOutputReference)SetRecipientEmail(val *string) {
+	if err := j.validateSetRecipientEmailParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"recipientEmail",
 		val,
 	)
 }
@@ -457,6 +492,14 @@ func (t *jsiiProxy_TeamNotificationRuleEmailOutputReference) ResetEnabled() {
 	_jsii_.InvokeVoid(
 		t,
 		"resetEnabled",
+		nil, // no parameters
+	)
+}
+
+func (t *jsiiProxy_TeamNotificationRuleEmailOutputReference) ResetRecipientEmail() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetRecipientEmail",
 		nil, // no parameters
 	)
 }

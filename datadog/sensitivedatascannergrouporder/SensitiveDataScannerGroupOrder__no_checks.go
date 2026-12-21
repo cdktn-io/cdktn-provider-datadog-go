@@ -7,6 +7,10 @@ package sensitivedatascannergrouporder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SensitiveDataScannerGroupOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SensitiveDataScannerGroupOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SensitiveDataScannerGroupOrder) validateGetStringMapAttribute
 }
 
 func (s *jsiiProxy_SensitiveDataScannerGroupOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SensitiveDataScannerGroupOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package integrationmsteamstenantbasedhandle
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationMsTeamsTenantBasedHandle) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationMsTeamsTenantBasedHandle) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationMsTeamsTenantBasedHandle) validateGetStringMapAttr
 }
 
 func (i *jsiiProxy_IntegrationMsTeamsTenantBasedHandle) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationMsTeamsTenantBasedHandle) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

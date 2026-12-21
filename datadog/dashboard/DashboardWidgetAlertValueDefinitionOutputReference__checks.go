@@ -93,6 +93,17 @@ func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateI
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validatePutTimeParameters(value *DashboardWidgetAlertValueDefinitionTime) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")
@@ -182,9 +193,37 @@ func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateS
 	return nil
 }
 
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateSetHideIncompleteCostDataParameters(val interface{}) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+	switch val.(type) {
+	case *bool:
+		// ok
+	case bool:
+		// ok
+	case cdktn.IResolvable:
+		// ok
+	default:
+		if !_jsii_.IsAnonymousProxy(val) {
+			return fmt.Errorf("parameter val must be one of the allowed types: *bool, cdktn.IResolvable; received %#v (a %T)", val, val)
+		}
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateSetInternalValueParameters(val *DashboardWidgetAlertValueDefinition) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetAlertValueDefinitionOutputReference) validateSetLiveSpanParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

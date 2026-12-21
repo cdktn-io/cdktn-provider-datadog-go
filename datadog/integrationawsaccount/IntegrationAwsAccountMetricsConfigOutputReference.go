@@ -5,9 +5,9 @@ package integrationawsaccount
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/integrationawsaccount/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationawsaccount/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -22,6 +22,9 @@ type IntegrationAwsAccountMetricsConfigOutputReference interface {
 	CollectCustomMetrics() interface{}
 	SetCollectCustomMetrics(val interface{})
 	CollectCustomMetricsInput() interface{}
+	CollectServiceQuotas() interface{}
+	SetCollectServiceQuotas(val interface{})
+	CollectServiceQuotasInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -48,6 +51,8 @@ type IntegrationAwsAccountMetricsConfigOutputReference interface {
 	MetricNameFiltersInput() interface{}
 	NamespaceFilters() IntegrationAwsAccountMetricsConfigNamespaceFiltersOutputReference
 	NamespaceFiltersInput() interface{}
+	ResourceTypeTagFilters() IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList
+	ResourceTypeTagFiltersInput() interface{}
 	TagFilters() IntegrationAwsAccountMetricsConfigTagFiltersList
 	TagFiltersInput() interface{}
 	// Experimental.
@@ -84,13 +89,16 @@ type IntegrationAwsAccountMetricsConfigOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutMetricNameFilters(value interface{})
 	PutNamespaceFilters(value *IntegrationAwsAccountMetricsConfigNamespaceFilters)
+	PutResourceTypeTagFilters(value interface{})
 	PutTagFilters(value interface{})
 	ResetAutomuteEnabled()
 	ResetCollectCloudwatchAlarms()
 	ResetCollectCustomMetrics()
+	ResetCollectServiceQuotas()
 	ResetEnabled()
 	ResetMetricNameFilters()
 	ResetNamespaceFilters()
+	ResetResourceTypeTagFilters()
 	ResetTagFilters()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -162,6 +170,26 @@ func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) CollectCus
 	_jsii_.Get(
 		j,
 		"collectCustomMetricsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) CollectServiceQuotas() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"collectServiceQuotas",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) CollectServiceQuotasInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"collectServiceQuotasInput",
 		&returns,
 	)
 	return returns
@@ -277,6 +305,26 @@ func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) NamespaceF
 	return returns
 }
 
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResourceTypeTagFilters() IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList {
+	var returns IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList
+	_jsii_.Get(
+		j,
+		"resourceTypeTagFilters",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResourceTypeTagFiltersInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"resourceTypeTagFiltersInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) TagFilters() IntegrationAwsAccountMetricsConfigTagFiltersList {
 	var returns IntegrationAwsAccountMetricsConfigTagFiltersList
 	_jsii_.Get(
@@ -374,6 +422,17 @@ func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference)SetCollectC
 	_jsii_.Set(
 		j,
 		"collectCustomMetrics",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference)SetCollectServiceQuotas(val interface{}) {
+	if err := j.validateSetCollectServiceQuotasParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"collectServiceQuotas",
 		val,
 	)
 }
@@ -652,6 +711,17 @@ func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) PutNamespa
 	)
 }
 
+func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) PutResourceTypeTagFilters(value interface{}) {
+	if err := i.validatePutResourceTypeTagFiltersParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"putResourceTypeTagFilters",
+		[]interface{}{value},
+	)
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) PutTagFilters(value interface{}) {
 	if err := i.validatePutTagFiltersParameters(value); err != nil {
 		panic(err)
@@ -687,6 +757,14 @@ func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResetColle
 	)
 }
 
+func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResetCollectServiceQuotas() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetCollectServiceQuotas",
+		nil, // no parameters
+	)
+}
+
 func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResetEnabled() {
 	_jsii_.InvokeVoid(
 		i,
@@ -707,6 +785,14 @@ func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResetNames
 	_jsii_.InvokeVoid(
 		i,
 		"resetNamespaceFilters",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference) ResetResourceTypeTagFilters() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetResourceTypeTagFilters",
 		nil, // no parameters
 	)
 }

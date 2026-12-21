@@ -1,0 +1,646 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package monitor
+
+import (
+	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
+
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/monitor/internal"
+	"github.com/open-constructs/cdk-terrain-go/cdktn"
+)
+
+type MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference interface {
+	cdktn.ComplexObject
+	// the index of the complex object in a list.
+	// Experimental.
+	ComplexObjectIndex() interface{}
+	// Experimental.
+	SetComplexObjectIndex(val interface{})
+	// set to true if this item is from inside a set and needs tolist() for accessing it set to "0" for single list items.
+	// Experimental.
+	ComplexObjectIsFromSet() *bool
+	// Experimental.
+	SetComplexObjectIsFromSet(val *bool)
+	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
+	//
+	// If this returns an empty array the stack will not be attached.
+	// Experimental.
+	CreationStack() *[]*string
+	CustomSql() *string
+	SetCustomSql(val *string)
+	CustomSqlInput() *string
+	CustomWhere() *string
+	SetCustomWhere(val *string)
+	CustomWhereInput() *string
+	EntityId() *string
+	SetEntityId(val *string)
+	EntityIdInput() *string
+	EntityType() *string
+	SetEntityType(val *string)
+	EntityTypeInput() *string
+	// Experimental.
+	Fqn() *string
+	GroupByColumns() *[]*string
+	SetGroupByColumns(val *[]*string)
+	GroupByColumnsInput() *[]*string
+	InternalValue() *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource
+	SetInternalValue(val *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource)
+	// Experimental.
+	TerraformAttribute() *string
+	// Experimental.
+	SetTerraformAttribute(val *string)
+	// Experimental.
+	TerraformResource() cdktn.IInterpolatingParent
+	// Experimental.
+	SetTerraformResource(val cdktn.IInterpolatingParent)
+	// Experimental.
+	ComputeFqn() *string
+	// Experimental.
+	GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
+	// Experimental.
+	GetBooleanAttribute(terraformAttribute *string) cdktn.IResolvable
+	// Experimental.
+	GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
+	// Experimental.
+	GetListAttribute(terraformAttribute *string) *[]*string
+	// Experimental.
+	GetNumberAttribute(terraformAttribute *string) *float64
+	// Experimental.
+	GetNumberListAttribute(terraformAttribute *string) *[]*float64
+	// Experimental.
+	GetNumberMapAttribute(terraformAttribute *string) *map[string]*float64
+	// Experimental.
+	GetStringAttribute(terraformAttribute *string) *string
+	// Experimental.
+	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Experimental.
+	InterpolationAsList() cdktn.IResolvable
+	// Experimental.
+	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetCustomSql()
+	ResetCustomWhere()
+	ResetGroupByColumns()
+	// Produce the Token's value at resolution time.
+	// Experimental.
+	Resolve(context cdktn.IResolveContext) interface{}
+	// Return a string representation of this resolvable object.
+	//
+	// Returns a reversible string representation.
+	// Experimental.
+	ToString() *string
+}
+
+// The jsii proxy struct for MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference
+type jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference struct {
+	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ComplexObjectIndex() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"complexObjectIndex",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ComplexObjectIsFromSet() *bool {
+	var returns *bool
+	_jsii_.Get(
+		j,
+		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) CreationStack() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) CustomSql() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customSql",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) CustomSqlInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customSqlInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) CustomWhere() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customWhere",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) CustomWhereInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customWhereInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) EntityId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"entityId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) EntityIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"entityIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) EntityType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"entityType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) EntityTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"entityTypeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) Fqn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GroupByColumns() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"groupByColumns",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GroupByColumnsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"groupByColumnsInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) InternalValue() *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource {
+	var returns *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource
+	_jsii_.Get(
+		j,
+		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) TerraformAttribute() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"terraformAttribute",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) TerraformResource() cdktn.IInterpolatingParent {
+	var returns cdktn.IInterpolatingParent
+	_jsii_.Get(
+		j,
+		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+
+func NewMonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference {
+	_init_.Initialize()
+
+	if err := validateNewMonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
+		panic(err)
+	}
+	j := jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference{}
+
+	_jsii_.Create(
+		"@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference",
+		[]interface{}{terraformResource, terraformAttribute},
+		&j,
+	)
+
+	return &j
+}
+
+func NewMonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference_Override(m MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference, terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) {
+	_init_.Initialize()
+
+	_jsii_.Create(
+		"@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference",
+		[]interface{}{terraformResource, terraformAttribute},
+		m,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetComplexObjectIndex(val interface{}) {
+	if err := j.validateSetComplexObjectIndexParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"complexObjectIndex",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetComplexObjectIsFromSet(val *bool) {
+	if err := j.validateSetComplexObjectIsFromSetParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetCustomSql(val *string) {
+	if err := j.validateSetCustomSqlParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"customSql",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetCustomWhere(val *string) {
+	if err := j.validateSetCustomWhereParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"customWhere",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetEntityId(val *string) {
+	if err := j.validateSetEntityIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"entityId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetEntityType(val *string) {
+	if err := j.validateSetEntityTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"entityType",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetGroupByColumns(val *[]*string) {
+	if err := j.validateSetGroupByColumnsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"groupByColumns",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetInternalValue(val *MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource) {
+	if err := j.validateSetInternalValueParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetTerraformAttribute(val *string) {
+	if err := j.validateSetTerraformAttributeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"terraformAttribute",
+		val,
+	)
+}
+
+func (j *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference)SetTerraformResource(val cdktn.IInterpolatingParent) {
+	if err := j.validateSetTerraformResourceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"terraformResource",
+		val,
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ComputeFqn() *string {
+	var returns *string
+
+	_jsii_.Invoke(
+		m,
+		"computeFqn",
+		nil, // no parameters
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{} {
+	if err := m.validateGetAnyMapAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *map[string]interface{}
+
+	_jsii_.Invoke(
+		m,
+		"getAnyMapAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetBooleanAttribute(terraformAttribute *string) cdktn.IResolvable {
+	if err := m.validateGetBooleanAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns cdktn.IResolvable
+
+	_jsii_.Invoke(
+		m,
+		"getBooleanAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool {
+	if err := m.validateGetBooleanMapAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *map[string]*bool
+
+	_jsii_.Invoke(
+		m,
+		"getBooleanMapAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetListAttribute(terraformAttribute *string) *[]*string {
+	if err := m.validateGetListAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *[]*string
+
+	_jsii_.Invoke(
+		m,
+		"getListAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetNumberAttribute(terraformAttribute *string) *float64 {
+	if err := m.validateGetNumberAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *float64
+
+	_jsii_.Invoke(
+		m,
+		"getNumberAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetNumberListAttribute(terraformAttribute *string) *[]*float64 {
+	if err := m.validateGetNumberListAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *[]*float64
+
+	_jsii_.Invoke(
+		m,
+		"getNumberListAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetNumberMapAttribute(terraformAttribute *string) *map[string]*float64 {
+	if err := m.validateGetNumberMapAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *map[string]*float64
+
+	_jsii_.Invoke(
+		m,
+		"getNumberMapAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetStringAttribute(terraformAttribute *string) *string {
+	if err := m.validateGetStringAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		m,
+		"getStringAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) GetStringMapAttribute(terraformAttribute *string) *map[string]*string {
+	if err := m.validateGetStringMapAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns *map[string]*string
+
+	_jsii_.Invoke(
+		m,
+		"getStringMapAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) InterpolationAsList() cdktn.IResolvable {
+	var returns cdktn.IResolvable
+
+	_jsii_.Invoke(
+		m,
+		"interpolationAsList",
+		nil, // no parameters
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {
+	if err := m.validateInterpolationForAttributeParameters(terraformAttribute); err != nil {
+		panic(err)
+	}
+	var returns cdktn.IResolvable
+
+	_jsii_.Invoke(
+		m,
+		"interpolationForAttribute",
+		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ResetCustomSql() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetCustomSql",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ResetCustomWhere() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetCustomWhere",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ResetGroupByColumns() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetGroupByColumns",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) Resolve(context cdktn.IResolveContext) interface{} {
+	if err := m.validateResolveParameters(context); err != nil {
+		panic(err)
+	}
+	var returns interface{}
+
+	_jsii_.Invoke(
+		m,
+		"resolve",
+		[]interface{}{context},
+		&returns,
+	)
+
+	return returns
+}
+
+func (m *jsiiProxy_MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference) ToString() *string {
+	var returns *string
+
+	_jsii_.Invoke(
+		m,
+		"toString",
+		nil, // no parameters
+		&returns,
+	)
+
+	return returns
+}
+

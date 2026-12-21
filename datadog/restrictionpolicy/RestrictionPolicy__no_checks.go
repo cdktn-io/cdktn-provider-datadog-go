@@ -7,6 +7,10 @@ package restrictionpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RestrictionPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RestrictionPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RestrictionPolicy) validateGetStringMapAttributeParameters(te
 }
 
 func (r *jsiiProxy_RestrictionPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RestrictionPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

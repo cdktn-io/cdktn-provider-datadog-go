@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -71,6 +71,7 @@ type DashboardWidgetChangeDefinitionRequestFormulaNumberFormatUnitCanonicalOutpu
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetPerUnitName()
+	ResetUnitName()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -491,6 +492,14 @@ func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaNumberFormatUnit
 	_jsii_.InvokeVoid(
 		d,
 		"resetPerUnitName",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DashboardWidgetChangeDefinitionRequestFormulaNumberFormatUnitCanonicalOutputReference) ResetUnitName() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetUnitName",
 		nil, // no parameters
 	)
 }

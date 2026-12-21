@@ -55,6 +55,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePut
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutCrowdstrikeFdrParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutDatadogAgentParameters(value interface{}) error {
 	return nil
 }
@@ -88,6 +92,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePut
 }
 
 func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutOpentelemetryParameters(value interface{}) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigSourceOutputReference) validatePutPrometheusRemoteWriteParameters(value interface{}) error {
 	return nil
 }
 

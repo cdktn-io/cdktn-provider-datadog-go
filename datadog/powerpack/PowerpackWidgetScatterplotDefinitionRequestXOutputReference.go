@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type PowerpackWidgetScatterplotDefinitionRequestXOutputReference interface {
 	Aggregator() *string
 	SetAggregator(val *string)
 	AggregatorInput() *string
-	ApmQuery() PowerpackWidgetScatterplotDefinitionRequestXApmQueryOutputReference
+	ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	ApmQueryInput() *PowerpackWidgetScatterplotDefinitionRequestXApmQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -37,16 +37,16 @@ type PowerpackWidgetScatterplotDefinitionRequestXOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() PowerpackWidgetScatterplotDefinitionRequestXLogQueryOutputReference
+	LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *PowerpackWidgetScatterplotDefinitionRequestXLogQuery
-	ProcessQuery() PowerpackWidgetScatterplotDefinitionRequestXProcessQueryOutputReference
+	ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	ProcessQueryInput() *PowerpackWidgetScatterplotDefinitionRequestXProcessQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	RumQuery() PowerpackWidgetScatterplotDefinitionRequestXRumQueryOutputReference
+	RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *PowerpackWidgetScatterplotDefinitionRequestXRumQuery
-	SecurityQuery() PowerpackWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference
+	SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	SecurityQueryInput() *PowerpackWidgetScatterplotDefinitionRequestXSecurityQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -127,8 +127,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) ApmQuery() PowerpackWidgetScatterplotDefinitionRequestXApmQueryOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionRequestXApmQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) ApmQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"apmQuery",
@@ -197,8 +197,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) LogQuery() PowerpackWidgetScatterplotDefinitionRequestXLogQueryOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionRequestXLogQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) LogQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -217,8 +217,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) ProcessQuery() PowerpackWidgetScatterplotDefinitionRequestXProcessQueryOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionRequestXProcessQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) ProcessQuery() PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestProcessQueryOutputReference
 	_jsii_.Get(
 		j,
 		"processQuery",
@@ -257,8 +257,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) RumQuery() PowerpackWidgetScatterplotDefinitionRequestXRumQueryOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionRequestXRumQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) RumQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",
@@ -277,8 +277,8 @@ func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) 
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) SecurityQuery() PowerpackWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference {
-	var returns PowerpackWidgetScatterplotDefinitionRequestXSecurityQueryOutputReference
+func (j *jsiiProxy_PowerpackWidgetScatterplotDefinitionRequestXOutputReference) SecurityQuery() PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns PowerpackWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"securityQuery",

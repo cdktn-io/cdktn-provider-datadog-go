@@ -63,6 +63,10 @@ func (j *jsiiProxy_PowerpackV2WidgetLogStreamDefinitionSortOutputReference) vali
 	return nil
 }
 
+func (j *jsiiProxy_PowerpackV2WidgetLogStreamDefinitionSortOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_PowerpackV2WidgetLogStreamDefinitionSortOutputReference) validateSetInternalValueParameters(val *PowerpackV2WidgetLogStreamDefinitionSort) error {
 	return nil
 }

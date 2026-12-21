@@ -5,9 +5,9 @@ package datadatadogsyntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/datadatadogsyntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogsyntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -15,6 +15,7 @@ type DataDatadogSyntheticsTestOptionsListStructOutputReference interface {
 	cdktn.ComplexObject
 	AcceptSelfSigned() cdktn.IResolvable
 	AllowInsecure() cdktn.IResolvable
+	BitsAiAutoInvestigate() cdktn.IResolvable
 	BlockedRequestPatterns() *[]*string
 	CaptureNetworkPayloads() cdktn.IResolvable
 	CheckCertificateRevocation() cdktn.IResolvable
@@ -119,6 +120,16 @@ func (j *jsiiProxy_DataDatadogSyntheticsTestOptionsListStructOutputReference) Al
 	_jsii_.Get(
 		j,
 		"allowInsecure",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogSyntheticsTestOptionsListStructOutputReference) BitsAiAutoInvestigate() cdktn.IResolvable {
+	var returns cdktn.IResolvable
+	_jsii_.Get(
+		j,
+		"bitsAiAutoInvestigate",
 		&returns,
 	)
 	return returns

@@ -7,6 +7,10 @@ package rumretentionfiltersorder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RumRetentionFiltersOrder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RumRetentionFiltersOrder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RumRetentionFiltersOrder) validateGetStringMapAttributeParame
 }
 
 func (r *jsiiProxy_RumRetentionFiltersOrder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RumRetentionFiltersOrder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

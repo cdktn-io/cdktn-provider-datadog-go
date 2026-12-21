@@ -5,14 +5,14 @@ package rummetric
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/rummetric/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rummetric/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_metric datadog_rum_metric}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_metric datadog_rum_metric}.
 type RumMetric interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -76,6 +76,9 @@ type RumMetric interface {
 	TerraformResourceType() *string
 	Uniqueness() RumMetricUniquenessOutputReference
 	UniquenessInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -103,6 +106,9 @@ type RumMetric interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -497,7 +503,7 @@ func (j *jsiiProxy_RumMetric) UniquenessInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_metric datadog_rum_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_metric datadog_rum_metric} Resource.
 func NewRumMetric(scope constructs.Construct, id *string, config *RumMetricConfig) RumMetric {
 	_init_.Initialize()
 
@@ -515,7 +521,7 @@ func NewRumMetric(scope constructs.Construct, id *string, config *RumMetricConfi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/rum_metric datadog_rum_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_metric datadog_rum_metric} Resource.
 func NewRumMetric_Override(r RumMetric, scope constructs.Construct, id *string, config *RumMetricConfig) {
 	_init_.Initialize()
 
@@ -719,6 +725,17 @@ func RumMetric_TfResourceType() *string {
 	return returns
 }
 
+func (r *jsiiProxy_RumMetric) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := r.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (r *jsiiProxy_RumMetric) AddMoveTarget(moveTarget *string) {
 	if err := r.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -907,6 +924,22 @@ func (r *jsiiProxy_RumMetric) ImportFrom(id *string, provider cdktn.TerraformPro
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (r *jsiiProxy_RumMetric) InstanceFqn(key interface{}) *string {
+	if err := r.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		r,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (r *jsiiProxy_RumMetric) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

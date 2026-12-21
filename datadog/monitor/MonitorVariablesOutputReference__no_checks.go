@@ -71,6 +71,10 @@ func (m *jsiiProxy_MonitorVariablesOutputReference) validatePutEventQueryParamet
 	return nil
 }
 
+func (m *jsiiProxy_MonitorVariablesOutputReference) validatePutMetricQueryParameters(value interface{}) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorVariablesOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

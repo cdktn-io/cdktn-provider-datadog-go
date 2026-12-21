@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -41,9 +41,9 @@ type DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputR
 	ShouldExcludeMissing() interface{}
 	SetShouldExcludeMissing(val interface{})
 	ShouldExcludeMissingInput() interface{}
-	Sort() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference
+	Sort() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	SortInput() *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySort
-	Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference
+	Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	TargetInput() *DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTarget
 	// Experimental.
 	TerraformAttribute() *string
@@ -208,8 +208,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Sort() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupBySortOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Sort() DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryEventQueryGroupBySortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",
@@ -228,8 +228,8 @@ func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQuery
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference {
-	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByTargetOutputReference
+func (j *jsiiProxy_DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryGroupByOutputReference) Target() DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryUserJourneyQueryComputeTargetOutputReference
 	_jsii_.Get(
 		j,
 		"target",

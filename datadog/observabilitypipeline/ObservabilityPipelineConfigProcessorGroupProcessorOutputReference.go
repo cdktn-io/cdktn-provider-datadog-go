@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -17,7 +17,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	AddEnvVarsInput() interface{}
 	AddFields() ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsList
 	AddFieldsInput() interface{}
-	AddHostname() ObservabilityPipelineConfigProcessorGroupProcessorAddHostnameList
+	AddHostname() ObservabilityPipelineConfigProcessorGroupProcessorFilterList
 	AddHostnameInput() interface{}
 	AddMetricTags() ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsList
 	AddMetricTagsInput() interface{}
@@ -68,6 +68,8 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	IncludeInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MetricEnrichmentTable() ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList
+	MetricEnrichmentTableInput() interface{}
 	MetricTags() ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList
 	MetricTagsInput() interface{}
 	OcsfMapper() ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperList
@@ -92,6 +94,8 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	SampleInput() interface{}
 	SensitiveDataScanner() ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerList
 	SensitiveDataScannerInput() interface{}
+	SpikeProtection() ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList
+	SpikeProtectionInput() interface{}
 	SplitArray() ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayList
 	SplitArrayInput() interface{}
 	TagCardinalityLimit() ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitList
@@ -142,6 +146,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	PutFilter(value interface{})
 	PutGenerateDatadogMetrics(value interface{})
 	PutGenerateMetrics(value interface{})
+	PutMetricEnrichmentTable(value interface{})
 	PutMetricTags(value interface{})
 	PutOcsfMapper(value interface{})
 	PutParseGrok(value interface{})
@@ -154,6 +159,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	PutRenameMetricTags(value interface{})
 	PutSample(value interface{})
 	PutSensitiveDataScanner(value interface{})
+	PutSpikeProtection(value interface{})
 	PutSplitArray(value interface{})
 	PutTagCardinalityLimit(value interface{})
 	PutThrottle(value interface{})
@@ -170,6 +176,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	ResetFilter()
 	ResetGenerateDatadogMetrics()
 	ResetGenerateMetrics()
+	ResetMetricEnrichmentTable()
 	ResetMetricTags()
 	ResetOcsfMapper()
 	ResetParseGrok()
@@ -182,6 +189,7 @@ type ObservabilityPipelineConfigProcessorGroupProcessorOutputReference interface
 	ResetRenameMetricTags()
 	ResetSample()
 	ResetSensitiveDataScanner()
+	ResetSpikeProtection()
 	ResetSplitArray()
 	ResetTagCardinalityLimit()
 	ResetThrottle()
@@ -240,8 +248,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) AddHostname() ObservabilityPipelineConfigProcessorGroupProcessorAddHostnameList {
-	var returns ObservabilityPipelineConfigProcessorGroupProcessorAddHostnameList
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) AddHostname() ObservabilityPipelineConfigProcessorGroupProcessorFilterList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorFilterList
 	_jsii_.Get(
 		j,
 		"addHostname",
@@ -570,6 +578,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	return returns
 }
 
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) MetricEnrichmentTable() ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList
+	_jsii_.Get(
+		j,
+		"metricEnrichmentTable",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) MetricEnrichmentTableInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"metricEnrichmentTableInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) MetricTags() ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList {
 	var returns ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList
 	_jsii_.Get(
@@ -805,6 +833,26 @@ func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	_jsii_.Get(
 		j,
 		"sensitiveDataScannerInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) SpikeProtection() ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList {
+	var returns ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList
+	_jsii_.Get(
+		j,
+		"spikeProtection",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) SpikeProtectionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"spikeProtectionInput",
 		&returns,
 	)
 	return returns
@@ -1335,6 +1383,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) PutMetricEnrichmentTable(value interface{}) {
+	if err := o.validatePutMetricEnrichmentTableParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putMetricEnrichmentTable",
+		[]interface{}{value},
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) PutMetricTags(value interface{}) {
 	if err := o.validatePutMetricTagsParameters(value); err != nil {
 		panic(err)
@@ -1463,6 +1522,17 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	_jsii_.InvokeVoid(
 		o,
 		"putSensitiveDataScanner",
+		[]interface{}{value},
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) PutSpikeProtection(value interface{}) {
+	if err := o.validatePutSpikeProtectionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		o,
+		"putSpikeProtection",
 		[]interface{}{value},
 	)
 }
@@ -1604,6 +1674,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	)
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) ResetMetricEnrichmentTable() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetMetricEnrichmentTable",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) ResetMetricTags() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1696,6 +1774,14 @@ func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputRefer
 	_jsii_.InvokeVoid(
 		o,
 		"resetSensitiveDataScanner",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_ObservabilityPipelineConfigProcessorGroupProcessorOutputReference) ResetSpikeProtection() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetSpikeProtection",
 		nil, // no parameters
 	)
 }

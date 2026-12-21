@@ -7,6 +7,10 @@ package rumretentionfilter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RumRetentionFilter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RumRetentionFilter) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -55,6 +59,10 @@ func (r *jsiiProxy_RumRetentionFilter) validateImportFromParameters(id *string) 
 	return nil
 }
 
+func (r *jsiiProxy_RumRetentionFilter) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
 func (r *jsiiProxy_RumRetentionFilter) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
 	return nil
 }
@@ -76,6 +84,10 @@ func (r *jsiiProxy_RumRetentionFilter) validateMoveToIdParameters(id *string) er
 }
 
 func (r *jsiiProxy_RumRetentionFilter) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RumRetentionFilter) validatePutCrossProductSamplingParameters(value *RumRetentionFilterCrossProductSampling) error {
 	return nil
 }
 

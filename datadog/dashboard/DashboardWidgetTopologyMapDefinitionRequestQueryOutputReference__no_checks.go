@@ -67,7 +67,11 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	return nil
 }
 
-func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetInternalValueParameters(val interface{}) error {
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetInternalValueParameters(val *DashboardWidgetTopologyMapDefinitionRequestQuery) error {
+	return nil
+}
+
+func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReference) validateSetQueryStringParameters(val *string) error {
 	return nil
 }
 
@@ -83,7 +87,7 @@ func (j *jsiiProxy_DashboardWidgetTopologyMapDefinitionRequestQueryOutputReferen
 	return nil
 }
 
-func validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
+func validateNewDashboardWidgetTopologyMapDefinitionRequestQueryOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
 	return nil
 }
 

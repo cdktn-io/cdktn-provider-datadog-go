@@ -5,9 +5,9 @@ package powerpack
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpack/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpack/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -49,7 +49,7 @@ type PowerpackWidgetListStreamDefinitionRequestQueryOutputReference interface {
 	QueryString() *string
 	SetQueryString(val *string)
 	QueryStringInput() *string
-	Sort() PowerpackWidgetListStreamDefinitionRequestQuerySortOutputReference
+	Sort() PowerpackWidgetLogStreamDefinitionSortOutputReference
 	SortInput() *PowerpackWidgetListStreamDefinitionRequestQuerySort
 	Storage() *string
 	SetStorage(val *string)
@@ -280,8 +280,8 @@ func (j *jsiiProxy_PowerpackWidgetListStreamDefinitionRequestQueryOutputReferenc
 	return returns
 }
 
-func (j *jsiiProxy_PowerpackWidgetListStreamDefinitionRequestQueryOutputReference) Sort() PowerpackWidgetListStreamDefinitionRequestQuerySortOutputReference {
-	var returns PowerpackWidgetListStreamDefinitionRequestQuerySortOutputReference
+func (j *jsiiProxy_PowerpackWidgetListStreamDefinitionRequestQueryOutputReference) Sort() PowerpackWidgetLogStreamDefinitionSortOutputReference {
+	var returns PowerpackWidgetLogStreamDefinitionSortOutputReference
 	_jsii_.Get(
 		j,
 		"sort",

@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -28,20 +28,20 @@ type DashboardWidgetGeomapDefinitionRequestOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	Formula() DashboardWidgetGeomapDefinitionRequestFormulaList
+	Formula() DashboardWidgetChangeDefinitionRequestFormulaList
 	FormulaInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	LogQuery() DashboardWidgetGeomapDefinitionRequestLogQueryOutputReference
+	LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	LogQueryInput() *DashboardWidgetGeomapDefinitionRequestLogQuery
 	Q() *string
 	SetQ(val *string)
 	QInput() *string
-	Query() DashboardWidgetGeomapDefinitionRequestQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
-	RumQuery() DashboardWidgetGeomapDefinitionRequestRumQueryOutputReference
+	RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	RumQueryInput() *DashboardWidgetGeomapDefinitionRequestRumQuery
 	// Experimental.
 	TerraformAttribute() *string
@@ -129,8 +129,8 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Creati
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Formula() DashboardWidgetGeomapDefinitionRequestFormulaList {
-	var returns DashboardWidgetGeomapDefinitionRequestFormulaList
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Formula() DashboardWidgetChangeDefinitionRequestFormulaList {
+	var returns DashboardWidgetChangeDefinitionRequestFormulaList
 	_jsii_.Get(
 		j,
 		"formula",
@@ -169,8 +169,8 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Intern
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) LogQuery() DashboardWidgetGeomapDefinitionRequestLogQueryOutputReference {
-	var returns DashboardWidgetGeomapDefinitionRequestLogQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) LogQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"logQuery",
@@ -209,8 +209,8 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) QInput
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Query() DashboardWidgetGeomapDefinitionRequestQueryList {
-	var returns DashboardWidgetGeomapDefinitionRequestQueryList
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",
@@ -229,8 +229,8 @@ func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) QueryI
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) RumQuery() DashboardWidgetGeomapDefinitionRequestRumQueryOutputReference {
-	var returns DashboardWidgetGeomapDefinitionRequestRumQueryOutputReference
+func (j *jsiiProxy_DashboardWidgetGeomapDefinitionRequestOutputReference) RumQuery() DashboardWidgetChangeDefinitionRequestApmQueryOutputReference {
+	var returns DashboardWidgetChangeDefinitionRequestApmQueryOutputReference
 	_jsii_.Get(
 		j,
 		"rumQuery",

@@ -5,21 +5,29 @@ package dashboard
 
 
 type DashboardWidgetDistributionDefinitionXaxis struct {
-	// Always include zero or fit the axis to the data range.
+	// True includes zero.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#include_zero Dashboard#include_zero}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#include_zero Dashboard#include_zero}
 	IncludeZero interface{} `field:"optional" json:"includeZero" yaml:"includeZero"`
-	// Specify the maximum value to show on the Y-axis.
+	// Specifies maximum value to show on the x-axis.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#max Dashboard#max}
+	// It takes a number, percentile (p90 === 90th percentile), or auto for default behavior.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#max Dashboard#max}
 	Max *string `field:"optional" json:"max" yaml:"max"`
-	// Specify the minimum value to show on the Y-axis.
+	// Specifies minimum value to show on the x-axis.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#min Dashboard#min}
+	// It takes a number, percentile (p90 === 90th percentile), or auto for default behavior.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#min Dashboard#min}
 	Min *string `field:"optional" json:"min" yaml:"min"`
-	// Specify the scale type, options: `linear`, `log`, `pow`, `sqrt`.
+	// Number of value buckets to target, also known as the resolution of the value bins.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/dashboard#scale Dashboard#scale}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#num_buckets Dashboard#num_buckets}
+	NumBuckets *float64 `field:"optional" json:"numBuckets" yaml:"numBuckets"`
+	// Specifies the scale type. Possible values are `linear`.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#scale Dashboard#scale}
 	Scale *string `field:"optional" json:"scale" yaml:"scale"`
 }
 

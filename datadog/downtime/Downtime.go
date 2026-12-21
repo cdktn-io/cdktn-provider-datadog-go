@@ -5,14 +5,14 @@ package downtime
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/downtime/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/downtime/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/downtime datadog_downtime}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime datadog_downtime}.
 type Downtime interface {
 	cdktn.TerraformResource
 	Active() cdktn.IResolvable
@@ -99,6 +99,9 @@ type Downtime interface {
 	Timezone() *string
 	SetTimezone(val *string)
 	TimezoneInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -126,6 +129,9 @@ type Downtime interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -664,7 +670,7 @@ func (j *jsiiProxy_Downtime) TimezoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/downtime datadog_downtime} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime datadog_downtime} Resource.
 func NewDowntime(scope constructs.Construct, id *string, config *DowntimeConfig) Downtime {
 	_init_.Initialize()
 
@@ -682,7 +688,7 @@ func NewDowntime(scope constructs.Construct, id *string, config *DowntimeConfig)
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/downtime datadog_downtime} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime datadog_downtime} Resource.
 func NewDowntime_Override(d Downtime, scope constructs.Construct, id *string, config *DowntimeConfig) {
 	_init_.Initialize()
 
@@ -985,6 +991,17 @@ func Downtime_TfResourceType() *string {
 	return returns
 }
 
+func (d *jsiiProxy_Downtime) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := d.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (d *jsiiProxy_Downtime) AddMoveTarget(moveTarget *string) {
 	if err := d.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1173,6 +1190,22 @@ func (d *jsiiProxy_Downtime) ImportFrom(id *string, provider cdktn.TerraformProv
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (d *jsiiProxy_Downtime) InstanceFqn(key interface{}) *string {
+	if err := d.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		d,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (d *jsiiProxy_Downtime) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

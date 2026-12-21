@@ -47,6 +47,10 @@ func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateInterpol
 	return nil
 }
 
+func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validatePutAnomalyDetectionParameters(value interface{}) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validatePutDestinationParameters(value interface{}) error {
 	return nil
 }
@@ -84,6 +88,10 @@ func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetTerra
 }
 
 func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_ObservabilityPipelineConfigAOutputReference) validateSetUiMetadataParameters(val *string) error {
 	return nil
 }
 

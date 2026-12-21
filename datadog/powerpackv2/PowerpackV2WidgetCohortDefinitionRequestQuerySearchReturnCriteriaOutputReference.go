@@ -5,15 +5,15 @@ package powerpackv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/powerpackv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/powerpackv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
 type PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaOutputReference interface {
 	cdktn.ComplexObject
-	BaseQuery() PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaBaseQueryOutputReference
+	BaseQuery() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	BaseQueryInput() *PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaBaseQuery
 	// the index of the complex object in a list.
 	// Experimental.
@@ -86,8 +86,8 @@ type jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteria
 	internal.Type__cdktnComplexObject
 }
 
-func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaOutputReference) BaseQuery() PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaBaseQueryOutputReference {
-	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaBaseQueryOutputReference
+func (j *jsiiProxy_PowerpackV2WidgetCohortDefinitionRequestQuerySearchReturnCriteriaOutputReference) BaseQuery() PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference {
+	var returns PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference
 	_jsii_.Get(
 		j,
 		"baseQuery",

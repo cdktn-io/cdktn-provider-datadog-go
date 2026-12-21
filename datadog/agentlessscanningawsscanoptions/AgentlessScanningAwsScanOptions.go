@@ -5,14 +5,14 @@ package agentlessscanningawsscanoptions
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/agentlessscanningawsscanoptions/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/agentlessscanningawsscanoptions/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options}.
 type AgentlessScanningAwsScanOptions interface {
 	cdktn.TerraformResource
 	AwsAccountId() *string
@@ -80,6 +80,9 @@ type AgentlessScanningAwsScanOptions interface {
 	VulnHostOs() interface{}
 	SetVulnHostOs(val interface{})
 	VulnHostOsInput() interface{}
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -107,6 +110,9 @@ type AgentlessScanningAwsScanOptions interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -494,7 +500,7 @@ func (j *jsiiProxy_AgentlessScanningAwsScanOptions) VulnHostOsInput() interface{
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options} Resource.
 func NewAgentlessScanningAwsScanOptions(scope constructs.Construct, id *string, config *AgentlessScanningAwsScanOptionsConfig) AgentlessScanningAwsScanOptions {
 	_init_.Initialize()
 
@@ -512,7 +518,7 @@ func NewAgentlessScanningAwsScanOptions(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.19.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/agentless_scanning_aws_scan_options datadog_agentless_scanning_aws_scan_options} Resource.
 func NewAgentlessScanningAwsScanOptions_Override(a AgentlessScanningAwsScanOptions, scope constructs.Construct, id *string, config *AgentlessScanningAwsScanOptionsConfig) {
 	_init_.Initialize()
 
@@ -760,6 +766,17 @@ func AgentlessScanningAwsScanOptions_TfResourceType() *string {
 	return returns
 }
 
+func (a *jsiiProxy_AgentlessScanningAwsScanOptions) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := a.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (a *jsiiProxy_AgentlessScanningAwsScanOptions) AddMoveTarget(moveTarget *string) {
 	if err := a.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -948,6 +965,22 @@ func (a *jsiiProxy_AgentlessScanningAwsScanOptions) ImportFrom(id *string, provi
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (a *jsiiProxy_AgentlessScanningAwsScanOptions) InstanceFqn(key interface{}) *string {
+	if err := a.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		a,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (a *jsiiProxy_AgentlessScanningAwsScanOptions) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

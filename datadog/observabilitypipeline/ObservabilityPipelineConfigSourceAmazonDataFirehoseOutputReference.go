@@ -5,9 +5,9 @@ package observabilitypipeline
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/observabilitypipeline/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/observabilitypipeline/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference interfac
 	AddressKey() *string
 	SetAddressKey(val *string)
 	AddressKeyInput() *string
-	Auth() ObservabilityPipelineConfigSourceAmazonDataFirehoseAuthList
+	Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList
 	AuthInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -45,7 +45,7 @@ type ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference interfac
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigSourceAmazonDataFirehoseTlsList
+	Tls() ObservabilityPipelineConfigSourceKafkaTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -111,8 +111,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference) Auth() ObservabilityPipelineConfigSourceAmazonDataFirehoseAuthList {
-	var returns ObservabilityPipelineConfigSourceAmazonDataFirehoseAuthList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference) Auth() ObservabilityPipelineConfigSourceAmazonS3AuthList {
+	var returns ObservabilityPipelineConfigSourceAmazonS3AuthList
 	_jsii_.Get(
 		j,
 		"auth",
@@ -201,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputRefe
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference) Tls() ObservabilityPipelineConfigSourceAmazonDataFirehoseTlsList {
-	var returns ObservabilityPipelineConfigSourceAmazonDataFirehoseTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference) Tls() ObservabilityPipelineConfigSourceKafkaTlsList {
+	var returns ObservabilityPipelineConfigSourceKafkaTlsList
 	_jsii_.Get(
 		j,
 		"tls",

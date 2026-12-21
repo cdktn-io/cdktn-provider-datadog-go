@@ -16,6 +16,7 @@ func init() {
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "accountTags", GoGetter: "AccountTags"},
 			_jsii_.MemberProperty{JsiiProperty: "accountTagsInput", GoGetter: "AccountTagsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "authConfig", GoGetter: "AuthConfig"},
@@ -46,6 +47,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "hasResourceMove", GoMethod: "HasResourceMove"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "logsConfig", GoGetter: "LogsConfig"},
@@ -581,6 +583,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "collectCloudwatchAlarmsInput", GoGetter: "CollectCloudwatchAlarmsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "collectCustomMetrics", GoGetter: "CollectCustomMetrics"},
 			_jsii_.MemberProperty{JsiiProperty: "collectCustomMetricsInput", GoGetter: "CollectCustomMetricsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "collectServiceQuotas", GoGetter: "CollectServiceQuotas"},
+			_jsii_.MemberProperty{JsiiProperty: "collectServiceQuotasInput", GoGetter: "CollectServiceQuotasInput"},
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
 			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
@@ -606,15 +610,20 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "namespaceFiltersInput", GoGetter: "NamespaceFiltersInput"},
 			_jsii_.MemberMethod{JsiiMethod: "putMetricNameFilters", GoMethod: "PutMetricNameFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "putNamespaceFilters", GoMethod: "PutNamespaceFilters"},
+			_jsii_.MemberMethod{JsiiMethod: "putResourceTypeTagFilters", GoMethod: "PutResourceTypeTagFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "putTagFilters", GoMethod: "PutTagFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAutomuteEnabled", GoMethod: "ResetAutomuteEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetCollectCloudwatchAlarms", GoMethod: "ResetCollectCloudwatchAlarms"},
 			_jsii_.MemberMethod{JsiiMethod: "resetCollectCustomMetrics", GoMethod: "ResetCollectCustomMetrics"},
+			_jsii_.MemberMethod{JsiiMethod: "resetCollectServiceQuotas", GoMethod: "ResetCollectServiceQuotas"},
 			_jsii_.MemberMethod{JsiiMethod: "resetEnabled", GoMethod: "ResetEnabled"},
 			_jsii_.MemberMethod{JsiiMethod: "resetMetricNameFilters", GoMethod: "ResetMetricNameFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "resetNamespaceFilters", GoMethod: "ResetNamespaceFilters"},
+			_jsii_.MemberMethod{JsiiMethod: "resetResourceTypeTagFilters", GoMethod: "ResetResourceTypeTagFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "resetTagFilters", GoMethod: "ResetTagFilters"},
 			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "resourceTypeTagFilters", GoGetter: "ResourceTypeTagFilters"},
+			_jsii_.MemberProperty{JsiiProperty: "resourceTypeTagFiltersInput", GoGetter: "ResourceTypeTagFiltersInput"},
 			_jsii_.MemberProperty{JsiiProperty: "tagFilters", GoGetter: "TagFilters"},
 			_jsii_.MemberProperty{JsiiProperty: "tagFiltersInput", GoGetter: "TagFiltersInput"},
 			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
@@ -623,6 +632,75 @@ func init() {
 		},
 		func() interface{} {
 			j := jsiiProxy_IntegrationAwsAccountMetricsConfigOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-datadog.integrationAwsAccount.IntegrationAwsAccountMetricsConfigResourceTypeTagFilters",
+		reflect.TypeOf((*IntegrationAwsAccountMetricsConfigResourceTypeTagFilters)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-datadog.integrationAwsAccount.IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList",
+		reflect.TypeOf((*IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "allWithMapKey", GoMethod: "AllWithMapKey"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "get", GoMethod: "Get"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberProperty{JsiiProperty: "wrapsSet", GoGetter: "WrapsSet"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersList{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexList)
+			return &j
+		},
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-datadog.integrationAwsAccount.IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersOutputReference",
+		reflect.TypeOf((*IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "custom", GoGetter: "Custom"},
+			_jsii_.MemberProperty{JsiiProperty: "customInput", GoGetter: "CustomInput"},
+			_jsii_.MemberProperty{JsiiProperty: "expression", GoGetter: "Expression"},
+			_jsii_.MemberProperty{JsiiProperty: "expressionInput", GoGetter: "ExpressionInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "resetCustom", GoMethod: "ResetCustom"},
+			_jsii_.MemberMethod{JsiiMethod: "resetResourceTypes", GoMethod: "ResetResourceTypes"},
+			_jsii_.MemberMethod{JsiiMethod: "resetService", GoMethod: "ResetService"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "resourceTypes", GoGetter: "ResourceTypes"},
+			_jsii_.MemberProperty{JsiiProperty: "resourceTypesInput", GoGetter: "ResourceTypesInput"},
+			_jsii_.MemberProperty{JsiiProperty: "service", GoGetter: "Service"},
+			_jsii_.MemberProperty{JsiiProperty: "serviceInput", GoGetter: "ServiceInput"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_IntegrationAwsAccountMetricsConfigResourceTypeTagFiltersOutputReference{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
 			return &j
 		},

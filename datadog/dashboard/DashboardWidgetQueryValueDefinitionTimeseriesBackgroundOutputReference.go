@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -43,7 +43,7 @@ type DashboardWidgetQueryValueDefinitionTimeseriesBackgroundOutputReference inte
 	Type() *string
 	SetType(val *string)
 	TypeInput() *string
-	Yaxis() DashboardWidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference
+	Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	YaxisInput() *DashboardWidgetQueryValueDefinitionTimeseriesBackgroundYaxis
 	// Experimental.
 	ComputeFqn() *string
@@ -176,8 +176,8 @@ func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionTimeseriesBackgroundOutput
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionTimeseriesBackgroundOutputReference) Yaxis() DashboardWidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference {
-	var returns DashboardWidgetQueryValueDefinitionTimeseriesBackgroundYaxisOutputReference
+func (j *jsiiProxy_DashboardWidgetQueryValueDefinitionTimeseriesBackgroundOutputReference) Yaxis() DashboardWidgetHeatmapDefinitionYaxisOutputReference {
+	var returns DashboardWidgetHeatmapDefinitionYaxisOutputReference
 	_jsii_.Get(
 		j,
 		"yaxis",

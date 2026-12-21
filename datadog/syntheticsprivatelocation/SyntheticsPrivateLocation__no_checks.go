@@ -7,6 +7,10 @@ package syntheticsprivatelocation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SyntheticsPrivateLocation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SyntheticsPrivateLocation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SyntheticsPrivateLocation) validateGetStringMapAttributeParam
 }
 
 func (s *jsiiProxy_SyntheticsPrivateLocation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SyntheticsPrivateLocation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

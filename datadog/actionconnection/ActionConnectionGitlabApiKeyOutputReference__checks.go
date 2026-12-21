@@ -93,6 +93,17 @@ func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validateInterpol
 	return nil
 }
 
+func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validatePutApiTokenAwsSecretsManagerParameters(value *ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_ActionConnectionGitlabApiKeyOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	if context == nil {
 		return fmt.Errorf("parameter context is required, but nil was provided")

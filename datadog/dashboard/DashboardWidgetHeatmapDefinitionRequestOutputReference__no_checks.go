@@ -55,6 +55,10 @@ func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) valid
 	return nil
 }
 
+func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) validatePutHistogramRequestParameters(value *DashboardWidgetHeatmapDefinitionRequestHistogramRequest) error {
+	return nil
+}
+
 func (d *jsiiProxy_DashboardWidgetHeatmapDefinitionRequestOutputReference) validatePutLogQueryParameters(value *DashboardWidgetHeatmapDefinitionRequestLogQuery) error {
 	return nil
 }

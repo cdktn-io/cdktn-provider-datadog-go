@@ -5,9 +5,9 @@ package syntheticstest
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/syntheticstest/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/syntheticstest/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -16,7 +16,7 @@ type SyntheticsTestApiStepOutputReference interface {
 	AllowFailure() interface{}
 	SetAllowFailure(val interface{})
 	AllowFailureInput() interface{}
-	Assertion() SyntheticsTestApiStepAssertionList
+	Assertion() SyntheticsTestAssertionList
 	AssertionInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
@@ -52,13 +52,13 @@ type SyntheticsTestApiStepOutputReference interface {
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
-	RequestBasicauth() SyntheticsTestApiStepRequestBasicauthOutputReference
+	RequestBasicauth() SyntheticsTestRequestBasicauthOutputReference
 	RequestBasicauthInput() *SyntheticsTestApiStepRequestBasicauth
-	RequestClientCertificate() SyntheticsTestApiStepRequestClientCertificateOutputReference
+	RequestClientCertificate() SyntheticsTestRequestClientCertificateOutputReference
 	RequestClientCertificateInput() *SyntheticsTestApiStepRequestClientCertificate
 	RequestDefinition() SyntheticsTestApiStepRequestDefinitionOutputReference
 	RequestDefinitionInput() *SyntheticsTestApiStepRequestDefinition
-	RequestFile() SyntheticsTestApiStepRequestFileList
+	RequestFile() SyntheticsTestRequestFileList
 	RequestFileInput() interface{}
 	RequestHeaders() *map[string]*string
 	SetRequestHeaders(val *map[string]*string)
@@ -66,7 +66,7 @@ type SyntheticsTestApiStepOutputReference interface {
 	RequestMetadata() *map[string]*string
 	SetRequestMetadata(val *map[string]*string)
 	RequestMetadataInput() *map[string]*string
-	RequestProxy() SyntheticsTestApiStepRequestProxyOutputReference
+	RequestProxy() SyntheticsTestRequestProxyOutputReference
 	RequestProxyInput() *SyntheticsTestApiStepRequestProxy
 	RequestQuery() *map[string]*string
 	SetRequestQuery(val *map[string]*string)
@@ -175,8 +175,8 @@ func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) AllowFailureInput() int
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) Assertion() SyntheticsTestApiStepAssertionList {
-	var returns SyntheticsTestApiStepAssertionList
+func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) Assertion() SyntheticsTestAssertionList {
+	var returns SyntheticsTestAssertionList
 	_jsii_.Get(
 		j,
 		"assertion",
@@ -355,8 +355,8 @@ func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) NameInput() *string {
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestBasicauth() SyntheticsTestApiStepRequestBasicauthOutputReference {
-	var returns SyntheticsTestApiStepRequestBasicauthOutputReference
+func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestBasicauth() SyntheticsTestRequestBasicauthOutputReference {
+	var returns SyntheticsTestRequestBasicauthOutputReference
 	_jsii_.Get(
 		j,
 		"requestBasicauth",
@@ -375,8 +375,8 @@ func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestBasicauthInput()
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestClientCertificate() SyntheticsTestApiStepRequestClientCertificateOutputReference {
-	var returns SyntheticsTestApiStepRequestClientCertificateOutputReference
+func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestClientCertificate() SyntheticsTestRequestClientCertificateOutputReference {
+	var returns SyntheticsTestRequestClientCertificateOutputReference
 	_jsii_.Get(
 		j,
 		"requestClientCertificate",
@@ -415,8 +415,8 @@ func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestDefinitionInput(
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestFile() SyntheticsTestApiStepRequestFileList {
-	var returns SyntheticsTestApiStepRequestFileList
+func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestFile() SyntheticsTestRequestFileList {
+	var returns SyntheticsTestRequestFileList
 	_jsii_.Get(
 		j,
 		"requestFile",
@@ -475,8 +475,8 @@ func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestMetadataInput() 
 	return returns
 }
 
-func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestProxy() SyntheticsTestApiStepRequestProxyOutputReference {
-	var returns SyntheticsTestApiStepRequestProxyOutputReference
+func (j *jsiiProxy_SyntheticsTestApiStepOutputReference) RequestProxy() SyntheticsTestRequestProxyOutputReference {
+	var returns SyntheticsTestRequestProxyOutputReference
 	_jsii_.Get(
 		j,
 		"requestProxy",

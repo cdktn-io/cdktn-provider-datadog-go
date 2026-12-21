@@ -5,9 +5,9 @@ package dashboard
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboard/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboard/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -34,7 +34,7 @@ type DashboardWidgetScatterplotDefinitionRequestScatterplotTableOutputReference 
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	Query() DashboardWidgetScatterplotDefinitionRequestScatterplotTableQueryList
+	Query() DashboardWidgetChangeDefinitionRequestQueryList
 	QueryInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
@@ -157,8 +157,8 @@ func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestScatterplotTableOu
 	return returns
 }
 
-func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestScatterplotTableOutputReference) Query() DashboardWidgetScatterplotDefinitionRequestScatterplotTableQueryList {
-	var returns DashboardWidgetScatterplotDefinitionRequestScatterplotTableQueryList
+func (j *jsiiProxy_DashboardWidgetScatterplotDefinitionRequestScatterplotTableOutputReference) Query() DashboardWidgetChangeDefinitionRequestQueryList {
+	var returns DashboardWidgetChangeDefinitionRequestQueryList
 	_jsii_.Get(
 		j,
 		"query",

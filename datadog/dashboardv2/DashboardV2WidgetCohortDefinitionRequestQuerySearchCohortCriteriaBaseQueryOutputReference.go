@@ -5,9 +5,9 @@ package dashboardv2
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/jsii"
 
-	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v16/dashboardv2/internal"
+	"github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/dashboardv2/internal"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
@@ -35,7 +35,7 @@ type DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryO
 	Fqn() *string
 	InternalValue() *DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuery
 	SetInternalValue(val *DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuery)
-	Search() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference
+	Search() DashboardV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference
 	SearchInput() *DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearch
 	// Experimental.
 	TerraformAttribute() *string
@@ -155,8 +155,8 @@ func (j *jsiiProxy_DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCrit
 	return returns
 }
 
-func (j *jsiiProxy_DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference) Search() DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference {
-	var returns DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQuerySearchOutputReference
+func (j *jsiiProxy_DashboardV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaBaseQueryOutputReference) Search() DashboardV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference {
+	var returns DashboardV2WidgetChangeDefinitionRequestQueryEventQuerySearchOutputReference
 	_jsii_.Get(
 		j,
 		"search",

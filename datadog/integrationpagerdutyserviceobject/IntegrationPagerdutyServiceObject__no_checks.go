@@ -7,6 +7,10 @@ package integrationpagerdutyserviceobject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateGetStringMapAttrib
 }
 
 func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationPagerdutyServiceObject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
@@ -120,6 +128,14 @@ func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetProvisionersPar
 }
 
 func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyWoParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_IntegrationPagerdutyServiceObject) validateSetServiceKeyWoVersionParameters(val *string) error {
 	return nil
 }
 

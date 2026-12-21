@@ -7,6 +7,10 @@ package oncallusernotificationchannel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OnCallUserNotificationChannel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnCallUserNotificationChannel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OnCallUserNotificationChannel) validateGetStringMapAttributeP
 }
 
 func (o *jsiiProxy_OnCallUserNotificationChannel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OnCallUserNotificationChannel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
