@@ -9,7 +9,7 @@ type IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettings st
 	//
 	// When `true`, metrics aggregate the past 24 hours on a rolling basis; when `false`, they aggregate the current day so far.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
 	AccountUsageMetricsAggregateLast24H interface{} `field:"optional" json:"accountUsageMetricsAggregateLast24H" yaml:"accountUsageMetricsAggregateLast24H"`
 }
 

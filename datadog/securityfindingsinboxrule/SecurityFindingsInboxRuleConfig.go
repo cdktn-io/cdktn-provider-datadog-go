@@ -24,19 +24,19 @@ type SecurityFindingsInboxRuleConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The action to take when the inbox rule matches a finding.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule#action SecurityFindingsInboxRule#action}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule#action SecurityFindingsInboxRule#action}
 	Action *SecurityFindingsInboxRuleAction `field:"required" json:"action" yaml:"action"`
 	// The name of the inbox rule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule#name SecurityFindingsInboxRule#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule#name SecurityFindingsInboxRule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Defines the scope of findings to which the automation rule applies.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule#rule SecurityFindingsInboxRule#rule}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule#rule SecurityFindingsInboxRule#rule}
 	Rule *SecurityFindingsInboxRuleRule `field:"required" json:"rule" yaml:"rule"`
-	// Whether the inbox rule is enabled. Defaults to `true`.
+	// Whether the inbox rule is enabled. Defaults to `true`. Defaults to `true`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule#enabled SecurityFindingsInboxRule#enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule#enabled SecurityFindingsInboxRule#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
 }
 

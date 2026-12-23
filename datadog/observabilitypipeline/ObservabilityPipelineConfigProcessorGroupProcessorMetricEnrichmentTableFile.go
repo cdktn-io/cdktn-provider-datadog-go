@@ -7,15 +7,15 @@ package observabilitypipeline
 type ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFile struct {
 	// Path to the CSV file.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
 	Path *string `field:"required" json:"path" yaml:"path"`
 	// encoding block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
 	Encoding interface{} `field:"optional" json:"encoding" yaml:"encoding"`
 	// key block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
 	Key interface{} `field:"optional" json:"key" yaml:"key"`
 }
 

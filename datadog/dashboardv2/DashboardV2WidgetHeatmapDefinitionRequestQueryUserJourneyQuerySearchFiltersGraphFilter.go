@@ -7,19 +7,19 @@ package dashboardv2
 type DashboardV2WidgetHeatmapDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilter struct {
 	// Graph filter name.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#name DashboardV2#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#name DashboardV2#name}
 	Name *string `field:"optional" json:"name" yaml:"name"`
 	// Graph filter operator.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#operator DashboardV2#operator}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#operator DashboardV2#operator}
 	Operator *string `field:"optional" json:"operator" yaml:"operator"`
 	// target block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#target DashboardV2#target}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#target DashboardV2#target}
 	Target *DashboardV2WidgetHeatmapDefinitionRequestQueryUserJourneyQuerySearchFiltersGraphFilterTarget `field:"optional" json:"target" yaml:"target"`
 	// Graph filter value.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#value DashboardV2#value}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#value DashboardV2#value}
 	Value *float64 `field:"optional" json:"value" yaml:"value"`
 }
 

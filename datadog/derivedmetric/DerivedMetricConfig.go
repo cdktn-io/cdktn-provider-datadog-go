@@ -24,13 +24,13 @@ type DerivedMetricConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The definition of a derived metric as a formula over one or more queries.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#definition DerivedMetric#definition}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#definition DerivedMetric#definition}
 	Definition *DerivedMetricDefinition `field:"required" json:"definition" yaml:"definition"`
 	// Caller-assigned name sent as the create ID.
 	//
 	// After import, the first apply adopts the configured name through an update using the canonical API ID, without replacing the resource. Once the name is stored in state, changing it replaces the resource. String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#name DerivedMetric#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#name DerivedMetric#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

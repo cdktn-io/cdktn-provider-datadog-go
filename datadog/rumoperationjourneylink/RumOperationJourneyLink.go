@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link}.
 type RumOperationJourneyLink interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -407,7 +407,7 @@ func (j *jsiiProxy_RumOperationJourneyLink) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link} Resource.
 func NewRumOperationJourneyLink(scope constructs.Construct, id *string, config *RumOperationJourneyLinkConfig) RumOperationJourneyLink {
 	_init_.Initialize()
 
@@ -425,7 +425,7 @@ func NewRumOperationJourneyLink(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link} Resource.
 func NewRumOperationJourneyLink_Override(r RumOperationJourneyLink, scope constructs.Construct, id *string, config *RumOperationJourneyLinkConfig) {
 	_init_.Initialize()
 

@@ -7,7 +7,7 @@ package actionexecutionpolicy
 type ActionExecutionPolicyScopeScriptsRule struct {
 	// The script names this rule applies to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#target_script_names ActionExecutionPolicy#target_script_names}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#target_script_names ActionExecutionPolicy#target_script_names}
 	TargetScriptNames *[]*string `field:"required" json:"targetScriptNames" yaml:"targetScriptNames"`
 }
 

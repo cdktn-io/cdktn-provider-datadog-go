@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/restriction_policy datadog_restriction_policy}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/restriction_policy datadog_restriction_policy}.
 type RestrictionPolicy interface {
 	cdktn.TerraformResource
 	Bindings() RestrictionPolicyBindingsList
@@ -408,7 +408,7 @@ func (j *jsiiProxy_RestrictionPolicy) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/restriction_policy datadog_restriction_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/restriction_policy datadog_restriction_policy} Resource.
 func NewRestrictionPolicy(scope constructs.Construct, id *string, config *RestrictionPolicyConfig) RestrictionPolicy {
 	_init_.Initialize()
 
@@ -426,7 +426,7 @@ func NewRestrictionPolicy(scope constructs.Construct, id *string, config *Restri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/restriction_policy datadog_restriction_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/restriction_policy datadog_restriction_policy} Resource.
 func NewRestrictionPolicy_Override(r RestrictionPolicy, scope constructs.Construct, id *string, config *RestrictionPolicyConfig) {
 	_init_.Initialize()
 

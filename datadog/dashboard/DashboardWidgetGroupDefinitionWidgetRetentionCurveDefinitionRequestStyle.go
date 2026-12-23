@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetRetentionCurveDefinitionRequestStyle struct {
 	// Color palette for the retention curve.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#palette Dashboard#palette}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#palette Dashboard#palette}
 	Palette *string `field:"optional" json:"palette" yaml:"palette"`
 }
 

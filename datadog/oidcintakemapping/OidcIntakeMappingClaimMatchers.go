@@ -7,17 +7,17 @@ package oidcintakemapping
 type OidcIntakeMappingClaimMatchers struct {
 	// Name of the token claim.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
 	Claim *string `field:"required" json:"claim" yaml:"claim"`
 	// Accepted values for this claim.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
 	Values *[]*string `field:"required" json:"values" yaml:"values"`
 	// Case-sensitive matching mode.
 	//
 	// Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
 	Mode *string `field:"optional" json:"mode" yaml:"mode"`
 }
 

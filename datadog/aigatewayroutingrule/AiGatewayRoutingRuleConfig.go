@@ -24,11 +24,11 @@ type AiGatewayRoutingRuleConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Organization-unique slug of the routing rule, in lowercase kebab case. Changing it replaces the routing rule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#slug AiGatewayRoutingRule#slug}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#slug AiGatewayRoutingRule#slug}
 	Slug *string `field:"required" json:"slug" yaml:"slug"`
 	// Ordered fallback tiers. The gateway routes to a destination in the first tier and falls back to later tiers.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#tiers AiGatewayRoutingRule#tiers}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#tiers AiGatewayRoutingRule#tiers}
 	Tiers interface{} `field:"required" json:"tiers" yaml:"tiers"`
 }
 

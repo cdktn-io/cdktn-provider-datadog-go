@@ -7,11 +7,11 @@ package powerpackv2
 type PowerpackV2WidgetWildcardDefinitionRequestTimeseriesRequestQueryRetentionQuerySearchFiltersAudienceFiltersSegment struct {
 	// The name of the segment subquery.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#name PowerpackV2#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#name PowerpackV2#name}
 	Name *string `field:"optional" json:"name" yaml:"name"`
 	// The unique identifier of the segment.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#segment_id PowerpackV2#segment_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#segment_id PowerpackV2#segment_id}
 	SegmentId *string `field:"optional" json:"segmentId" yaml:"segmentId"`
 }
 

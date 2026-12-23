@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/usage_quota datadog_usage_quota}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/usage_quota datadog_usage_quota}.
 type UsageQuota interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -476,7 +476,7 @@ func (j *jsiiProxy_UsageQuota) UsageLimitInput() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/usage_quota datadog_usage_quota} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/usage_quota datadog_usage_quota} Resource.
 func NewUsageQuota(scope constructs.Construct, id *string, config *UsageQuotaConfig) UsageQuota {
 	_init_.Initialize()
 
@@ -494,7 +494,7 @@ func NewUsageQuota(scope constructs.Construct, id *string, config *UsageQuotaCon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/usage_quota datadog_usage_quota} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/usage_quota datadog_usage_quota} Resource.
 func NewUsageQuota_Override(u UsageQuota, scope constructs.Construct, id *string, config *UsageQuotaConfig) {
 	_init_.Initialize()
 

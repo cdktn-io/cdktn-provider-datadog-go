@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}.
 type AwsWifIntakeMapping interface {
 	cdktn.TerraformResource
 	ArnPattern() *string
@@ -395,7 +395,7 @@ func (j *jsiiProxy_AwsWifIntakeMapping) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource.
 func NewAwsWifIntakeMapping(scope constructs.Construct, id *string, config *AwsWifIntakeMappingConfig) AwsWifIntakeMapping {
 	_init_.Initialize()
 
@@ -413,7 +413,7 @@ func NewAwsWifIntakeMapping(scope constructs.Construct, id *string, config *AwsW
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource.
 func NewAwsWifIntakeMapping_Override(a AwsWifIntakeMapping, scope constructs.Construct, id *string, config *AwsWifIntakeMappingConfig) {
 	_init_.Initialize()
 

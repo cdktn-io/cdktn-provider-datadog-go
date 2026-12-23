@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule}.
 type DowntimeSchedule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -77,6 +77,8 @@ type DowntimeSchedule interface {
 	RawOverrides() interface{}
 	RecurringSchedule() DowntimeScheduleRecurringScheduleOutputReference
 	RecurringScheduleInput() interface{}
+	RunAs() DowntimeScheduleRunAsList
+	RunAsInput() interface{}
 	Scope() *string
 	SetScope(val *string)
 	ScopeInput() *string
@@ -174,6 +176,7 @@ type DowntimeSchedule interface {
 	PutMonitorIdentifier(value *DowntimeScheduleMonitorIdentifier)
 	PutOneTimeSchedule(value *DowntimeScheduleOneTimeSchedule)
 	PutRecurringSchedule(value *DowntimeScheduleRecurringSchedule)
+	PutRunAs(value interface{})
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -198,6 +201,7 @@ type DowntimeSchedule interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetRecurringSchedule()
+	ResetRunAs()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -525,6 +529,26 @@ func (j *jsiiProxy_DowntimeSchedule) RecurringScheduleInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_DowntimeSchedule) RunAs() DowntimeScheduleRunAsList {
+	var returns DowntimeScheduleRunAsList
+	_jsii_.Get(
+		j,
+		"runAs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DowntimeSchedule) RunAsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"runAsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DowntimeSchedule) Scope() *string {
 	var returns *string
 	_jsii_.Get(
@@ -576,7 +600,7 @@ func (j *jsiiProxy_DowntimeSchedule) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource.
 func NewDowntimeSchedule(scope constructs.Construct, id *string, config *DowntimeScheduleConfig) DowntimeSchedule {
 	_init_.Initialize()
 
@@ -594,7 +618,7 @@ func NewDowntimeSchedule(scope constructs.Construct, id *string, config *Downtim
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource.
 func NewDowntimeSchedule_Override(d DowntimeSchedule, scope constructs.Construct, id *string, config *DowntimeScheduleConfig) {
 	_init_.Initialize()
 
@@ -1168,6 +1192,17 @@ func (d *jsiiProxy_DowntimeSchedule) PutRecurringSchedule(value *DowntimeSchedul
 	)
 }
 
+func (d *jsiiProxy_DowntimeSchedule) PutRunAs(value interface{}) {
+	if err := d.validatePutRunAsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putRunAs",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DowntimeSchedule) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := d.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1247,6 +1282,14 @@ func (d *jsiiProxy_DowntimeSchedule) ResetRecurringSchedule() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetRecurringSchedule",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DowntimeSchedule) ResetRunAs() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetRunAs",
 		nil, // no parameters
 	)
 }

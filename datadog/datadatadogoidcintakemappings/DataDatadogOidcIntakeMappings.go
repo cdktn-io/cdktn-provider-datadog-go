@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}.
 type DataDatadogOidcIntakeMappings interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -291,7 +291,7 @@ func (j *jsiiProxy_DataDatadogOidcIntakeMappings) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source.
 func NewDataDatadogOidcIntakeMappings(scope constructs.Construct, id *string, config *DataDatadogOidcIntakeMappingsConfig) DataDatadogOidcIntakeMappings {
 	_init_.Initialize()
 
@@ -309,7 +309,7 @@ func NewDataDatadogOidcIntakeMappings(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source.
 func NewDataDatadogOidcIntakeMappings_Override(d DataDatadogOidcIntakeMappings, scope constructs.Construct, id *string, config *DataDatadogOidcIntakeMappingsConfig) {
 	_init_.Initialize()
 

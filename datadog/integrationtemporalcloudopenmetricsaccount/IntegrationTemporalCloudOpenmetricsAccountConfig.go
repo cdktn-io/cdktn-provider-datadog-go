@@ -24,15 +24,15 @@ type IntegrationTemporalCloudOpenmetricsAccountConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Authentication configured on the Temporal Cloud OpenMetrics integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
 	Authentication *IntegrationTemporalCloudOpenmetricsAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the Temporal Cloud OpenMetrics integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the Temporal Cloud OpenMetrics integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
 	Settings *IntegrationTemporalCloudOpenmetricsAccountSettings `field:"required" json:"settings" yaml:"settings"`
 }
 

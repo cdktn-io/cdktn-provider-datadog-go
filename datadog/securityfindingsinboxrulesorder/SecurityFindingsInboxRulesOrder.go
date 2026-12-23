@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order}.
 type SecurityFindingsInboxRulesOrder interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -407,7 +407,7 @@ func (j *jsiiProxy_SecurityFindingsInboxRulesOrder) TerraformResourceType() *str
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order} Resource.
 func NewSecurityFindingsInboxRulesOrder(scope constructs.Construct, id *string, config *SecurityFindingsInboxRulesOrderConfig) SecurityFindingsInboxRulesOrder {
 	_init_.Initialize()
 
@@ -425,7 +425,7 @@ func NewSecurityFindingsInboxRulesOrder(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order} Resource.
 func NewSecurityFindingsInboxRulesOrder_Override(s SecurityFindingsInboxRulesOrder, scope constructs.Construct, id *string, config *SecurityFindingsInboxRulesOrderConfig) {
 	_init_.Initialize()
 

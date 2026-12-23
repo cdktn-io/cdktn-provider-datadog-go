@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetHeatmapDefinitionRequestHistogramRequest struct {
 	// histogram_query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#histogram_query Dashboard#histogram_query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#histogram_query Dashboard#histogram_query}
 	HistogramQuery *DashboardWidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery `field:"required" json:"histogramQuery" yaml:"histogramQuery"`
 	// style block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#style Dashboard#style}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#style Dashboard#style}
 	Style *DashboardWidgetHeatmapDefinitionRequestHistogramRequestStyle `field:"optional" json:"style" yaml:"style"`
 }
 

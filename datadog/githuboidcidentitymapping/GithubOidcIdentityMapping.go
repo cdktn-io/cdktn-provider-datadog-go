@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping}.
 type GithubOidcIdentityMapping interface {
 	cdktn.TerraformResource
 	AccountIdentifier() *string
@@ -419,7 +419,7 @@ func (j *jsiiProxy_GithubOidcIdentityMapping) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource.
 func NewGithubOidcIdentityMapping(scope constructs.Construct, id *string, config *GithubOidcIdentityMappingConfig) GithubOidcIdentityMapping {
 	_init_.Initialize()
 
@@ -437,7 +437,7 @@ func NewGithubOidcIdentityMapping(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource.
 func NewGithubOidcIdentityMapping_Override(g GithubOidcIdentityMapping, scope constructs.Construct, id *string, config *GithubOidcIdentityMappingConfig) {
 	_init_.Initialize()
 

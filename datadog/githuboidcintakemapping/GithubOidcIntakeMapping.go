@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping}.
 type GithubOidcIntakeMapping interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -385,7 +385,7 @@ func (j *jsiiProxy_GithubOidcIntakeMapping) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping} Resource.
 func NewGithubOidcIntakeMapping(scope constructs.Construct, id *string, config *GithubOidcIntakeMappingConfig) GithubOidcIntakeMapping {
 	_init_.Initialize()
 
@@ -403,7 +403,7 @@ func NewGithubOidcIntakeMapping(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping} Resource.
 func NewGithubOidcIntakeMapping_Override(g GithubOidcIntakeMapping, scope constructs.Construct, id *string, config *GithubOidcIntakeMappingConfig) {
 	_init_.Initialize()
 

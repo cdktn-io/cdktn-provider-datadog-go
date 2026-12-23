@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}.
 type StatusPageEmailAccessPolicy interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -441,7 +441,7 @@ func (j *jsiiProxy_StatusPageEmailAccessPolicy) TerraformResourceType() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource.
 func NewStatusPageEmailAccessPolicy(scope constructs.Construct, id *string, config *StatusPageEmailAccessPolicyConfig) StatusPageEmailAccessPolicy {
 	_init_.Initialize()
 
@@ -459,7 +459,7 @@ func NewStatusPageEmailAccessPolicy(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource.
 func NewStatusPageEmailAccessPolicy_Override(s StatusPageEmailAccessPolicy, scope constructs.Construct, id *string, config *StatusPageEmailAccessPolicyConfig) {
 	_init_.Initialize()
 

@@ -7,11 +7,11 @@ package observabilitypipeline
 type ObservabilityPipelineConfigDestinationAmazonS3Compression struct {
 	// Compression algorithm. One of `gzip` or `zstd`. Valid values are `gzip`, `zstd`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
 	Algorithm *string `field:"required" json:"algorithm" yaml:"algorithm"`
 	// Compression level. Applies to `gzip` (1-9) and `zstd` (1-21).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
 	Level *float64 `field:"required" json:"level" yaml:"level"`
 }
 

@@ -7,7 +7,7 @@ package integrationclaudecomplianceaccount
 type IntegrationClaudeComplianceAccountAuthentication struct {
 	// The bearer token authentication method configured on the account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_claude_compliance_account#claude_compliance_integration_account_bearer_token_auth IntegrationClaudeComplianceAccount#claude_compliance_integration_account_bearer_token_auth}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#claude_compliance_integration_account_bearer_token_auth IntegrationClaudeComplianceAccount#claude_compliance_integration_account_bearer_token_auth}
 	ClaudeComplianceIntegrationAccountBearerTokenAuth *IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrationAccountBearerTokenAuth `field:"optional" json:"claudeComplianceIntegrationAccountBearerTokenAuth" yaml:"claudeComplianceIntegrationAccountBearerTokenAuth"`
 }
 

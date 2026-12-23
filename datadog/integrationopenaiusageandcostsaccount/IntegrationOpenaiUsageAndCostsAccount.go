@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account}.
 type IntegrationOpenaiUsageAndCostsAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationOpenaiUsageAndCostsAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationOpenaiUsageAndCostsAccount) TerraformResourceType(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account} Resource.
 func NewIntegrationOpenaiUsageAndCostsAccount(scope constructs.Construct, id *string, config *IntegrationOpenaiUsageAndCostsAccountConfig) IntegrationOpenaiUsageAndCostsAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationOpenaiUsageAndCostsAccount(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_usage_and_costs_account datadog_integration_openai_usage_and_costs_account} Resource.
 func NewIntegrationOpenaiUsageAndCostsAccount_Override(i IntegrationOpenaiUsageAndCostsAccount, scope constructs.Construct, id *string, config *IntegrationOpenaiUsageAndCostsAccountConfig) {
 	_init_.Initialize()
 

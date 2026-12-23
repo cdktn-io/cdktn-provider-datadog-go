@@ -99,6 +99,10 @@ func (d *jsiiProxy_DowntimeSchedule) validatePutRecurringScheduleParameters(valu
 	return nil
 }
 
+func (d *jsiiProxy_DowntimeSchedule) validatePutRunAsParameters(value interface{}) error {
+	return nil
+}
+
 func (d *jsiiProxy_DowntimeSchedule) validateRegisterProviderFeatureUsageParameters(feature cdktn.ProviderFeature) error {
 	return nil
 }

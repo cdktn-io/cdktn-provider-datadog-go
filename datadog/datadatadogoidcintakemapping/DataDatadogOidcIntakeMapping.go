@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping}.
 type DataDatadogOidcIntakeMapping interface {
 	cdktn.TerraformDataSource
 	Capabilities() *[]*string
@@ -25,6 +25,8 @@ type DataDatadogOidcIntakeMapping interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CreatedAt() *string
+	CreatedBy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -60,6 +62,8 @@ type DataDatadogOidcIntakeMapping interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	UpdatedAt() *string
+	UpdatedBy() *string
 	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
 	// Experimental.
 	AddDependsOn(dependency cdktn.ITerraformDependable)
@@ -180,6 +184,26 @@ func (j *jsiiProxy_DataDatadogOidcIntakeMapping) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMapping) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMapping) CreatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdBy",
 		&returns,
 	)
 	return returns
@@ -335,8 +359,28 @@ func (j *jsiiProxy_DataDatadogOidcIntakeMapping) TerraformResourceType() *string
 	return returns
 }
 
+func (j *jsiiProxy_DataDatadogOidcIntakeMapping) UpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedAt",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping} Data Source.
+func (j *jsiiProxy_DataDatadogOidcIntakeMapping) UpdatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedBy",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping} Data Source.
 func NewDataDatadogOidcIntakeMapping(scope constructs.Construct, id *string, config *DataDatadogOidcIntakeMappingConfig) DataDatadogOidcIntakeMapping {
 	_init_.Initialize()
 
@@ -354,7 +398,7 @@ func NewDataDatadogOidcIntakeMapping(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping} Data Source.
 func NewDataDatadogOidcIntakeMapping_Override(d DataDatadogOidcIntakeMapping, scope constructs.Construct, id *string, config *DataDatadogOidcIntakeMappingConfig) {
 	_init_.Initialize()
 

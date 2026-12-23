@@ -26,7 +26,7 @@ type SamlIdpMetadataConfig struct {
 	//
 	// A leading UTF-8 byte order mark (BOM) is stripped automatically before upload.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata#idp_metadata SamlIdpMetadata#idp_metadata}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/saml_idp_metadata#idp_metadata SamlIdpMetadata#idp_metadata}
 	IdpMetadata *string `field:"required" json:"idpMetadata" yaml:"idpMetadata"`
 }
 

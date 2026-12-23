@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/tag_rule datadog_tag_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_rule datadog_tag_rule}.
 type TagRule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -674,7 +674,7 @@ func (j *jsiiProxy_TagRule) Version() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/tag_rule datadog_tag_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_rule datadog_tag_rule} Resource.
 func NewTagRule(scope constructs.Construct, id *string, config *TagRuleConfig) TagRule {
 	_init_.Initialize()
 
@@ -692,7 +692,7 @@ func NewTagRule(scope constructs.Construct, id *string, config *TagRuleConfig) T
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/tag_rule datadog_tag_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_rule datadog_tag_rule} Resource.
 func NewTagRule_Override(t TagRule, scope constructs.Construct, id *string, config *TagRuleConfig) {
 	_init_.Initialize()
 

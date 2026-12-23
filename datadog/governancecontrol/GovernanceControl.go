@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/governance_control datadog_governance_control}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control datadog_governance_control}.
 type GovernanceControl interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -491,7 +491,7 @@ func (j *jsiiProxy_GovernanceControl) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/governance_control datadog_governance_control} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control datadog_governance_control} Resource.
 func NewGovernanceControl(scope constructs.Construct, id *string, config *GovernanceControlConfig) GovernanceControl {
 	_init_.Initialize()
 
@@ -509,7 +509,7 @@ func NewGovernanceControl(scope constructs.Construct, id *string, config *Govern
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/governance_control datadog_governance_control} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control datadog_governance_control} Resource.
 func NewGovernanceControl_Override(g GovernanceControl, scope constructs.Construct, id *string, config *GovernanceControlConfig) {
 	_init_.Initialize()
 

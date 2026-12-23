@@ -7,21 +7,21 @@ package powerpackv2
 type PowerpackV2WidgetListStreamDefinitionRequest struct {
 	// columns block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#columns PowerpackV2#columns}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#columns PowerpackV2#columns}
 	Columns interface{} `field:"required" json:"columns" yaml:"columns"`
 	// query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#query PowerpackV2#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#query PowerpackV2#query}
 	Query *PowerpackV2WidgetListStreamDefinitionRequestQuery `field:"required" json:"query" yaml:"query"`
 	// Widget response format. Valid values are `event_list`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#response_format PowerpackV2#response_format}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#response_format PowerpackV2#response_format}
 	ResponseFormat *string `field:"required" json:"responseFormat" yaml:"responseFormat"`
 	// This field has no effect and is not sent to the Datadog API.
 	//
 	// **Deprecated.** This field has no effect and will be removed in a future release.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#description PowerpackV2#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#description PowerpackV2#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 }
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}.
 type AiGatewayGovernance interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -432,7 +432,7 @@ func (j *jsiiProxy_AiGatewayGovernance) ZdrModeInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource.
 func NewAiGatewayGovernance(scope constructs.Construct, id *string, config *AiGatewayGovernanceConfig) AiGatewayGovernance {
 	_init_.Initialize()
 
@@ -450,7 +450,7 @@ func NewAiGatewayGovernance(scope constructs.Construct, id *string, config *AiGa
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource.
 func NewAiGatewayGovernance_Override(a AiGatewayGovernance, scope constructs.Construct, id *string, config *AiGatewayGovernanceConfig) {
 	_init_.Initialize()
 

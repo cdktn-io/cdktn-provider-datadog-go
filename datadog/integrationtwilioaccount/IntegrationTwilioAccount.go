@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_twilio_account datadog_integration_twilio_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_twilio_account datadog_integration_twilio_account}.
 type IntegrationTwilioAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationTwilioAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationTwilioAccount) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_twilio_account datadog_integration_twilio_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_twilio_account datadog_integration_twilio_account} Resource.
 func NewIntegrationTwilioAccount(scope constructs.Construct, id *string, config *IntegrationTwilioAccountConfig) IntegrationTwilioAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationTwilioAccount(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_twilio_account datadog_integration_twilio_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_twilio_account datadog_integration_twilio_account} Resource.
 func NewIntegrationTwilioAccount_Override(i IntegrationTwilioAccount, scope constructs.Construct, id *string, config *IntegrationTwilioAccountConfig) {
 	_init_.Initialize()
 

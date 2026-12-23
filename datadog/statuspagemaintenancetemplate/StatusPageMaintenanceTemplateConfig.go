@@ -24,31 +24,31 @@ type StatusPageMaintenanceTemplateConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The name of the maintenance template.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#name StatusPageMaintenanceTemplate#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#name StatusPageMaintenanceTemplate#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// The ID of the status page this maintenance template belongs to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#page_id StatusPageMaintenanceTemplate#page_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#page_id StatusPageMaintenanceTemplate#page_id}
 	PageId *string `field:"required" json:"pageId" yaml:"pageId"`
 	// The pre-filled description shown once the maintenance is completed.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#completed_description StatusPageMaintenanceTemplate#completed_description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#completed_description StatusPageMaintenanceTemplate#completed_description}
 	CompletedDescription *string `field:"optional" json:"completedDescription" yaml:"completedDescription"`
 	// The IDs of the components affected by a maintenance created from this template.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#component_ids StatusPageMaintenanceTemplate#component_ids}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#component_ids StatusPageMaintenanceTemplate#component_ids}
 	ComponentIds *[]*string `field:"optional" json:"componentIds" yaml:"componentIds"`
 	// The pre-filled description shown while the maintenance is in progress.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#in_progress_description StatusPageMaintenanceTemplate#in_progress_description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#in_progress_description StatusPageMaintenanceTemplate#in_progress_description}
 	InProgressDescription *string `field:"optional" json:"inProgressDescription" yaml:"inProgressDescription"`
 	// The title used for a maintenance created from this template.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#maintenance_title StatusPageMaintenanceTemplate#maintenance_title}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#maintenance_title StatusPageMaintenanceTemplate#maintenance_title}
 	MaintenanceTitle *string `field:"optional" json:"maintenanceTitle" yaml:"maintenanceTitle"`
 	// The pre-filled description shown while the maintenance is scheduled.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template#scheduled_description StatusPageMaintenanceTemplate#scheduled_description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template#scheduled_description StatusPageMaintenanceTemplate#scheduled_description}
 	ScheduledDescription *string `field:"optional" json:"scheduledDescription" yaml:"scheduledDescription"`
 }
 

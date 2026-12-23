@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account}.
 type IntegrationOpenaiAuditLogsAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationOpenaiAuditLogsAccountAuthenticationOutputReference
@@ -430,7 +430,7 @@ func (j *jsiiProxy_IntegrationOpenaiAuditLogsAccount) TerraformResourceType() *s
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account} Resource.
 func NewIntegrationOpenaiAuditLogsAccount(scope constructs.Construct, id *string, config *IntegrationOpenaiAuditLogsAccountConfig) IntegrationOpenaiAuditLogsAccount {
 	_init_.Initialize()
 
@@ -448,7 +448,7 @@ func NewIntegrationOpenaiAuditLogsAccount(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account} Resource.
 func NewIntegrationOpenaiAuditLogsAccount_Override(i IntegrationOpenaiAuditLogsAccount, scope constructs.Construct, id *string, config *IntegrationOpenaiAuditLogsAccountConfig) {
 	_init_.Initialize()
 

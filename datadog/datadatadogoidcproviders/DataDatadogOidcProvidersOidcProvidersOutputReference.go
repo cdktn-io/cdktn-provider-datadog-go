@@ -24,6 +24,8 @@ type DataDatadogOidcProvidersOidcProvidersOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	CreatedAt() *string
+	CreatedBy() *string
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -50,6 +52,8 @@ type DataDatadogOidcProvidersOidcProvidersOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	UpdatedAt() *string
+	UpdatedBy() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -114,6 +118,26 @@ func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) Complex
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) CreatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdBy",
 		&returns,
 	)
 	return returns
@@ -254,6 +278,26 @@ func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) Terrafo
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) UpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcProvidersOidcProvidersOutputReference) UpdatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedBy",
 		&returns,
 	)
 	return returns

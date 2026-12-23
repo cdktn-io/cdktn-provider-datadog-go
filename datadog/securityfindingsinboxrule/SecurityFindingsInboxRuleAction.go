@@ -7,7 +7,7 @@ package securityfindingsinboxrule
 type SecurityFindingsInboxRuleAction struct {
 	// An optional description providing more context for the rule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule#description SecurityFindingsInboxRule#description}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule#description SecurityFindingsInboxRule#description}
 	Description *string `field:"optional" json:"description" yaml:"description"`
 }
 

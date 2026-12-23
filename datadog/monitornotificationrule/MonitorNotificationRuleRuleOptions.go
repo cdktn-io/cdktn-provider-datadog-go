@@ -9,7 +9,7 @@ type MonitorNotificationRuleRuleOptions struct {
 	//
 	// When `true`, follow-up notifications for the same monitor alert are posted in Slack as replies to the first notification. Cannot be `true` when `bundle_config` is set.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#is_threaded MonitorNotificationRule#is_threaded}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#is_threaded MonitorNotificationRule#is_threaded}
 	IsThreaded interface{} `field:"required" json:"isThreaded" yaml:"isThreaded"`
 }
 

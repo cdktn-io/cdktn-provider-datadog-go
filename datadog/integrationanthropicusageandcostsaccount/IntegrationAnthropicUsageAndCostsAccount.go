@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account}.
 type IntegrationAnthropicUsageAndCostsAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationAnthropicUsageAndCostsAccountAuthenticationOutputReference
@@ -431,7 +431,7 @@ func (j *jsiiProxy_IntegrationAnthropicUsageAndCostsAccount) TerraformResourceTy
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account} Resource.
 func NewIntegrationAnthropicUsageAndCostsAccount(scope constructs.Construct, id *string, config *IntegrationAnthropicUsageAndCostsAccountConfig) IntegrationAnthropicUsageAndCostsAccount {
 	_init_.Initialize()
 
@@ -449,7 +449,7 @@ func NewIntegrationAnthropicUsageAndCostsAccount(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_anthropic_usage_and_costs_account datadog_integration_anthropic_usage_and_costs_account} Resource.
 func NewIntegrationAnthropicUsageAndCostsAccount_Override(i IntegrationAnthropicUsageAndCostsAccount, scope constructs.Construct, id *string, config *IntegrationAnthropicUsageAndCostsAccountConfig) {
 	_init_.Initialize()
 

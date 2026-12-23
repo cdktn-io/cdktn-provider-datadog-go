@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}.
 type OidcIdentityMapping interface {
 	cdktn.TerraformResource
 	AccountIdentifier() *string
@@ -33,6 +33,8 @@ type OidcIdentityMapping interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CreatedAt() *string
+	CreatedBy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -295,6 +297,26 @@ func (j *jsiiProxy_OidcIdentityMapping) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_OidcIdentityMapping) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OidcIdentityMapping) CreatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdBy",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OidcIdentityMapping) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -466,7 +488,7 @@ func (j *jsiiProxy_OidcIdentityMapping) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource.
 func NewOidcIdentityMapping(scope constructs.Construct, id *string, config *OidcIdentityMappingConfig) OidcIdentityMapping {
 	_init_.Initialize()
 
@@ -484,7 +506,7 @@ func NewOidcIdentityMapping(scope constructs.Construct, id *string, config *Oidc
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource.
 func NewOidcIdentityMapping_Override(o OidcIdentityMapping, scope constructs.Construct, id *string, config *OidcIdentityMappingConfig) {
 	_init_.Initialize()
 

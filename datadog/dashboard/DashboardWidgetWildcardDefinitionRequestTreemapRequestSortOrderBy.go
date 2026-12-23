@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetWildcardDefinitionRequestTreemapRequestSortOrderBy struct {
 	// formula_sort block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#formula_sort Dashboard#formula_sort}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#formula_sort Dashboard#formula_sort}
 	FormulaSort *DashboardWidgetWildcardDefinitionRequestTreemapRequestSortOrderByFormulaSort `field:"optional" json:"formulaSort" yaml:"formulaSort"`
 	// group_sort block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#group_sort Dashboard#group_sort}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#group_sort Dashboard#group_sort}
 	GroupSort *DashboardWidgetWildcardDefinitionRequestTreemapRequestSortOrderByGroupSort `field:"optional" json:"groupSort" yaml:"groupSort"`
 }
 

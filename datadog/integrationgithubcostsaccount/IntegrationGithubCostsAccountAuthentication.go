@@ -7,7 +7,7 @@ package integrationgithubcostsaccount
 type IntegrationGithubCostsAccountAuthentication struct {
 	// The bearer token authentication method configured on the account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
 	GitHubCostsIntegrationAccountBearerTokenAuth *IntegrationGithubCostsAccountAuthenticationGitHubCostsIntegrationAccountBearerTokenAuth `field:"optional" json:"gitHubCostsIntegrationAccountBearerTokenAuth" yaml:"gitHubCostsIntegrationAccountBearerTokenAuth"`
 }
 

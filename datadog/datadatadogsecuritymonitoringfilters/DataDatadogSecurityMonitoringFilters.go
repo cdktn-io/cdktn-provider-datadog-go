@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters}.
 type DataDatadogSecurityMonitoringFilters interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -315,7 +315,7 @@ func (j *jsiiProxy_DataDatadogSecurityMonitoringFilters) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters} Data Source.
 func NewDataDatadogSecurityMonitoringFilters(scope constructs.Construct, id *string, config *DataDatadogSecurityMonitoringFiltersConfig) DataDatadogSecurityMonitoringFilters {
 	_init_.Initialize()
 
@@ -333,7 +333,7 @@ func NewDataDatadogSecurityMonitoringFilters(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/security_monitoring_filters datadog_security_monitoring_filters} Data Source.
 func NewDataDatadogSecurityMonitoringFilters_Override(d DataDatadogSecurityMonitoringFilters, scope constructs.Construct, id *string, config *DataDatadogSecurityMonitoringFiltersConfig) {
 	_init_.Initialize()
 

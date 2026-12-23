@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping}.
 type AwsWifIdentityMapping interface {
 	cdktn.TerraformResource
 	AccountIdentifier() *string
@@ -418,7 +418,7 @@ func (j *jsiiProxy_AwsWifIdentityMapping) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping} Resource.
 func NewAwsWifIdentityMapping(scope constructs.Construct, id *string, config *AwsWifIdentityMappingConfig) AwsWifIdentityMapping {
 	_init_.Initialize()
 
@@ -436,7 +436,7 @@ func NewAwsWifIdentityMapping(scope constructs.Construct, id *string, config *Aw
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_identity_mapping datadog_aws_wif_identity_mapping} Resource.
 func NewAwsWifIdentityMapping_Override(a AwsWifIdentityMapping, scope constructs.Construct, id *string, config *AwsWifIdentityMappingConfig) {
 	_init_.Initialize()
 

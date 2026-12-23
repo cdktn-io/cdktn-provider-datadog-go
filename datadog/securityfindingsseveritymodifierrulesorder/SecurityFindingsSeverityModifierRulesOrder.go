@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order}.
 type SecurityFindingsSeverityModifierRulesOrder interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -407,7 +407,7 @@ func (j *jsiiProxy_SecurityFindingsSeverityModifierRulesOrder) TerraformResource
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order} Resource.
 func NewSecurityFindingsSeverityModifierRulesOrder(scope constructs.Construct, id *string, config *SecurityFindingsSeverityModifierRulesOrderConfig) SecurityFindingsSeverityModifierRulesOrder {
 	_init_.Initialize()
 
@@ -425,7 +425,7 @@ func NewSecurityFindingsSeverityModifierRulesOrder(scope constructs.Construct, i
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rules_order datadog_security_findings_severity_modifier_rules_order} Resource.
 func NewSecurityFindingsSeverityModifierRulesOrder_Override(s SecurityFindingsSeverityModifierRulesOrder, scope constructs.Construct, id *string, config *SecurityFindingsSeverityModifierRulesOrderConfig) {
 	_init_.Initialize()
 

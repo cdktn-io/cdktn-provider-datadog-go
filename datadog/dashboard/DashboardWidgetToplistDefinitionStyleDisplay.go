@@ -7,15 +7,15 @@ package dashboard
 type DashboardWidgetToplistDefinitionStyleDisplay struct {
 	// flat block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#flat Dashboard#flat}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#flat Dashboard#flat}
 	Flat *DashboardWidgetToplistDefinitionStyleDisplayFlat `field:"optional" json:"flat" yaml:"flat"`
 	// stacked block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#stacked Dashboard#stacked}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#stacked Dashboard#stacked}
 	Stacked *DashboardWidgetToplistDefinitionStyleDisplayStacked `field:"optional" json:"stacked" yaml:"stacked"`
 	// Legacy display type for the widget. Valid values are `stacked`, `flat`. **Deprecated.** Use the `stacked` or `flat` block instead.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#type Dashboard#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#type Dashboard#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

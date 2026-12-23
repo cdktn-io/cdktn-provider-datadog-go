@@ -9,11 +9,11 @@ type ActionConnectionExternalSecretsManager struct {
 	//
 	// String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#connection_id ActionConnection#connection_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#connection_id ActionConnection#connection_id}
 	ConnectionId *string `field:"required" json:"connectionId" yaml:"connectionId"`
 	// AWS region containing the secrets. String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#region ActionConnection#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#region ActionConnection#region}
 	Region *string `field:"required" json:"region" yaml:"region"`
 }
 

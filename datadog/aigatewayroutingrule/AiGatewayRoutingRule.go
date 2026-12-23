@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule}.
 type AiGatewayRoutingRule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -418,7 +418,7 @@ func (j *jsiiProxy_AiGatewayRoutingRule) TiersInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule} Resource.
 func NewAiGatewayRoutingRule(scope constructs.Construct, id *string, config *AiGatewayRoutingRuleConfig) AiGatewayRoutingRule {
 	_init_.Initialize()
 
@@ -436,7 +436,7 @@ func NewAiGatewayRoutingRule(scope constructs.Construct, id *string, config *AiG
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule} Resource.
 func NewAiGatewayRoutingRule_Override(a AiGatewayRoutingRule, scope constructs.Construct, id *string, config *AiGatewayRoutingRuleConfig) {
 	_init_.Initialize()
 

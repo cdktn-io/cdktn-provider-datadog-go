@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account}.
 type IntegrationOpenaiModelInferenceAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationOpenaiModelInferenceAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationOpenaiModelInferenceAccount) TerraformResourceType
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account} Resource.
 func NewIntegrationOpenaiModelInferenceAccount(scope constructs.Construct, id *string, config *IntegrationOpenaiModelInferenceAccountConfig) IntegrationOpenaiModelInferenceAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationOpenaiModelInferenceAccount(scope constructs.Construct, id *s
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_model_inference_account datadog_integration_openai_model_inference_account} Resource.
 func NewIntegrationOpenaiModelInferenceAccount_Override(i IntegrationOpenaiModelInferenceAccount, scope constructs.Construct, id *string, config *IntegrationOpenaiModelInferenceAccountConfig) {
 	_init_.Initialize()
 

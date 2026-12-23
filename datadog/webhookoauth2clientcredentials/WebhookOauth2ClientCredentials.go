@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials}.
 type WebhookOauth2ClientCredentials interface {
 	cdktn.TerraformResource
 	AccessTokenUrl() *string
@@ -501,7 +501,7 @@ func (j *jsiiProxy_WebhookOauth2ClientCredentials) TerraformResourceType() *stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials} Resource.
 func NewWebhookOauth2ClientCredentials(scope constructs.Construct, id *string, config *WebhookOauth2ClientCredentialsConfig) WebhookOauth2ClientCredentials {
 	_init_.Initialize()
 
@@ -519,7 +519,7 @@ func NewWebhookOauth2ClientCredentials(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/webhook_oauth2_client_credentials datadog_webhook_oauth2_client_credentials} Resource.
 func NewWebhookOauth2ClientCredentials_Override(w WebhookOauth2ClientCredentials, scope constructs.Construct, id *string, config *WebhookOauth2ClientCredentialsConfig) {
 	_init_.Initialize()
 

@@ -7,7 +7,7 @@ package rumoperation
 type RumOperationStepsNodes struct {
 	// RUM event search query.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#query RumOperation#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation#query RumOperation#query}
 	Query *string `field:"required" json:"query" yaml:"query"`
 }
 

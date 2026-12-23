@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetBarChartDefinitionStyleDisplayStacked struct {
 	// Legend display behavior for stacked bars. Valid values are `automatic`, `inline`, `none`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#legend Dashboard#legend}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#legend Dashboard#legend}
 	Legend *string `field:"optional" json:"legend" yaml:"legend"`
 }
 

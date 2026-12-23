@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override}.
 type AiGatewayDataCaptureOverride interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -538,7 +538,7 @@ func (j *jsiiProxy_AiGatewayDataCaptureOverride) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource.
 func NewAiGatewayDataCaptureOverride(scope constructs.Construct, id *string, config *AiGatewayDataCaptureOverrideConfig) AiGatewayDataCaptureOverride {
 	_init_.Initialize()
 
@@ -556,7 +556,7 @@ func NewAiGatewayDataCaptureOverride(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource.
 func NewAiGatewayDataCaptureOverride_Override(a AiGatewayDataCaptureOverride, scope constructs.Construct, id *string, config *AiGatewayDataCaptureOverrideConfig) {
 	_init_.Initialize()
 

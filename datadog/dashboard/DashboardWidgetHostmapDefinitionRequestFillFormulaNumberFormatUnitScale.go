@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetHostmapDefinitionRequestFillFormulaNumberFormatUnitScale struct {
 	// The name of the unit.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#unit_name Dashboard#unit_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#unit_name Dashboard#unit_name}
 	UnitName *string `field:"required" json:"unitName" yaml:"unitName"`
 }
 

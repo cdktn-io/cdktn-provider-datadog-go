@@ -95,6 +95,10 @@ func (m *jsiiProxy_MonitorNotificationRule) validatePutConditionalRecipientsPara
 	return nil
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) validatePutDynamicRecipientsParameters(value *MonitorNotificationRuleDynamicRecipients) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) validatePutFilterParameters(value *MonitorNotificationRuleFilter) error {
 	return nil
 }

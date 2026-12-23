@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/spans_metric datadog_spans_metric}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric datadog_spans_metric}.
 type SpansMetric interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -456,7 +456,7 @@ func (j *jsiiProxy_SpansMetric) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/spans_metric datadog_spans_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric datadog_spans_metric} Resource.
 func NewSpansMetric(scope constructs.Construct, id *string, config *SpansMetricConfig) SpansMetric {
 	_init_.Initialize()
 
@@ -474,7 +474,7 @@ func NewSpansMetric(scope constructs.Construct, id *string, config *SpansMetricC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/spans_metric datadog_spans_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric datadog_spans_metric} Resource.
 func NewSpansMetric_Override(s SpansMetric, scope constructs.Construct, id *string, config *SpansMetricConfig) {
 	_init_.Initialize()
 

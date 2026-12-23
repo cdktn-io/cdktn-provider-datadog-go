@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/metrics datadog_metrics}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics datadog_metrics}.
 type DataDatadogMetrics interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -314,7 +314,7 @@ func (j *jsiiProxy_DataDatadogMetrics) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/metrics datadog_metrics} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics datadog_metrics} Data Source.
 func NewDataDatadogMetrics(scope constructs.Construct, id *string, config *DataDatadogMetricsConfig) DataDatadogMetrics {
 	_init_.Initialize()
 
@@ -332,7 +332,7 @@ func NewDataDatadogMetrics(scope constructs.Construct, id *string, config *DataD
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/metrics datadog_metrics} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics datadog_metrics} Data Source.
 func NewDataDatadogMetrics_Override(d DataDatadogMetrics, scope constructs.Construct, id *string, config *DataDatadogMetricsConfig) {
 	_init_.Initialize()
 

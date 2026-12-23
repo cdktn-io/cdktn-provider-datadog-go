@@ -9,7 +9,7 @@ type IntegrationOpenaiAuditLogsAccountDataflows struct {
 	//
 	// Use them to investigate administrative activity in [Log Management](https://docs.datadoghq.com/logs/) and build detections in [Cloud SIEM](https://docs.datadoghq.com/security/cloud_siem/). Requires audit logging to be enabled in the OpenAI organization. Without it, this dataflow collects no data.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#openai_audit_logs IntegrationOpenaiAuditLogsAccount#openai_audit_logs}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#openai_audit_logs IntegrationOpenaiAuditLogsAccount#openai_audit_logs}
 	OpenaiAuditLogs *IntegrationOpenaiAuditLogsAccountDataflowsOpenaiAuditLogs `field:"required" json:"openaiAuditLogs" yaml:"openaiAuditLogs"`
 }
 

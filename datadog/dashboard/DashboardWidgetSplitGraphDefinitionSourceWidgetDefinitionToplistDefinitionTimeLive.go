@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetSplitGraphDefinitionSourceWidgetDefinitionToplistDefinitionTimeLive struct {
 	// Unit of the time span. Valid values are `minute`, `hour`, `day`, `week`, `month`, `year`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#unit Dashboard#unit}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#unit Dashboard#unit}
 	Unit *string `field:"required" json:"unit" yaml:"unit"`
 	// Value of the time span.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#value Dashboard#value}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#value Dashboard#value}
 	Value *float64 `field:"required" json:"value" yaml:"value"`
 }
 

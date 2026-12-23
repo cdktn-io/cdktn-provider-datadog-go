@@ -25,6 +25,8 @@ type DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	CreatedAt() *string
+	CreatedBy() *string
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -45,6 +47,8 @@ type DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
+	UpdatedAt() *string
+	UpdatedBy() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -119,6 +123,26 @@ func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReferenc
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference) CreatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdBy",
 		&returns,
 	)
 	return returns
@@ -199,6 +223,26 @@ func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReferenc
 	_jsii_.Get(
 		j,
 		"terraformResource",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference) UpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference) UpdatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedBy",
 		&returns,
 	)
 	return returns

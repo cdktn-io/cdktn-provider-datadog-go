@@ -24,7 +24,7 @@ type DataDatadogStatusPagesConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Filter the results to pages with this exact name.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
 	Name *string `field:"optional" json:"name" yaml:"name"`
 }
 

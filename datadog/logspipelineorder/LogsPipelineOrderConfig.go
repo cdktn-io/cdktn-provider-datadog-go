@@ -26,13 +26,13 @@ type LogsPipelineOrderConfig struct {
 	//
 	// It's recommended to use the same value as the resource name. No related field is available in [Logs Pipeline API](https://docs.datadoghq.com/api/v1/logs-pipelines/#get-pipeline-order).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// The pipeline IDs in execution order. Include every pipeline in the organization unless `ignore_unlisted_pipelines` is `true`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
 	Pipelines *[]*string `field:"required" json:"pipelines" yaml:"pipelines"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
 	//
 	// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 	// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -41,7 +41,7 @@ type LogsPipelineOrderConfig struct {
 	//
 	// Each listed ID must be unique and match an existing pipeline. Unlisted pipelines keep their current positions, and pipelines added outside Terraform do not cause drift. For example, if the current order is `[A, X, B]` and you configure `[B, A]`, the result is `[B, X, A]`: pipeline `X` stays second but runs before `A` instead of after it. Leave this setting `false` to manage the full order, including which pipelines run first and last. Defaults to `false`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#ignore_unlisted_pipelines LogsPipelineOrder#ignore_unlisted_pipelines}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/logs_pipeline_order#ignore_unlisted_pipelines LogsPipelineOrder#ignore_unlisted_pipelines}
 	IgnoreUnlistedPipelines interface{} `field:"optional" json:"ignoreUnlistedPipelines" yaml:"ignoreUnlistedPipelines"`
 }
 

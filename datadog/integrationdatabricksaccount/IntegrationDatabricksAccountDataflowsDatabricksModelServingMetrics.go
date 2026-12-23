@@ -7,7 +7,7 @@ package integrationdatabricksaccount
 type IntegrationDatabricksAccountDataflowsDatabricksModelServingMetrics struct {
 	// Whether Datadog collects this data.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
 }
 

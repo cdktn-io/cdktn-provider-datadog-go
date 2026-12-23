@@ -24,19 +24,19 @@ type IntegrationNebiusCloudAccountConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Authentication configured on the Nebius Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account#authentication IntegrationNebiusCloudAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account#authentication IntegrationNebiusCloudAccount#authentication}
 	Authentication *IntegrationNebiusCloudAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the Nebius Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account#name IntegrationNebiusCloudAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account#name IntegrationNebiusCloudAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the Nebius Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account#settings IntegrationNebiusCloudAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account#settings IntegrationNebiusCloudAccount#settings}
 	Settings *IntegrationNebiusCloudAccountSettings `field:"required" json:"settings" yaml:"settings"`
 	// Data Datadog collects from Nebius Cloud, keyed by dataflow id.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account#dataflows IntegrationNebiusCloudAccount#dataflows}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account#dataflows IntegrationNebiusCloudAccount#dataflows}
 	Dataflows *IntegrationNebiusCloudAccountDataflows `field:"optional" json:"dataflows" yaml:"dataflows"`
 }
 

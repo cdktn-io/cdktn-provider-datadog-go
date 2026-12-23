@@ -26,17 +26,17 @@ type StatusPageEmailAccessPolicyConfig struct {
 	//
 	// Deny policies take precedence over allow policies. Valid values are `allow`, `deny`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
 	Effect *string `field:"required" json:"effect" yaml:"effect"`
 	// The ID of the private status page this email access policy belongs to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
 	PageId *string `field:"required" json:"pageId" yaml:"pageId"`
 	// The email address pattern matched by the policy.
 	//
 	// Supports an exact address (`user@example.com`), all addresses in a domain (`@example.com`), or all addresses in subdomains (`@*.example.com`).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
 	Pattern *string `field:"required" json:"pattern" yaml:"pattern"`
 }
 

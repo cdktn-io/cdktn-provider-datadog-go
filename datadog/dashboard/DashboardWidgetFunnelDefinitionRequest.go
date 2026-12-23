@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetFunnelDefinitionRequest struct {
 	// query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#query Dashboard#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#query Dashboard#query}
 	Query *DashboardWidgetFunnelDefinitionRequestQuery `field:"required" json:"query" yaml:"query"`
 }
 

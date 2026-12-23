@@ -7,7 +7,7 @@ package dashboardv2
 type DashboardV2WidgetHostmapDefinitionRequestQuerySort struct {
 	// field block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#field DashboardV2#field}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#field DashboardV2#field}
 	Field interface{} `field:"required" json:"field" yaml:"field"`
 }
 

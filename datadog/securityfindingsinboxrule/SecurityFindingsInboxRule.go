@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule}.
 type SecurityFindingsInboxRule interface {
 	cdktn.TerraformResource
 	Action() SecurityFindingsInboxRuleActionOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_SecurityFindingsInboxRule) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule} Resource.
 func NewSecurityFindingsInboxRule(scope constructs.Construct, id *string, config *SecurityFindingsInboxRuleConfig) SecurityFindingsInboxRule {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewSecurityFindingsInboxRule(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rule datadog_security_findings_inbox_rule} Resource.
 func NewSecurityFindingsInboxRule_Override(s SecurityFindingsInboxRule, scope constructs.Construct, id *string, config *SecurityFindingsInboxRuleConfig) {
 	_init_.Initialize()
 

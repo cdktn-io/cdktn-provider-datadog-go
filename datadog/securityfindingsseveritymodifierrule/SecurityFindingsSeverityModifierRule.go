@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule}.
 type SecurityFindingsSeverityModifierRule interface {
 	cdktn.TerraformResource
 	Action() SecurityFindingsSeverityModifierRuleActionOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_SecurityFindingsSeverityModifierRule) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule} Resource.
 func NewSecurityFindingsSeverityModifierRule(scope constructs.Construct, id *string, config *SecurityFindingsSeverityModifierRuleConfig) SecurityFindingsSeverityModifierRule {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewSecurityFindingsSeverityModifierRule(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule} Resource.
 func NewSecurityFindingsSeverityModifierRule_Override(s SecurityFindingsSeverityModifierRule, scope constructs.Construct, id *string, config *SecurityFindingsSeverityModifierRuleConfig) {
 	_init_.Initialize()
 

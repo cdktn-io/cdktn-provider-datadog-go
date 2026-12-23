@@ -24,15 +24,15 @@ type IntegrationAzureOpenaiAccountConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Authentication configured on the Azure OpenAI integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
 	Authentication *IntegrationAzureOpenaiAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the Azure OpenAI integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the Azure OpenAI integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
 	Settings *IntegrationAzureOpenaiAccountSettings `field:"required" json:"settings" yaml:"settings"`
 }
 

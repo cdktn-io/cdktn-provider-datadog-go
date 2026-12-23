@@ -24,7 +24,7 @@ type DataDatadogIntegrationSlackChannelsConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Slack account name.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
 	AccountName *string `field:"required" json:"accountName" yaml:"accountName"`
 }
 

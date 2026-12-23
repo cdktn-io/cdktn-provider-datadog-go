@@ -7,7 +7,7 @@ package powerpackv2
 type PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinitionRequestHistogramRequestHistogramQuery struct {
 	// metric_query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#metric_query PowerpackV2#metric_query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#metric_query PowerpackV2#metric_query}
 	MetricQuery *PowerpackV2WidgetGroupDefinitionWidgetHeatmapDefinitionRequestHistogramRequestHistogramQueryMetricQuery `field:"required" json:"metricQuery" yaml:"metricQuery"`
 }
 

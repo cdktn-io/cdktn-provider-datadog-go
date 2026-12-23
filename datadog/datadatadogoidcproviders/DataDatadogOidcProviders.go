@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers datadog_oidc_providers}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers datadog_oidc_providers}.
 type DataDatadogOidcProviders interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -291,7 +291,7 @@ func (j *jsiiProxy_DataDatadogOidcProviders) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source.
 func NewDataDatadogOidcProviders(scope constructs.Construct, id *string, config *DataDatadogOidcProvidersConfig) DataDatadogOidcProviders {
 	_init_.Initialize()
 
@@ -309,7 +309,7 @@ func NewDataDatadogOidcProviders(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source.
 func NewDataDatadogOidcProviders_Override(d DataDatadogOidcProviders, scope constructs.Construct, id *string, config *DataDatadogOidcProvidersConfig) {
 	_init_.Initialize()
 

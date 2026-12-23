@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable}.
 type DataDatadogSyntheticsGlobalVariable interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -314,7 +314,7 @@ func (j *jsiiProxy_DataDatadogSyntheticsGlobalVariable) TerraformResourceType() 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable} Data Source.
 func NewDataDatadogSyntheticsGlobalVariable(scope constructs.Construct, id *string, config *DataDatadogSyntheticsGlobalVariableConfig) DataDatadogSyntheticsGlobalVariable {
 	_init_.Initialize()
 
@@ -332,7 +332,7 @@ func NewDataDatadogSyntheticsGlobalVariable(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/synthetics_global_variable datadog_synthetics_global_variable} Data Source.
 func NewDataDatadogSyntheticsGlobalVariable_Override(d DataDatadogSyntheticsGlobalVariable, scope constructs.Construct, id *string, config *DataDatadogSyntheticsGlobalVariableConfig) {
 	_init_.Initialize()
 

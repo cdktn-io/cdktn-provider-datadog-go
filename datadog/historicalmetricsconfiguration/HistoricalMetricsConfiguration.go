@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
 type HistoricalMetricsConfiguration interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -27,6 +27,7 @@ type HistoricalMetricsConfiguration interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CreatedAt() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -233,6 +234,16 @@ func (j *jsiiProxy_HistoricalMetricsConfiguration) Count() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_HistoricalMetricsConfiguration) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_HistoricalMetricsConfiguration) DependsOn() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -384,7 +395,7 @@ func (j *jsiiProxy_HistoricalMetricsConfiguration) TerraformResourceType() *stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration} Resource.
 func NewHistoricalMetricsConfiguration(scope constructs.Construct, id *string, config *HistoricalMetricsConfigurationConfig) HistoricalMetricsConfiguration {
 	_init_.Initialize()
 
@@ -402,7 +413,7 @@ func NewHistoricalMetricsConfiguration(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration} Resource.
 func NewHistoricalMetricsConfiguration_Override(h HistoricalMetricsConfiguration, scope constructs.Construct, id *string, config *HistoricalMetricsConfigurationConfig) {
 	_init_.Initialize()
 

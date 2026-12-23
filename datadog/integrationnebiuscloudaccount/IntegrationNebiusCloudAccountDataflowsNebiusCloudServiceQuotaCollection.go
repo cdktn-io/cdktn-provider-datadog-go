@@ -7,7 +7,7 @@ package integrationnebiuscloudaccount
 type IntegrationNebiusCloudAccountDataflowsNebiusCloudServiceQuotaCollection struct {
 	// Whether Datadog collects this data. Absent when the dataflow has never been configured.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account#enabled IntegrationNebiusCloudAccount#enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account#enabled IntegrationNebiusCloudAccount#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
 }
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/fleet_schedule datadog_fleet_schedule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedule datadog_fleet_schedule}.
 type DataDatadogFleetSchedule interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -424,7 +424,7 @@ func (j *jsiiProxy_DataDatadogFleetSchedule) VersionToLatest() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/fleet_schedule datadog_fleet_schedule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedule datadog_fleet_schedule} Data Source.
 func NewDataDatadogFleetSchedule(scope constructs.Construct, id *string, config *DataDatadogFleetScheduleConfig) DataDatadogFleetSchedule {
 	_init_.Initialize()
 
@@ -442,7 +442,7 @@ func NewDataDatadogFleetSchedule(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/fleet_schedule datadog_fleet_schedule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedule datadog_fleet_schedule} Data Source.
 func NewDataDatadogFleetSchedule_Override(d DataDatadogFleetSchedule, scope constructs.Construct, id *string, config *DataDatadogFleetScheduleConfig) {
 	_init_.Initialize()
 

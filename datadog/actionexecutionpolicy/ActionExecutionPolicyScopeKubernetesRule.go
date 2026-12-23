@@ -7,7 +7,7 @@ package actionexecutionpolicy
 type ActionExecutionPolicyScopeKubernetesRule struct {
 	// The Kubernetes namespaces this rule applies to.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#target_namespaces ActionExecutionPolicy#target_namespaces}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#target_namespaces ActionExecutionPolicy#target_namespaces}
 	TargetNamespaces *[]*string `field:"required" json:"targetNamespaces" yaml:"targetNamespaces"`
 }
 

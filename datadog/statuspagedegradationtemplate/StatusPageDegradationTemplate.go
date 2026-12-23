@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template}.
 type StatusPageDegradationTemplate interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -501,7 +501,7 @@ func (j *jsiiProxy_StatusPageDegradationTemplate) UpdatesInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template} Resource.
 func NewStatusPageDegradationTemplate(scope constructs.Construct, id *string, config *StatusPageDegradationTemplateConfig) StatusPageDegradationTemplate {
 	_init_.Initialize()
 
@@ -519,7 +519,7 @@ func NewStatusPageDegradationTemplate(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template} Resource.
 func NewStatusPageDegradationTemplate_Override(s StatusPageDegradationTemplate, scope constructs.Construct, id *string, config *StatusPageDegradationTemplateConfig) {
 	_init_.Initialize()
 

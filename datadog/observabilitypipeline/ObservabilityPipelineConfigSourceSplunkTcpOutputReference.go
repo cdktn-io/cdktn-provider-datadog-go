@@ -46,7 +46,7 @@ type ObservabilityPipelineConfigSourceSplunkTcpOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	Tls() ObservabilityPipelineConfigSourceSocketTlsList
+	Tls() ObservabilityPipelineConfigSourceSplunkHecTlsList
 	TlsInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
@@ -201,8 +201,8 @@ func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Te
 	return returns
 }
 
-func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Tls() ObservabilityPipelineConfigSourceSocketTlsList {
-	var returns ObservabilityPipelineConfigSourceSocketTlsList
+func (j *jsiiProxy_ObservabilityPipelineConfigSourceSplunkTcpOutputReference) Tls() ObservabilityPipelineConfigSourceSplunkHecTlsList {
+	var returns ObservabilityPipelineConfigSourceSplunkHecTlsList
 	_jsii_.Get(
 		j,
 		"tls",

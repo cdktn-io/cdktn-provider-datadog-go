@@ -7,7 +7,7 @@ package integrationopenaicodexaccount
 type IntegrationOpenaiCodexAccountDataflowsOpenaiCodexTurnMetrics struct {
 	// Whether Datadog collects this data.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_codex_account#enabled IntegrationOpenaiCodexAccount#enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_codex_account#enabled IntegrationOpenaiCodexAccount#enabled}
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
 }
 

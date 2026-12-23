@@ -24,19 +24,19 @@ type IntegrationElasticCloudAccountConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Authentication configured on the Elastic Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#authentication IntegrationElasticCloudAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account#authentication IntegrationElasticCloudAccount#authentication}
 	Authentication *IntegrationElasticCloudAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the Elastic Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#name IntegrationElasticCloudAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account#name IntegrationElasticCloudAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the Elastic Cloud integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#settings IntegrationElasticCloudAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account#settings IntegrationElasticCloudAccount#settings}
 	Settings *IntegrationElasticCloudAccountSettings `field:"required" json:"settings" yaml:"settings"`
 	// Data Datadog collects from Elastic Cloud, keyed by dataflow id.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#dataflows IntegrationElasticCloudAccount#dataflows}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account#dataflows IntegrationElasticCloudAccount#dataflows}
 	Dataflows *IntegrationElasticCloudAccountDataflows `field:"optional" json:"dataflows" yaml:"dataflows"`
 }
 

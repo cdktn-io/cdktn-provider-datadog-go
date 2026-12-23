@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetFunnelDefinitionRequestQueryStep struct {
 	// The facet of the step.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#facet Dashboard#facet}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#facet Dashboard#facet}
 	Facet *string `field:"required" json:"facet" yaml:"facet"`
 	// The value of the step.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#value Dashboard#value}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#value Dashboard#value}
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

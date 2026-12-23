@@ -24,15 +24,15 @@ type IntegrationGithubCostsAccountConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Authentication configured on the GitHub Costs integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
 	Authentication *IntegrationGithubCostsAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the GitHub Costs integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the GitHub Costs integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
 	Settings *IntegrationGithubCostsAccountSettings `field:"required" json:"settings" yaml:"settings"`
 }
 

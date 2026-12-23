@@ -24,13 +24,13 @@ type SecurityFindingsSeverityModifierRulesOrderConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// A unique identifier for the order resource. This field has no server-side equivalent; Datadog recommends matching the resource name.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rules_order#name SecurityFindingsSeverityModifierRulesOrder#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rules_order#name SecurityFindingsSeverityModifierRulesOrder#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// The ordered list of all severity modifier rule IDs.
 	//
-	// The order of IDs in this attribute defines the evaluation order of the severity modifier rules.
+	// The first ID is evaluated first. Every severity modifier rule must be listed exactly once; the request fails with a `422` error if a rule is missing, unknown, or duplicated, and the order doesn't change.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rules_order#rule_ids SecurityFindingsSeverityModifierRulesOrder#rule_ids}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_severity_modifier_rules_order#rule_ids SecurityFindingsSeverityModifierRulesOrder#rule_ids}
 	RuleIds *[]*string `field:"required" json:"ruleIds" yaml:"ruleIds"`
 }
 

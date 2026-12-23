@@ -7,19 +7,19 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetHostmapDefinitionRequestChildStyle struct {
 	// Maximum value for the fill color scale. Omit to use automatic scaling.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#fill_max Dashboard#fill_max}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#fill_max Dashboard#fill_max}
 	FillMax *float64 `field:"optional" json:"fillMax" yaml:"fillMax"`
 	// Minimum value for the fill color scale. Omit to use automatic scaling.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#fill_min Dashboard#fill_min}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#fill_min Dashboard#fill_min}
 	FillMin *float64 `field:"optional" json:"fillMin" yaml:"fillMin"`
 	// Color palette name or alias.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#palette Dashboard#palette}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#palette Dashboard#palette}
 	Palette *string `field:"optional" json:"palette" yaml:"palette"`
 	// Whether to invert the color palette.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#palette_flip Dashboard#palette_flip}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#palette_flip Dashboard#palette_flip}
 	PaletteFlip interface{} `field:"optional" json:"paletteFlip" yaml:"paletteFlip"`
 }
 

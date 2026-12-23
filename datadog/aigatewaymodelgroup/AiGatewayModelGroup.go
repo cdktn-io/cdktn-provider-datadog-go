@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}.
 type AiGatewayModelGroup interface {
 	cdktn.TerraformResource
 	AllowFastMode() interface{}
@@ -539,7 +539,7 @@ func (j *jsiiProxy_AiGatewayModelGroup) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource.
 func NewAiGatewayModelGroup(scope constructs.Construct, id *string, config *AiGatewayModelGroupConfig) AiGatewayModelGroup {
 	_init_.Initialize()
 
@@ -557,7 +557,7 @@ func NewAiGatewayModelGroup(scope constructs.Construct, id *string, config *AiGa
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource.
 func NewAiGatewayModelGroup_Override(a AiGatewayModelGroup, scope constructs.Construct, id *string, config *AiGatewayModelGroupConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}.
 type IntegrationAzureOpenaiAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationAzureOpenaiAccountAuthenticationOutputReference
@@ -430,7 +430,7 @@ func (j *jsiiProxy_IntegrationAzureOpenaiAccount) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource.
 func NewIntegrationAzureOpenaiAccount(scope constructs.Construct, id *string, config *IntegrationAzureOpenaiAccountConfig) IntegrationAzureOpenaiAccount {
 	_init_.Initialize()
 
@@ -448,7 +448,7 @@ func NewIntegrationAzureOpenaiAccount(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource.
 func NewIntegrationAzureOpenaiAccount_Override(i IntegrationAzureOpenaiAccount, scope constructs.Construct, id *string, config *IntegrationAzureOpenaiAccountConfig) {
 	_init_.Initialize()
 

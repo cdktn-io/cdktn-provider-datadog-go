@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetHostmapDefinitionRequestGroupBy struct {
 	// Column name from the entity table, such as `cloud_provider`, `tags`, or `labels`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#column Dashboard#column}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#column Dashboard#column}
 	Column *string `field:"required" json:"column" yaml:"column"`
 	// Key within the column for nested attribute types, such as `service` within `tags`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#key Dashboard#key}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#key Dashboard#key}
 	Key *string `field:"optional" json:"key" yaml:"key"`
 }
 

@@ -24,15 +24,15 @@ type DataDatadogStatusPageComponentsConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// The ID of the status page whose components to list.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_components#page_id DataDatadogStatusPageComponents#page_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#page_id DataDatadogStatusPageComponents#page_id}
 	PageId *string `field:"required" json:"pageId" yaml:"pageId"`
 	// Filter the results to components with this exact name.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_components#name DataDatadogStatusPageComponents#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#name DataDatadogStatusPageComponents#name}
 	Name *string `field:"optional" json:"name" yaml:"name"`
 	// Filter the results by type (`component` or `group`).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_components#type DataDatadogStatusPageComponents#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#type DataDatadogStatusPageComponents#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

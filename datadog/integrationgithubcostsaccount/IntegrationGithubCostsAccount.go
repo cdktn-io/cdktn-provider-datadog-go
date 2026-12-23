@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}.
 type IntegrationGithubCostsAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationGithubCostsAccountAuthenticationOutputReference
@@ -441,7 +441,7 @@ func (j *jsiiProxy_IntegrationGithubCostsAccount) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource.
 func NewIntegrationGithubCostsAccount(scope constructs.Construct, id *string, config *IntegrationGithubCostsAccountConfig) IntegrationGithubCostsAccount {
 	_init_.Initialize()
 
@@ -459,7 +459,7 @@ func NewIntegrationGithubCostsAccount(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource.
 func NewIntegrationGithubCostsAccount_Override(i IntegrationGithubCostsAccount, scope constructs.Construct, id *string, config *IntegrationGithubCostsAccountConfig) {
 	_init_.Initialize()
 

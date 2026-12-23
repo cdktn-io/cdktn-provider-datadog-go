@@ -24,11 +24,11 @@ type RumOperationJourneyLinkConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// ID of the journey.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link#journey_id RumOperationJourneyLink#journey_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#journey_id RumOperationJourneyLink#journey_id}
 	JourneyId *string `field:"required" json:"journeyId" yaml:"journeyId"`
 	// ID of the RUM operation.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link#operation_id RumOperationJourneyLink#operation_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#operation_id RumOperationJourneyLink#operation_id}
 	OperationId *string `field:"required" json:"operationId" yaml:"operationId"`
 }
 

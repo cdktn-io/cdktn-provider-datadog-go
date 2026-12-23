@@ -7,19 +7,19 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetHostmapDefinitionRequestEnrichmentFormula struct {
 	// Visual dimension driven by the formula. Valid values are `node`, `fill`, `size`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#dimension Dashboard#dimension}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#dimension Dashboard#dimension}
 	Dimension *string `field:"required" json:"dimension" yaml:"dimension"`
 	// String expression built from queries, formulas, and functions.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#formula_expression Dashboard#formula_expression}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#formula_expression Dashboard#formula_expression}
 	FormulaExpression *string `field:"required" json:"formulaExpression" yaml:"formulaExpression"`
 	// Expression alias.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#alias Dashboard#alias}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#alias Dashboard#alias}
 	Alias *string `field:"optional" json:"alias" yaml:"alias"`
 	// number_format block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#number_format Dashboard#number_format}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#number_format Dashboard#number_format}
 	NumberFormat *DashboardWidgetGroupDefinitionWidgetHostmapDefinitionRequestEnrichmentFormulaNumberFormat `field:"optional" json:"numberFormat" yaml:"numberFormat"`
 }
 

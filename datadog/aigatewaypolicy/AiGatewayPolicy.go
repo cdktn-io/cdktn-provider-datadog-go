@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}.
 type AiGatewayPolicy interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -455,7 +455,7 @@ func (j *jsiiProxy_AiGatewayPolicy) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource.
 func NewAiGatewayPolicy(scope constructs.Construct, id *string, config *AiGatewayPolicyConfig) AiGatewayPolicy {
 	_init_.Initialize()
 
@@ -473,7 +473,7 @@ func NewAiGatewayPolicy(scope constructs.Construct, id *string, config *AiGatewa
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource.
 func NewAiGatewayPolicy_Override(a AiGatewayPolicy, scope constructs.Construct, id *string, config *AiGatewayPolicyConfig) {
 	_init_.Initialize()
 

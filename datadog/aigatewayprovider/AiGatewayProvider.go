@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider}.
 type AiGatewayProvider interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -502,7 +502,7 @@ func (j *jsiiProxy_AiGatewayProvider) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider} Resource.
 func NewAiGatewayProvider(scope constructs.Construct, id *string, config *AiGatewayProviderConfig) AiGatewayProvider {
 	_init_.Initialize()
 
@@ -520,7 +520,7 @@ func NewAiGatewayProvider(scope constructs.Construct, id *string, config *AiGate
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider} Resource.
 func NewAiGatewayProvider_Override(a AiGatewayProvider, scope constructs.Construct, id *string, config *AiGatewayProviderConfig) {
 	_init_.Initialize()
 

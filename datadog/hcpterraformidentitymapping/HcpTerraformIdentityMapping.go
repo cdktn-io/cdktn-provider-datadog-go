@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping}.
 type HcpTerraformIdentityMapping interface {
 	cdktn.TerraformResource
 	AccountIdentifier() *string
@@ -452,7 +452,7 @@ func (j *jsiiProxy_HcpTerraformIdentityMapping) TerraformResourceType() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping} Resource.
 func NewHcpTerraformIdentityMapping(scope constructs.Construct, id *string, config *HcpTerraformIdentityMappingConfig) HcpTerraformIdentityMapping {
 	_init_.Initialize()
 
@@ -470,7 +470,7 @@ func NewHcpTerraformIdentityMapping(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping} Resource.
 func NewHcpTerraformIdentityMapping_Override(h HcpTerraformIdentityMapping, scope constructs.Construct, id *string, config *HcpTerraformIdentityMappingConfig) {
 	_init_.Initialize()
 

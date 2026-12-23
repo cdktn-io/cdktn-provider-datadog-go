@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page datadog_status_page}.
 type StatusPage interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -759,7 +759,7 @@ func (j *jsiiProxy_StatusPage) VisualizationTypeInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page datadog_status_page} Resource.
 func NewStatusPage(scope constructs.Construct, id *string, config *StatusPageConfig) StatusPage {
 	_init_.Initialize()
 
@@ -777,7 +777,7 @@ func NewStatusPage(scope constructs.Construct, id *string, config *StatusPageCon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page datadog_status_page} Resource.
 func NewStatusPage_Override(s StatusPage, scope constructs.Construct, id *string, config *StatusPageConfig) {
 	_init_.Initialize()
 

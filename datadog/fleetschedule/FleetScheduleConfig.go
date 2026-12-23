@@ -24,27 +24,27 @@ type FleetScheduleConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// Human-readable name for the schedule. String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#name FleetSchedule#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/fleet_schedule#name FleetSchedule#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Datadog host query used to select the Agent upgrade targets. String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#query FleetSchedule#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/fleet_schedule#query FleetSchedule#query}
 	Query *string `field:"required" json:"query" yaml:"query"`
 	// Weekly recurrence and maintenance-window configuration for the schedule.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
 	Rule *FleetScheduleRule `field:"required" json:"rule" yaml:"rule"`
 	// Whether the schedule creates deployments.
 	//
 	// Valid values are `active` and `inactive`. The API default is used when omitted. Valid values are `active`, `inactive`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#status FleetSchedule#status}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/fleet_schedule#status FleetSchedule#status}
 	Status *string `field:"optional" json:"status" yaml:"status"`
 	// Number of major Agent versions behind the latest version to target: `0`, `1`, or `2`.
 	//
 	// The API default is used when omitted. Value must be between 0 and 2.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
 	VersionToLatest *float64 `field:"optional" json:"versionToLatest" yaml:"versionToLatest"`
 }
 

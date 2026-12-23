@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account}.
 type IntegrationOpenaiCodexAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationOpenaiCodexAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationOpenaiCodexAccount) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account} Resource.
 func NewIntegrationOpenaiCodexAccount(scope constructs.Construct, id *string, config *IntegrationOpenaiCodexAccountConfig) IntegrationOpenaiCodexAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationOpenaiCodexAccount(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_codex_account datadog_integration_openai_codex_account} Resource.
 func NewIntegrationOpenaiCodexAccount_Override(i IntegrationOpenaiCodexAccount, scope constructs.Construct, id *string, config *IntegrationOpenaiCodexAccountConfig) {
 	_init_.Initialize()
 

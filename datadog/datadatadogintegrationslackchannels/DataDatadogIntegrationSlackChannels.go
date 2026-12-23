@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels}.
 type DataDatadogIntegrationSlackChannels interface {
 	cdktn.TerraformDataSource
 	AccountName() *string
@@ -314,7 +314,7 @@ func (j *jsiiProxy_DataDatadogIntegrationSlackChannels) TerraformResourceType() 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source.
 func NewDataDatadogIntegrationSlackChannels(scope constructs.Construct, id *string, config *DataDatadogIntegrationSlackChannelsConfig) DataDatadogIntegrationSlackChannels {
 	_init_.Initialize()
 
@@ -332,7 +332,7 @@ func NewDataDatadogIntegrationSlackChannels(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source.
 func NewDataDatadogIntegrationSlackChannels_Override(d DataDatadogIntegrationSlackChannels, scope constructs.Construct, id *string, config *DataDatadogIntegrationSlackChannelsConfig) {
 	_init_.Initialize()
 

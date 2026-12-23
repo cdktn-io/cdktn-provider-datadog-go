@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota datadog_rum_retention_quota}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota datadog_rum_retention_quota}.
 type RumRetentionQuota interface {
 	cdktn.TerraformResource
 	ApplicationId() *string
@@ -430,7 +430,7 @@ func (j *jsiiProxy_RumRetentionQuota) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota datadog_rum_retention_quota} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota datadog_rum_retention_quota} Resource.
 func NewRumRetentionQuota(scope constructs.Construct, id *string, config *RumRetentionQuotaConfig) RumRetentionQuota {
 	_init_.Initialize()
 
@@ -448,7 +448,7 @@ func NewRumRetentionQuota(scope constructs.Construct, id *string, config *RumRet
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota datadog_rum_retention_quota} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota datadog_rum_retention_quota} Resource.
 func NewRumRetentionQuota_Override(r RumRetentionQuota, scope constructs.Construct, id *string, config *RumRetentionQuotaConfig) {
 	_init_.Initialize()
 

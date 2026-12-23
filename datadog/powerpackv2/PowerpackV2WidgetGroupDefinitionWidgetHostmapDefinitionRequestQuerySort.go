@@ -7,7 +7,7 @@ package powerpackv2
 type PowerpackV2WidgetGroupDefinitionWidgetHostmapDefinitionRequestQuerySort struct {
 	// field block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#field PowerpackV2#field}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#field PowerpackV2#field}
 	Field interface{} `field:"required" json:"field" yaml:"field"`
 }
 

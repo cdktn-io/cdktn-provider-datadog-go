@@ -7,11 +7,11 @@ package powerpackv2
 type PowerpackV2WidgetHostmapDefinitionRequestProjection struct {
 	// dimension block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#dimension PowerpackV2#dimension}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#dimension PowerpackV2#dimension}
 	Dimension interface{} `field:"required" json:"dimension" yaml:"dimension"`
 	// Type of the host map projection. Valid values are `hostmap`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#type PowerpackV2#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#type PowerpackV2#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
 }
 

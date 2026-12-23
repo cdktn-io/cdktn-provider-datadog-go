@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account datadog_integration_databricks_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account datadog_integration_databricks_account}.
 type IntegrationDatabricksAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationDatabricksAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationDatabricksAccount) TerraformResourceType() *string
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account datadog_integration_databricks_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account datadog_integration_databricks_account} Resource.
 func NewIntegrationDatabricksAccount(scope constructs.Construct, id *string, config *IntegrationDatabricksAccountConfig) IntegrationDatabricksAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationDatabricksAccount(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account datadog_integration_databricks_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account datadog_integration_databricks_account} Resource.
 func NewIntegrationDatabricksAccount_Override(i IntegrationDatabricksAccount, scope constructs.Construct, id *string, config *IntegrationDatabricksAccountConfig) {
 	_init_.Initialize()
 

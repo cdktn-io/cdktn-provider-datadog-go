@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_account datadog_integration_aws_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_account datadog_integration_aws_account}.
 type DataDatadogIntegrationAwsAccount interface {
 	cdktn.TerraformDataSource
 	AwsAccountId() *string
@@ -303,7 +303,7 @@ func (j *jsiiProxy_DataDatadogIntegrationAwsAccount) TerraformResourceType() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_account datadog_integration_aws_account} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_account datadog_integration_aws_account} Data Source.
 func NewDataDatadogIntegrationAwsAccount(scope constructs.Construct, id *string, config *DataDatadogIntegrationAwsAccountConfig) DataDatadogIntegrationAwsAccount {
 	_init_.Initialize()
 
@@ -321,7 +321,7 @@ func NewDataDatadogIntegrationAwsAccount(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_account datadog_integration_aws_account} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_account datadog_integration_aws_account} Data Source.
 func NewDataDatadogIntegrationAwsAccount_Override(d DataDatadogIntegrationAwsAccount, scope constructs.Construct, id *string, config *DataDatadogIntegrationAwsAccountConfig) {
 	_init_.Initialize()
 

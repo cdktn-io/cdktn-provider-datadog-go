@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_json datadog_monitor_json}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_json datadog_monitor_json}.
 type MonitorJson interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -421,7 +421,7 @@ func (j *jsiiProxy_MonitorJson) UrlInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_json datadog_monitor_json} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_json datadog_monitor_json} Resource.
 func NewMonitorJson(scope constructs.Construct, id *string, config *MonitorJsonConfig) MonitorJson {
 	_init_.Initialize()
 
@@ -439,7 +439,7 @@ func NewMonitorJson(scope constructs.Construct, id *string, config *MonitorJsonC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_json datadog_monitor_json} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_json datadog_monitor_json} Resource.
 func NewMonitorJson_Override(m MonitorJson, scope constructs.Construct, id *string, config *MonitorJsonConfig) {
 	_init_.Initialize()
 

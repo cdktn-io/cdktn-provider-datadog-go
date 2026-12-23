@@ -7,11 +7,11 @@ package powerpackv2
 type PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeInterval struct {
 	// Type of cohort time interval. Valid values are `calendar`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#type PowerpackV2#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#type PowerpackV2#type}
 	Type *string `field:"required" json:"type" yaml:"type"`
 	// value block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/powerpack_v2#value PowerpackV2#value}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/powerpack_v2#value PowerpackV2#value}
 	Value *PowerpackV2WidgetCohortDefinitionRequestQuerySearchCohortCriteriaTimeIntervalValue `field:"required" json:"value" yaml:"value"`
 }
 

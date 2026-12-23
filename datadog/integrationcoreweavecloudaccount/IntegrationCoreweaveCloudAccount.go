@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account}.
 type IntegrationCoreweaveCloudAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationCoreweaveCloudAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationCoreweaveCloudAccount) TerraformResourceType() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account} Resource.
 func NewIntegrationCoreweaveCloudAccount(scope constructs.Construct, id *string, config *IntegrationCoreweaveCloudAccountConfig) IntegrationCoreweaveCloudAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationCoreweaveCloudAccount(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_coreweave_cloud_account datadog_integration_coreweave_cloud_account} Resource.
 func NewIntegrationCoreweaveCloudAccount_Override(i IntegrationCoreweaveCloudAccount, scope constructs.Construct, id *string, config *IntegrationCoreweaveCloudAccountConfig) {
 	_init_.Initialize()
 

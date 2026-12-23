@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter}.
 type RumExclusionFilter interface {
 	cdktn.TerraformResource
 	ApplicationId() *string
@@ -478,7 +478,7 @@ func (j *jsiiProxy_RumExclusionFilter) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter} Resource.
 func NewRumExclusionFilter(scope constructs.Construct, id *string, config *RumExclusionFilterConfig) RumExclusionFilter {
 	_init_.Initialize()
 
@@ -496,7 +496,7 @@ func NewRumExclusionFilter(scope constructs.Construct, id *string, config *RumEx
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_exclusion_filter datadog_rum_exclusion_filter} Resource.
 func NewRumExclusionFilter_Override(r RumExclusionFilter, scope constructs.Construct, id *string, config *RumExclusionFilterConfig) {
 	_init_.Initialize()
 

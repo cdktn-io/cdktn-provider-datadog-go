@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account}.
 type IntegrationSnowflakeAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationSnowflakeAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationSnowflakeAccount) TerraformResourceType() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account} Resource.
 func NewIntegrationSnowflakeAccount(scope constructs.Construct, id *string, config *IntegrationSnowflakeAccountConfig) IntegrationSnowflakeAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationSnowflakeAccount(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account} Resource.
 func NewIntegrationSnowflakeAccount_Override(i IntegrationSnowflakeAccount, scope constructs.Construct, id *string, config *IntegrationSnowflakeAccountConfig) {
 	_init_.Initialize()
 

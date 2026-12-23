@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget}.
 type AiGatewayBudget interface {
 	cdktn.TerraformResource
 	ApplyToCurrentPeriod() interface{}
@@ -632,7 +632,7 @@ func (j *jsiiProxy_AiGatewayBudget) WindowPolicyInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource.
 func NewAiGatewayBudget(scope constructs.Construct, id *string, config *AiGatewayBudgetConfig) AiGatewayBudget {
 	_init_.Initialize()
 
@@ -650,7 +650,7 @@ func NewAiGatewayBudget(scope constructs.Construct, id *string, config *AiGatewa
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource.
 func NewAiGatewayBudget_Override(a AiGatewayBudget, scope constructs.Construct, id *string, config *AiGatewayBudgetConfig) {
 	_init_.Initialize()
 

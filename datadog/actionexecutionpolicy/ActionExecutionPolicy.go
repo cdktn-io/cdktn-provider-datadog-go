@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy datadog_action_execution_policy}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy datadog_action_execution_policy}.
 type ActionExecutionPolicy interface {
 	cdktn.TerraformResource
 	ActionPattern() ActionExecutionPolicyActionPatternOutputReference
@@ -533,7 +533,7 @@ func (j *jsiiProxy_ActionExecutionPolicy) Version() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy datadog_action_execution_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy datadog_action_execution_policy} Resource.
 func NewActionExecutionPolicy(scope constructs.Construct, id *string, config *ActionExecutionPolicyConfig) ActionExecutionPolicy {
 	_init_.Initialize()
 
@@ -551,7 +551,7 @@ func NewActionExecutionPolicy(scope constructs.Construct, id *string, config *Ac
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy datadog_action_execution_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy datadog_action_execution_policy} Resource.
 func NewActionExecutionPolicy_Override(a ActionExecutionPolicy, scope constructs.Construct, id *string, config *ActionExecutionPolicyConfig) {
 	_init_.Initialize()
 

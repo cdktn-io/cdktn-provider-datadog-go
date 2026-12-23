@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetBarChartDefinitionStyleDisplay struct {
 	// flat block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#flat Dashboard#flat}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#flat Dashboard#flat}
 	Flat *DashboardWidgetGroupDefinitionWidgetBarChartDefinitionStyleDisplayFlat `field:"optional" json:"flat" yaml:"flat"`
 	// stacked block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#stacked Dashboard#stacked}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#stacked Dashboard#stacked}
 	Stacked *DashboardWidgetGroupDefinitionWidgetBarChartDefinitionStyleDisplayStacked `field:"optional" json:"stacked" yaml:"stacked"`
 }
 

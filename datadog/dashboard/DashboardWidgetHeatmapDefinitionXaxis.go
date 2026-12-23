@@ -9,7 +9,7 @@ type DashboardWidgetHeatmapDefinitionXaxis struct {
 	//
 	// This is only applicable for distribution of points (group distributions use the roll-up modifier).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#num_buckets Dashboard#num_buckets}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#num_buckets Dashboard#num_buckets}
 	NumBuckets *float64 `field:"optional" json:"numBuckets" yaml:"numBuckets"`
 }
 

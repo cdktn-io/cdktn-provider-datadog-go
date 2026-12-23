@@ -7,7 +7,7 @@ package observabilitypipeline
 type ObservabilityPipelineConfigAnomalyDetection struct {
 	// Whether anomaly detection is enabled for the pipeline.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
 	Enabled interface{} `field:"required" json:"enabled" yaml:"enabled"`
 }
 

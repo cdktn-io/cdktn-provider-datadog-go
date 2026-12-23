@@ -24,15 +24,15 @@ type RumRetentionQuotaConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// RUM application ID.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota#application_id RumRetentionQuota#application_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota#application_id RumRetentionQuota#application_id}
 	ApplicationId *string `field:"required" json:"applicationId" yaml:"applicationId"`
 	// custom block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota#custom RumRetentionQuota#custom}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota#custom RumRetentionQuota#custom}
 	Custom *RumRetentionQuotaCustom `field:"required" json:"custom" yaml:"custom"`
 	// The retention quota mode. Valid values are `custom`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_quota#mode RumRetentionQuota#mode}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_quota#mode RumRetentionQuota#mode}
 	Mode *string `field:"required" json:"mode" yaml:"mode"`
 }
 

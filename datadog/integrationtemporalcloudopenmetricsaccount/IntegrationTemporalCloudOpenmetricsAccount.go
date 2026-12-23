@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account}.
 type IntegrationTemporalCloudOpenmetricsAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationTemporalCloudOpenmetricsAccountAuthenticationOutputReference
@@ -441,7 +441,7 @@ func (j *jsiiProxy_IntegrationTemporalCloudOpenmetricsAccount) TerraformResource
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account} Resource.
 func NewIntegrationTemporalCloudOpenmetricsAccount(scope constructs.Construct, id *string, config *IntegrationTemporalCloudOpenmetricsAccountConfig) IntegrationTemporalCloudOpenmetricsAccount {
 	_init_.Initialize()
 
@@ -459,7 +459,7 @@ func NewIntegrationTemporalCloudOpenmetricsAccount(scope constructs.Construct, i
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account} Resource.
 func NewIntegrationTemporalCloudOpenmetricsAccount_Override(i IntegrationTemporalCloudOpenmetricsAccount, scope constructs.Construct, id *string, config *IntegrationTemporalCloudOpenmetricsAccountConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider}.
 type OidcProvider interface {
 	cdktn.TerraformResource
 	Audiences() *[]*string
@@ -30,6 +30,8 @@ type OidcProvider interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CreatedAt() *string
+	CreatedBy() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -88,6 +90,8 @@ type OidcProvider interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	UpdatedAt() *string
+	UpdatedBy() *string
 	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
 	// Experimental.
 	AddDependsOn(dependency cdktn.ITerraformDependable)
@@ -277,6 +281,26 @@ func (j *jsiiProxy_OidcProvider) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OidcProvider) CreatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdAt",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OidcProvider) CreatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"createdBy",
 		&returns,
 	)
 	return returns
@@ -572,8 +596,28 @@ func (j *jsiiProxy_OidcProvider) TerraformResourceType() *string {
 	return returns
 }
 
+func (j *jsiiProxy_OidcProvider) UpdatedAt() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedAt",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider} Resource.
+func (j *jsiiProxy_OidcProvider) UpdatedBy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"updatedBy",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider} Resource.
 func NewOidcProvider(scope constructs.Construct, id *string, config *OidcProviderConfig) OidcProvider {
 	_init_.Initialize()
 
@@ -591,7 +635,7 @@ func NewOidcProvider(scope constructs.Construct, id *string, config *OidcProvide
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider} Resource.
 func NewOidcProvider_Override(o OidcProvider, scope constructs.Construct, id *string, config *OidcProviderConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template}.
 type StatusPageMaintenanceTemplate interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -549,7 +549,7 @@ func (j *jsiiProxy_StatusPageMaintenanceTemplate) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template} Resource.
 func NewStatusPageMaintenanceTemplate(scope constructs.Construct, id *string, config *StatusPageMaintenanceTemplateConfig) StatusPageMaintenanceTemplate {
 	_init_.Initialize()
 
@@ -567,7 +567,7 @@ func NewStatusPageMaintenanceTemplate(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_maintenance_template datadog_status_page_maintenance_template} Resource.
 func NewStatusPageMaintenanceTemplate_Override(s StatusPageMaintenanceTemplate, scope constructs.Construct, id *string, config *StatusPageMaintenanceTemplateConfig) {
 	_init_.Initialize()
 

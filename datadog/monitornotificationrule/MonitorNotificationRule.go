@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}.
 type MonitorNotificationRule interface {
 	cdktn.TerraformResource
 	BundleConfig() MonitorNotificationRuleBundleConfigOutputReference
@@ -35,6 +35,8 @@ type MonitorNotificationRule interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	DynamicRecipients() MonitorNotificationRuleDynamicRecipientsOutputReference
+	DynamicRecipientsInput() interface{}
 	Filter() MonitorNotificationRuleFilterOutputReference
 	FilterInput() interface{}
 	// Experimental.
@@ -163,6 +165,7 @@ type MonitorNotificationRule interface {
 	OverrideLogicalId(newLogicalId *string)
 	PutBundleConfig(value *MonitorNotificationRuleBundleConfig)
 	PutConditionalRecipients(value *MonitorNotificationRuleConditionalRecipients)
+	PutDynamicRecipients(value *MonitorNotificationRuleDynamicRecipients)
 	PutFilter(value *MonitorNotificationRuleFilter)
 	PutRuleOptions(value *MonitorNotificationRuleRuleOptions)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
@@ -180,6 +183,7 @@ type MonitorNotificationRule interface {
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetBundleConfig()
 	ResetConditionalRecipients()
+	ResetDynamicRecipients()
 	ResetFilter()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -298,6 +302,26 @@ func (j *jsiiProxy_MonitorNotificationRule) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorNotificationRule) DynamicRecipients() MonitorNotificationRuleDynamicRecipientsOutputReference {
+	var returns MonitorNotificationRuleDynamicRecipientsOutputReference
+	_jsii_.Get(
+		j,
+		"dynamicRecipients",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_MonitorNotificationRule) DynamicRecipientsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"dynamicRecipientsInput",
 		&returns,
 	)
 	return returns
@@ -504,7 +528,7 @@ func (j *jsiiProxy_MonitorNotificationRule) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
 func NewMonitorNotificationRule(scope constructs.Construct, id *string, config *MonitorNotificationRuleConfig) MonitorNotificationRule {
 	_init_.Initialize()
 
@@ -522,7 +546,7 @@ func NewMonitorNotificationRule(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource.
 func NewMonitorNotificationRule_Override(m MonitorNotificationRule, scope constructs.Construct, id *string, config *MonitorNotificationRuleConfig) {
 	_init_.Initialize()
 
@@ -1041,6 +1065,17 @@ func (m *jsiiProxy_MonitorNotificationRule) PutConditionalRecipients(value *Moni
 	)
 }
 
+func (m *jsiiProxy_MonitorNotificationRule) PutDynamicRecipients(value *MonitorNotificationRuleDynamicRecipients) {
+	if err := m.validatePutDynamicRecipientsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		m,
+		"putDynamicRecipients",
+		[]interface{}{value},
+	)
+}
+
 func (m *jsiiProxy_MonitorNotificationRule) PutFilter(value *MonitorNotificationRuleFilter) {
 	if err := m.validatePutFilterParameters(value); err != nil {
 		panic(err)
@@ -1086,6 +1121,14 @@ func (m *jsiiProxy_MonitorNotificationRule) ResetConditionalRecipients() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetConditionalRecipients",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_MonitorNotificationRule) ResetDynamicRecipients() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDynamicRecipients",
 		nil, // no parameters
 	)
 }

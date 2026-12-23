@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle}.
 type IntegrationMsTeamsWorkflowsWebhookHandle interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -407,7 +407,7 @@ func (j *jsiiProxy_IntegrationMsTeamsWorkflowsWebhookHandle) UrlInput() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle} Resource.
 func NewIntegrationMsTeamsWorkflowsWebhookHandle(scope constructs.Construct, id *string, config *IntegrationMsTeamsWorkflowsWebhookHandleConfig) IntegrationMsTeamsWorkflowsWebhookHandle {
 	_init_.Initialize()
 
@@ -425,7 +425,7 @@ func NewIntegrationMsTeamsWorkflowsWebhookHandle(scope constructs.Construct, id 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle} Resource.
 func NewIntegrationMsTeamsWorkflowsWebhookHandle_Override(i IntegrationMsTeamsWorkflowsWebhookHandle, scope constructs.Construct, id *string, config *IntegrationMsTeamsWorkflowsWebhookHandleConfig) {
 	_init_.Initialize()
 

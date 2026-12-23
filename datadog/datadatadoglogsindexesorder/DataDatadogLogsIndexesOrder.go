@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order}.
 type DataDatadogLogsIndexesOrder interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -304,7 +304,7 @@ func (j *jsiiProxy_DataDatadogLogsIndexesOrder) TerraformResourceType() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order} Data Source.
 func NewDataDatadogLogsIndexesOrder(scope constructs.Construct, id *string, config *DataDatadogLogsIndexesOrderConfig) DataDatadogLogsIndexesOrder {
 	_init_.Initialize()
 
@@ -322,7 +322,7 @@ func NewDataDatadogLogsIndexesOrder(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/logs_indexes_order datadog_logs_indexes_order} Data Source.
 func NewDataDatadogLogsIndexesOrder_Override(d DataDatadogLogsIndexesOrder, scope constructs.Construct, id *string, config *DataDatadogLogsIndexesOrderConfig) {
 	_init_.Initialize()
 

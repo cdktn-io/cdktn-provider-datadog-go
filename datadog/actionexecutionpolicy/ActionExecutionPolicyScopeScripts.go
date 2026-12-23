@@ -7,7 +7,7 @@ package actionexecutionpolicy
 type ActionExecutionPolicyScopeScripts struct {
 	// rule block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#rule ActionExecutionPolicy#rule}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#rule ActionExecutionPolicy#rule}
 	Rule interface{} `field:"optional" json:"rule" yaml:"rule"`
 }
 

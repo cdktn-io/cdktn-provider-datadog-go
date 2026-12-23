@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric datadog_derived_metric}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric datadog_derived_metric}.
 type DerivedMetric interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -407,7 +407,7 @@ func (j *jsiiProxy_DerivedMetric) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric datadog_derived_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric datadog_derived_metric} Resource.
 func NewDerivedMetric(scope constructs.Construct, id *string, config *DerivedMetricConfig) DerivedMetric {
 	_init_.Initialize()
 
@@ -425,7 +425,7 @@ func NewDerivedMetric(scope constructs.Construct, id *string, config *DerivedMet
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric datadog_derived_metric} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric datadog_derived_metric} Resource.
 func NewDerivedMetric_Override(d DerivedMetric, scope constructs.Construct, id *string, config *DerivedMetricConfig) {
 	_init_.Initialize()
 

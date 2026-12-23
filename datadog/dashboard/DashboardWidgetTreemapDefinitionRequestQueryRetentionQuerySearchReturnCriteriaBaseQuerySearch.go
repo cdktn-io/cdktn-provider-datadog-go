@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetTreemapDefinitionRequestQueryRetentionQuerySearchReturnCriteriaBaseQuerySearch struct {
 	// Product Analytics event search query used to filter views or actions.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#query Dashboard#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#query Dashboard#query}
 	Query *string `field:"required" json:"query" yaml:"query"`
 }
 

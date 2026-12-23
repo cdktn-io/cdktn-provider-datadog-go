@@ -123,6 +123,10 @@ func (j *jsiiProxy_OnCallSchedule) validateSetLifecycleParameters(val *cdktn.Ter
 	return nil
 }
 
+func (j *jsiiProxy_OnCallSchedule) validateSetMaxRespondersParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_OnCallSchedule) validateSetNameParameters(val *string) error {
 	return nil
 }

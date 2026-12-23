@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account}.
 type IntegrationChatgptEnterpriseAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationChatgptEnterpriseAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationChatgptEnterpriseAccount) TerraformResourceType() 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account} Resource.
 func NewIntegrationChatgptEnterpriseAccount(scope constructs.Construct, id *string, config *IntegrationChatgptEnterpriseAccountConfig) IntegrationChatgptEnterpriseAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationChatgptEnterpriseAccount(scope constructs.Construct, id *stri
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_chatgpt_enterprise_account datadog_integration_chatgpt_enterprise_account} Resource.
 func NewIntegrationChatgptEnterpriseAccount_Override(i IntegrationChatgptEnterpriseAccount, scope constructs.Construct, id *string, config *IntegrationChatgptEnterpriseAccountConfig) {
 	_init_.Initialize()
 

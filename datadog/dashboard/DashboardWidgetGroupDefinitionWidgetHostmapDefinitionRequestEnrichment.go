@@ -7,15 +7,15 @@ package dashboard
 type DashboardWidgetGroupDefinitionWidgetHostmapDefinitionRequestEnrichment struct {
 	// formula block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#formula Dashboard#formula}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#formula Dashboard#formula}
 	Formula interface{} `field:"required" json:"formula" yaml:"formula"`
 	// query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#query Dashboard#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#query Dashboard#query}
 	Query interface{} `field:"required" json:"query" yaml:"query"`
 	// Response format for the scalar formula request. Valid values are `scalar`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#response_format Dashboard#response_format}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#response_format Dashboard#response_format}
 	ResponseFormat *string `field:"required" json:"responseFormat" yaml:"responseFormat"`
 }
 

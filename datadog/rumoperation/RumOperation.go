@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation datadog_rum_operation}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation datadog_rum_operation}.
 type RumOperation interface {
 	cdktn.TerraformResource
 	ApplicationId() *string
@@ -526,7 +526,7 @@ func (j *jsiiProxy_RumOperation) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation datadog_rum_operation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation datadog_rum_operation} Resource.
 func NewRumOperation(scope constructs.Construct, id *string, config *RumOperationConfig) RumOperation {
 	_init_.Initialize()
 
@@ -544,7 +544,7 @@ func NewRumOperation(scope constructs.Construct, id *string, config *RumOperatio
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation datadog_rum_operation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation datadog_rum_operation} Resource.
 func NewRumOperation_Override(r RumOperation, scope constructs.Construct, id *string, config *RumOperationConfig) {
 	_init_.Initialize()
 

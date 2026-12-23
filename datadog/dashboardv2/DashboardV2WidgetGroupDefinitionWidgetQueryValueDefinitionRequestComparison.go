@@ -7,15 +7,15 @@ package dashboardv2
 type DashboardV2WidgetGroupDefinitionWidgetQueryValueDefinitionRequestComparison struct {
 	// duration block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#duration DashboardV2#duration}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#duration DashboardV2#duration}
 	Duration *DashboardV2WidgetGroupDefinitionWidgetQueryValueDefinitionRequestComparisonDuration `field:"required" json:"duration" yaml:"duration"`
 	// Which direction of change is considered an improvement. Valid values are `increase_better`, `decrease_better`, `neutral`. Defaults to `"neutral"`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#directionality DashboardV2#directionality}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#directionality DashboardV2#directionality}
 	Directionality *string `field:"optional" json:"directionality" yaml:"directionality"`
 	// How the delta is expressed. Valid values are `absolute`, `relative`, `both`. Defaults to `"absolute"`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_v2#type DashboardV2#type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_v2#type DashboardV2#type}
 	Type *string `field:"optional" json:"type" yaml:"type"`
 }
 

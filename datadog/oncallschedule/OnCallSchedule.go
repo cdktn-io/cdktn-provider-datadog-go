@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
 type OnCallSchedule interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -46,6 +46,9 @@ type OnCallSchedule interface {
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
 	SetLifecycle(val *cdktn.TerraformResourceLifecycle)
+	MaxResponders() *float64
+	SetMaxResponders(val *float64)
+	MaxRespondersInput() *float64
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
@@ -173,6 +176,7 @@ type OnCallSchedule interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetLayer()
+	ResetMaxResponders()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -324,6 +328,26 @@ func (j *jsiiProxy_OnCallSchedule) Lifecycle() *cdktn.TerraformResourceLifecycle
 	return returns
 }
 
+func (j *jsiiProxy_OnCallSchedule) MaxResponders() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxResponders",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OnCallSchedule) MaxRespondersInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxRespondersInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OnCallSchedule) Name() *string {
 	var returns *string
 	_jsii_.Get(
@@ -455,7 +479,7 @@ func (j *jsiiProxy_OnCallSchedule) TimeZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule datadog_on_call_schedule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule datadog_on_call_schedule} Resource.
 func NewOnCallSchedule(scope constructs.Construct, id *string, config *OnCallScheduleConfig) OnCallSchedule {
 	_init_.Initialize()
 
@@ -473,7 +497,7 @@ func NewOnCallSchedule(scope constructs.Construct, id *string, config *OnCallSch
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule datadog_on_call_schedule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule datadog_on_call_schedule} Resource.
 func NewOnCallSchedule_Override(o OnCallSchedule, scope constructs.Construct, id *string, config *OnCallScheduleConfig) {
 	_init_.Initialize()
 
@@ -529,6 +553,17 @@ func (j *jsiiProxy_OnCallSchedule)SetLifecycle(val *cdktn.TerraformResourceLifec
 	_jsii_.Set(
 		j,
 		"lifecycle",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OnCallSchedule)SetMaxResponders(val *float64) {
+	if err := j.validateSetMaxRespondersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"maxResponders",
 		val,
 	)
 }
@@ -1007,6 +1042,14 @@ func (o *jsiiProxy_OnCallSchedule) ResetLayer() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetLayer",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OnCallSchedule) ResetMaxResponders() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetMaxResponders",
 		nil, // no parameters
 	)
 }

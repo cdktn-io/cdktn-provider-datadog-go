@@ -7,11 +7,11 @@ package dashboard
 type DashboardWidgetHostmapDefinitionRequestFillQueryRetentionQuerySearchFilters struct {
 	// audience_filters block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#audience_filters Dashboard#audience_filters}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#audience_filters Dashboard#audience_filters}
 	AudienceFilters *DashboardWidgetHostmapDefinitionRequestFillQueryRetentionQuerySearchFiltersAudienceFilters `field:"optional" json:"audienceFilters" yaml:"audienceFilters"`
 	// String filter for the retention query.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#string_filter Dashboard#string_filter}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#string_filter Dashboard#string_filter}
 	StringFilter *string `field:"optional" json:"stringFilter" yaml:"stringFilter"`
 }
 

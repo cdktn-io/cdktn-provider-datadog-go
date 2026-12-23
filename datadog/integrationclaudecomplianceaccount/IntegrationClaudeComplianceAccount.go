@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account}.
 type IntegrationClaudeComplianceAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationClaudeComplianceAccountAuthenticationOutputReference
@@ -418,7 +418,7 @@ func (j *jsiiProxy_IntegrationClaudeComplianceAccount) TerraformResourceType() *
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account} Resource.
 func NewIntegrationClaudeComplianceAccount(scope constructs.Construct, id *string, config *IntegrationClaudeComplianceAccountConfig) IntegrationClaudeComplianceAccount {
 	_init_.Initialize()
 
@@ -436,7 +436,7 @@ func NewIntegrationClaudeComplianceAccount(scope constructs.Construct, id *strin
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account} Resource.
 func NewIntegrationClaudeComplianceAccount_Override(i IntegrationClaudeComplianceAccount, scope constructs.Construct, id *string, config *IntegrationClaudeComplianceAccountConfig) {
 	_init_.Initialize()
 

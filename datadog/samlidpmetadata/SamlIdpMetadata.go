@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata}.
 type SamlIdpMetadata interface {
 	cdktn.TerraformResource
 	AssertionConsumerService() *[]*string
@@ -428,7 +428,7 @@ func (j *jsiiProxy_SamlIdpMetadata) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata} Resource.
 func NewSamlIdpMetadata(scope constructs.Construct, id *string, config *SamlIdpMetadataConfig) SamlIdpMetadata {
 	_init_.Initialize()
 
@@ -446,7 +446,7 @@ func NewSamlIdpMetadata(scope constructs.Construct, id *string, config *SamlIdpM
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata} Resource.
 func NewSamlIdpMetadata_Override(s SamlIdpMetadata, scope constructs.Construct, id *string, config *SamlIdpMetadataConfig) {
 	_init_.Initialize()
 

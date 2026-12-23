@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account}.
 type IntegrationElasticCloudAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationElasticCloudAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationElasticCloudAccount) TerraformResourceType() *stri
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource.
 func NewIntegrationElasticCloudAccount(scope constructs.Construct, id *string, config *IntegrationElasticCloudAccountConfig) IntegrationElasticCloudAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationElasticCloudAccount(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource.
 func NewIntegrationElasticCloudAccount_Override(i IntegrationElasticCloudAccount, scope constructs.Construct, id *string, config *IntegrationElasticCloudAccountConfig) {
 	_init_.Initialize()
 

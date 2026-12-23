@@ -26,7 +26,7 @@ type HistoricalMetricsConfigurationConfig struct {
 	//
 	// Changing this value replaces the resource. After import, configure the canonical API ID as the name to avoid replacement. String length must be at least 1.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

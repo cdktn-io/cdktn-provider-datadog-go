@@ -26,19 +26,19 @@ type IntegrationDatabricksAccountConfig struct {
 	//
 	// A `bearer_token` method indicates an account still on token authentication, which Databricks accepts only on accounts that already use it.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#authentication IntegrationDatabricksAccount#authentication}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account#authentication IntegrationDatabricksAccount#authentication}
 	Authentication *IntegrationDatabricksAccountAuthentication `field:"required" json:"authentication" yaml:"authentication"`
 	// Human-readable name of the Databricks integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#name IntegrationDatabricksAccount#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account#name IntegrationDatabricksAccount#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// Settings configured on the Databricks integration account.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
 	Settings *IntegrationDatabricksAccountSettings `field:"required" json:"settings" yaml:"settings"`
 	// Data Datadog collects from Databricks, keyed by dataflow id.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dataflows IntegrationDatabricksAccount#dataflows}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_databricks_account#dataflows IntegrationDatabricksAccount#dataflows}
 	Dataflows *IntegrationDatabricksAccountDataflows `field:"optional" json:"dataflows" yaml:"dataflows"`
 }
 

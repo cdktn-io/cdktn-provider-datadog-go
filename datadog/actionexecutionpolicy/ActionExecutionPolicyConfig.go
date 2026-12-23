@@ -24,23 +24,23 @@ type ActionExecutionPolicyConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// action_pattern block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#action_pattern ActionExecutionPolicy#action_pattern}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#action_pattern ActionExecutionPolicy#action_pattern}
 	ActionPattern *ActionExecutionPolicyActionPattern `field:"required" json:"actionPattern" yaml:"actionPattern"`
 	// Whether the policy allows or denies the matched actions. Valid values are `allow`, `deny`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#effect ActionExecutionPolicy#effect}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#effect ActionExecutionPolicy#effect}
 	Effect *string `field:"required" json:"effect" yaml:"effect"`
 	// The name of the execution policy.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#name ActionExecutionPolicy#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#name ActionExecutionPolicy#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// scope block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#scope ActionExecutionPolicy#scope}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#scope ActionExecutionPolicy#scope}
 	Scope *ActionExecutionPolicyScope `field:"optional" json:"scope" yaml:"scope"`
 	// target block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_execution_policy#target ActionExecutionPolicy#target}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_execution_policy#target ActionExecutionPolicy#target}
 	Target interface{} `field:"optional" json:"target" yaml:"target"`
 }
 

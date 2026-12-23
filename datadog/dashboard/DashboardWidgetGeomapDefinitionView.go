@@ -7,7 +7,7 @@ package dashboard
 type DashboardWidgetGeomapDefinitionView struct {
 	// The 2-letter ISO code of a country to focus the map on, or `WORLD` for global view, or a region (`EMEA`, `APAC`, `LATAM`), or a continent (`NORTH_AMERICA`, `SOUTH_AMERICA`, `EUROPE`, `AFRICA`, `ASIA`, `OCEANIA`).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#focus Dashboard#focus}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#focus Dashboard#focus}
 	Focus *string `field:"required" json:"focus" yaml:"focus"`
 }
 

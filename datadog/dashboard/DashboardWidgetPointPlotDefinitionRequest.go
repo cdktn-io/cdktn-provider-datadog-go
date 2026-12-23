@@ -7,19 +7,19 @@ package dashboard
 type DashboardWidgetPointPlotDefinitionRequest struct {
 	// projection block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#projection Dashboard#projection}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#projection Dashboard#projection}
 	Projection *DashboardWidgetPointPlotDefinitionRequestProjection `field:"required" json:"projection" yaml:"projection"`
 	// query block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#query Dashboard#query}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#query Dashboard#query}
 	Query *DashboardWidgetPointPlotDefinitionRequestQuery `field:"required" json:"query" yaml:"query"`
 	// The type of data request. Must be `data_projection`. Valid values are `data_projection`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#request_type Dashboard#request_type}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#request_type Dashboard#request_type}
 	RequestType *string `field:"required" json:"requestType" yaml:"requestType"`
 	// Maximum number of data points to return.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#limit Dashboard#limit}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard#limit Dashboard#limit}
 	Limit *float64 `field:"optional" json:"limit" yaml:"limit"`
 }
 

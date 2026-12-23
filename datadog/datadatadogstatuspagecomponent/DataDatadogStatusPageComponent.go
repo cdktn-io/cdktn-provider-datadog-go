@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component datadog_status_page_component}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_component datadog_status_page_component}.
 type DataDatadogStatusPageComponent interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -392,7 +392,7 @@ func (j *jsiiProxy_DataDatadogStatusPageComponent) Type() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component datadog_status_page_component} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_component datadog_status_page_component} Data Source.
 func NewDataDatadogStatusPageComponent(scope constructs.Construct, id *string, config *DataDatadogStatusPageComponentConfig) DataDatadogStatusPageComponent {
 	_init_.Initialize()
 
@@ -410,7 +410,7 @@ func NewDataDatadogStatusPageComponent(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component datadog_status_page_component} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_component datadog_status_page_component} Data Source.
 func NewDataDatadogStatusPageComponent_Override(d DataDatadogStatusPageComponent, scope constructs.Construct, id *string, config *DataDatadogStatusPageComponentConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services}.
 type DataDatadogIntegrationAwsLogsServices interface {
 	cdktn.TerraformDataSource
 	AwsLogsServices() DataDatadogIntegrationAwsLogsServicesAwsLogsServicesList
@@ -304,7 +304,7 @@ func (j *jsiiProxy_DataDatadogIntegrationAwsLogsServices) TerraformResourceType(
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services} Data Source.
 func NewDataDatadogIntegrationAwsLogsServices(scope constructs.Construct, id *string, config *DataDatadogIntegrationAwsLogsServicesConfig) DataDatadogIntegrationAwsLogsServices {
 	_init_.Initialize()
 
@@ -322,7 +322,7 @@ func NewDataDatadogIntegrationAwsLogsServices(scope constructs.Construct, id *st
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_logs_services datadog_integration_aws_logs_services} Data Source.
 func NewDataDatadogIntegrationAwsLogsServices_Override(d DataDatadogIntegrationAwsLogsServices, scope constructs.Construct, id *string, config *DataDatadogIntegrationAwsLogsServicesConfig) {
 	_init_.Initialize()
 

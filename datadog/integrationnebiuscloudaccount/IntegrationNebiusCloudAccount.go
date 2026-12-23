@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account}.
 type IntegrationNebiusCloudAccount interface {
 	cdktn.TerraformResource
 	Authentication() IntegrationNebiusCloudAccountAuthenticationOutputReference
@@ -454,7 +454,7 @@ func (j *jsiiProxy_IntegrationNebiusCloudAccount) TerraformResourceType() *strin
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account} Resource.
 func NewIntegrationNebiusCloudAccount(scope constructs.Construct, id *string, config *IntegrationNebiusCloudAccountConfig) IntegrationNebiusCloudAccount {
 	_init_.Initialize()
 
@@ -472,7 +472,7 @@ func NewIntegrationNebiusCloudAccount(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_nebius_cloud_account datadog_integration_nebius_cloud_account} Resource.
 func NewIntegrationNebiusCloudAccount_Override(i IntegrationNebiusCloudAccount, scope constructs.Construct, id *string, config *IntegrationNebiusCloudAccountConfig) {
 	_init_.Initialize()
 

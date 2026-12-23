@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit}.
+// Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit}.
 type AiGatewayRateLimit interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -576,7 +576,7 @@ func (j *jsiiProxy_AiGatewayRateLimit) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit} Resource.
 func NewAiGatewayRateLimit(scope constructs.Construct, id *string, config *AiGatewayRateLimitConfig) AiGatewayRateLimit {
 	_init_.Initialize()
 
@@ -594,7 +594,7 @@ func NewAiGatewayRateLimit(scope constructs.Construct, id *string, config *AiGat
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit} Resource.
+// Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit} Resource.
 func NewAiGatewayRateLimit_Override(a AiGatewayRateLimit, scope constructs.Construct, id *string, config *AiGatewayRateLimitConfig) {
 	_init_.Initialize()
 
